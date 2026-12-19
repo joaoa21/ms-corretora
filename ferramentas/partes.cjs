@@ -292,13 +292,14 @@ const avisoCookies = (raiz, parado) => `<section class="aviso-cookies folha" ari
   <p class="small">Contamos as visitas sem identificar ninguém. Se você aceitar, guardamos um código anônimo neste navegador para reconhecer quando você volta. <a class="link-texto" href="${raiz}privacidade.html">Política de privacidade</a></p>
   <div class="aviso-cookies-acoes"><button class="btn btn--secundario btn--p" type="button" data-cookies-escolha="recusado">Recusar</button><button class="btn btn--secundario btn--p" type="button" data-cookies-escolha="aceito">Aceitar</button></div>
 </section>`;
+const LOGO_ZIGA = `<svg viewBox="0 0 575 185" role="img" aria-label="Ziga" fill="currentColor"><g transform="scale(0.46396)"><polygon points="0 0 0 25.17 0 237.67 25.17 211.45 25.17 25.17 366.82 25.17 366.82 85.88 141.07 312.17 114.55 339.37 327.46 339.37 327.46 312.17 327.46 228.06 301.27 253.99 301.27 312.17 178.26 312.17 391.99 99.46 391.99 25.17 391.99 0 0 0"/><polygon points="366.82 373.57 24.55 373.57 24.55 363.72 301.27 86.8 301.99 86.8 327.46 59.61 64.57 59.61 64.57 86.23 64.57 170.35 90.75 144.42 90.75 86.8 258.83 86.8 0 346.74 0 373.57 0 398.74 391.99 398.74 391.99 373.57 391.99 161.07 366.82 187.29 366.82 373.57"/></g><g fill-rule="evenodd" transform="translate(232,42.5)"><path d="M0,0H92V15L22,85H92V100H0V85L70,15H0Z"/><path d="M112,0H127V100H112Z"/><path d="M171,0H235V15H177.21L162,30.21V69.79L177.21,85H220V61H196V46H235V100H171L147,76V24Z"/><path d="M255,100V24L279,0H319L343,24V100H328V61H270V100Z M270,30.21L285.21,15H312.79L328,30.21V46H270Z"/></g></svg>`;
 const rodape = (raiz) => `<footer class="rodape fundo-papel"><div class="container">
   <div class="grade">
     <div class="rodape-marca col-4"><a class="logo" href="${raiz}">${LOGO}</a><p class="small">Corretora de seguros em Recife,<br>com atendimento em todo o Brasil</p>${contatos()}</div>
     <nav class="rodape-lista rodape-seguros tab-5 col-5" aria-label="Seguros"><h2 class="h4">Seguros</h2><ul class="small">${INDICE.flatMap(([, i]) => Object.entries(i)).map(([s, [n]]) => `<li><a href="${raiz}${enderecoDe(s)}">${esc(n)}</a></li>`).join('')}</ul></nav>
     <nav class="rodape-lista tab-3 col-3" aria-label="Institucional"><h2 class="h4">A MS</h2><ul class="small"><li><a href="${raiz}produtos.html">Todos os seguros</a></li><li><a href="${raiz}outros-seguros/">Outros seguros</a></li><li><a href="${raiz}sinistro/">Sinistro</a></li><li><a href="${raiz}#sobre">Sobre</a></li><li><a href="${raiz}#duvidas">Dúvidas</a></li><li><a href="${raiz}#cotacao">Pedir cotação</a></li><li><a href="${raiz}privacidade.html">Política de privacidade</a></li><li><button type="button" data-cookies-abrir>Preferências de cookies</button></li></ul></nav>
   </div>
-  <p class="rodape-pe small">${identificacao()}</p>
+  <div class="rodape-pe small"><p>${identificacao()}</p><a href="https://zigaweb.com/" target="_blank" rel="noopener">Feito pela ${LOGO_ZIGA}</a></div>
 </div></footer>`;
 
 // ── Páginas internas ──
