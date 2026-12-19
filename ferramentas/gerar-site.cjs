@@ -71,8 +71,9 @@ function pagina({ endereco, titulo, descricao, og = 'og-corretora', ogAlt, corpo
 ${metas}
 <meta name="theme-color" content="#eff1f5">
 <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/icons/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="icon" href="/icons/favicon.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
