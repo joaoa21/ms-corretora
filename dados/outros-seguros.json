@@ -3,11 +3,6 @@
     "grupo": "Veículos e transporte",
     "itens": [
       {
-        "id": "frota",
-        "nome": "Seguro de frota",
-        "texto": "Reúne carros, motos e caminhões da empresa no mesmo contrato."
-      },
-      {
         "id": "caminhao",
         "nome": "Seguro de caminhão",
         "texto": "Colisão, incêndio, roubo e danos a terceiros. A carga tem seguro próprio."
@@ -63,16 +58,6 @@
     "grupo": "Imóvel e aluguel",
     "itens": [
       {
-        "id": "fianca",
-        "nome": "Seguro fiança locatícia",
-        "texto": "Garante o aluguel ao proprietário e dispensa o fiador. O inquilino continua devendo o que não pagou."
-      },
-      {
-        "id": "aluguel-comercial",
-        "nome": "Fiança para aluguel comercial",
-        "texto": "A mesma garantia para loja, escritório ou galpão."
-      },
-      {
         "id": "imovel-alugado",
         "nome": "Seguro de imóvel alugado",
         "texto": "Incêndio e outros danos ao imóvel, para proprietário ou inquilino."
@@ -81,11 +66,6 @@
         "id": "veraneio",
         "nome": "Seguro de casa de veraneio",
         "texto": "Para casa de praia ou de campo que passa parte do ano vazia."
-      },
-      {
-        "id": "condominio",
-        "nome": "Seguro de condomínio",
-        "texto": "Obrigatório por lei contra incêndio e destruição. Pode incluir a responsabilidade civil do síndico."
       },
       {
         "id": "habitacional",
@@ -151,11 +131,6 @@
         "id": "cyber",
         "nome": "Seguro cyber",
         "texto": "Ataque digital, vazamento de dados e extorsão, para empresas de qualquer porte."
-      },
-      {
-        "id": "garantia",
-        "nome": "Seguro garantia",
-        "texto": "Garante ao contratante que a obrigação do contrato será cumprida."
       },
       {
         "id": "servicos-em-terceiros",

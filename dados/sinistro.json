@@ -1,6 +1,6 @@
 {
   "situacoes": [
-    { "id": "colisao", "rotulo": "Bati o carro ou a moto", "icone": "carro", "titulo": "Colisão de carro ou moto", "seguros": ["seguro-auto", "seguro-moto"],
+    { "id": "colisao", "rotulo": "Bati o carro ou a moto", "icone": "carro", "titulo": "Colisão de carro ou moto", "seguros": ["seguro-auto", "seguro-moto", "seguro-frota"],
       "passos": ["Ligue o pisca-alerta, sinalize a via e veja se alguém se feriu. Com feridos, chame o SAMU no 192 e não mova os veículos até a chegada da autoridade.", "Sem feridos, tire os veículos da pista para não atrapalhar o trânsito. Fotografe antes a posição deles, as placas e os danos.", "Anote nome, telefone, placa e seguradora dos outros envolvidos e o contato de quem viu.", "Registre o boletim de ocorrência. Em muitos estados dá para fazer pela internet quando não há feridos.", "Avise a MS e a seguradora. Se o veículo não anda, peça o guincho pela assistência 24 horas."],
       "documentos": ["CNH de quem dirigia", "Documento do veículo", "Boletim de ocorrência", "Fotos do local e dos danos", "Dados dos outros envolvidos"],
       "cuidado": "Não autorize o conserto nem combine pagamento com o outro motorista antes da resposta da seguradora." },

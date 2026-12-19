@@ -62,13 +62,17 @@ const INDICE = [
     'seguro-moto': ['Seguro Moto', 'Roubo, colisão e acidentes pessoais do condutor'],
     'seguro-viagem': ['Seguro Viagem', 'Despesas médicas, bagagem e cancelamento'],
     'seguro-eletronicos': ['Eletrônicos', 'Quebra, roubo e danos por líquido em celular e notebook'],
+    'seguro-fianca-locaticia': ['Fiança Locatícia', 'Garante o aluguel ao proprietário, no lugar do fiador'],
     'consorcio': ['Consórcio Porto', 'Imóvel, carro, moto e veículos pesados, por sorteio ou lance']
   }],
   ['Para a sua empresa', {
     'seguro-empresarial': ['Empresarial', 'Imóvel, estoque, equipamentos e lucros cessantes'],
+    'seguro-condominio': ['Condomínio', 'O seguro obrigatório do prédio e a proteção do síndico'],
+    'seguro-frota': ['Frota', 'Carros, motos e caminhões da empresa em um só contrato'],
     'seguro-transporte-cargas': ['Transporte de Cargas', 'RCTR-C, RC-DC, RC-V e seguro do embarcador'],
     'seguro-responsabilidade-civil-geral': ['Responsabilidade Civil', 'Danos a clientes e terceiros nas operações da empresa'],
     'seguro-d-o': ['D&O', 'Patrimônio pessoal de diretores e sócios-administradores'],
+    'seguro-garantia': ['Seguro Garantia', 'Licitações, contratos e processos judiciais'],
     'plano-de-saude-empresarial': ['Plano de Saúde Empresarial', 'Para sócios, funcionários e dependentes, pelo CNPJ']
   }],
   ['Para a sua profissão', {

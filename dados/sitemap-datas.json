@@ -1,14 +1,14 @@
 {
   "https://mscorretoraseguros.com.br/": {
-    "hash": "8db4a3cf6e7b0eb5ac90c2fc74c6d1b236e4a7ff",
+    "hash": "2ef61a5c41f9ad26fe16a8e8c8adb9afac4b8603",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/produtos.html": {
-    "hash": "a3c7a329514c91df9047ef93ff49da41d7a48459",
+    "hash": "c66efa50499d3e730556dd76e0f6157361c5511f",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/outros-seguros/": {
-    "hash": "3dc6b6e6b0285c5abb646a2fd928e42e87a5661d",
+    "hash": "7034405d6873902b13f0b91962d34b529c2706e4",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/sinistro/": {
@@ -16,59 +16,75 @@
     "lastmod": "2026-12-18"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-de-vida/": {
-    "hash": "b62dffb12c12c5c5f05d712b45a273ba7e962e6e",
+    "hash": "48ed714e2d274f70b32341cf909ed40c1e37310e",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-residencial/": {
-    "hash": "3577131d21f2b99f001ad6fb0168c6232885e5d6",
+    "hash": "b954a70a9da32f8f66c5a2588a7db32c742215c3",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-auto/": {
-    "hash": "c538478d3c66d42a8abc6dee80750ed19e5b527f",
+    "hash": "0f73669f47ed62666ca34c756dc133b40cd7d067",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-eletronicos/": {
-    "hash": "5f418ffcd9d9cbea3e7e12c5bc5e68ee35123ff6",
+    "hash": "c4da749fc6a60265f1a10bf723ab8ac37a6e9a8f",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-viagem/": {
-    "hash": "ea68fbfbf2b3c2129f485ca9cd8ddb7fb31d6c61",
+    "hash": "8870102aacfba3a3c09464127a3b3c7da7003542",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-transporte-cargas/": {
-    "hash": "3995c572370a92b3504952c9f5883a81a65fe8cf",
+    "hash": "abc968380b2bd1c34aeea27bb6ea75d20c60027e",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-moto/": {
-    "hash": "8463d1d2f99162f403513c77beba981ba13c438c",
+    "hash": "0f238d5fb55c17d6d94af761a8d39ac0c37a2e9f",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-empresarial/": {
-    "hash": "cd8ae239c22af77c0ffa81cf1204d5b0dad7d4a0",
+    "hash": "581120fd4915dfa2095ee14d731dcf57575bed1b",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-responsabilidade-civil-geral/": {
-    "hash": "99b87ec985c4bd4fbbd1175561ef90834abe30b6",
+    "hash": "ca89fecb9d310bad416f85b4434e70c17acdefce",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-d-o/": {
-    "hash": "042d602b9ad5738ca0f2a43e286488c32f6b0e90",
+    "hash": "90c3e2d0e9d833f71fbe2528cd867e1dbf2ca903",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-e-o/": {
-    "hash": "6fa039699c9952f4532a4bfc4966e22fa9ead837",
+    "hash": "ed8788807d29b0959f323afe40c1e2af40362ec3",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/seguros/seguro-responsabilidade-civil-medicos-dentistas/": {
-    "hash": "7696f4a42db7498f6cfaf0d2f7b9deea7c599d14",
+    "hash": "ded71187cd5ddc59fe26f5aafb9d6faf84bbe64c",
+    "lastmod": "2026-12-19"
+  },
+  "https://mscorretoraseguros.com.br/seguros/seguro-fianca-locaticia/": {
+    "hash": "721f4fc04439f2a50b8926112961ea24618a47f7",
+    "lastmod": "2026-12-19"
+  },
+  "https://mscorretoraseguros.com.br/seguros/seguro-condominio/": {
+    "hash": "db6c9925239dc7508baba90ca7c18e5eeeb2f747",
+    "lastmod": "2026-12-19"
+  },
+  "https://mscorretoraseguros.com.br/seguros/seguro-frota/": {
+    "hash": "3b96441b1ad11b5d59b17551e3ea046fb3b329ee",
+    "lastmod": "2026-12-19"
+  },
+  "https://mscorretoraseguros.com.br/seguros/seguro-garantia/": {
+    "hash": "8dc98e54887ee0d1e79e87a7cfe7de4abf80a127",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/consorcio/": {
-    "hash": "4b438a672d13eac11a766ba307226d4ac1e46703",
+    "hash": "146947b8988d5761aad929e1b578b2e9ffb69153",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/plano-de-saude-empresarial/": {
-    "hash": "e0e12a7c5c2be3baa487efcb9a75546ee1dab2cc",
+    "hash": "4fe38c2ce98158b9789b7d0a226ca7c9eded868e",
     "lastmod": "2026-12-19"
   },
   "https://mscorretoraseguros.com.br/privacidade.html": {

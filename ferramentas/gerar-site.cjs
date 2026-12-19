@@ -112,14 +112,14 @@ const inicio = () => pagina({
 const produtos = () => pagina({
     endereco: '/produtos.html',
     titulo: 'Tipos de seguro para pessoas, empresas e profissionais',
-    descricao: 'Auto, moto, vida, residencial, viagem, empresarial, cargas, D&O, E&O e RC para médicos, além de consórcio Porto e plano de saúde empresarial.',
+    descricao: 'Auto, vida, residencial, fiança, condomínio, frota, empresarial, garantia e RC para médicos, além de consórcio Porto e plano de saúde empresarial.',
     og: 'og-seguros', ogAlt: 'Tipos de seguro da MS Corretora', tipo: 'CollectionPage', atual: 'Seguros',
     caminho: [['Início', `${SITE}/`], ['Seguros']],
     grafo: [listaSeguros(`${SITE}/produtos.html`)],
     corpo: [
-      p.topo([['Início', '/'], ['Seguros']], 'Tipos de seguro e o que cada um cobre', 'São 12 seguros, mais o consórcio da Porto e o plano de saúde empresarial. Abra cada um para ver o que inclui, o que fica de fora e o que forma o preço.'),
+      p.topo([['Início', '/'], ['Seguros']], 'Tipos de seguro e o que cada um cobre', 'São 16 seguros, mais o consórcio da Porto e o plano de saúde empresarial. Abra cada um para ver o que inclui, o que fica de fora e o que forma o preço.'),
       p.vitrine('/'),
-      p.chamadaFinal('Não achou o seguro que procura?', 'A MS também faz fiança locatícia, condomínio, frota, eventos, seguro garantia, equipamentos e seguro rural, entre outros.', '/outros-seguros/', 'Ver outros seguros')
+      p.chamadaFinal('Não achou o seguro que procura?', 'A MS também faz seguro de caminhão, eventos, obras, equipamentos, cyber e rural, entre outros.', '/outros-seguros/', 'Ver outros seguros')
     ].join('\n')
   });
 
@@ -128,8 +128,8 @@ const outros = () => {
   const grupos = JSON.parse(fs.readFileSync(path.join(p.RAIZ, 'dados/outros-seguros.json'), 'utf8'));
   return pagina({
     endereco: '/outros-seguros/', atual: 'Seguros',
-    titulo: 'Outros seguros: fiança, condomínio, frota, cyber',
-    descricao: 'Seguro fiança, condomínio, frota, caminhão, Carta Verde, eventos, garantia, cyber, obras, placas solares e rural. Veja para que serve cada um.',
+    titulo: 'Outros seguros: caminhão, eventos, cyber e rural',
+    descricao: 'Seguro de caminhão, táxi, Carta Verde, eventos, cyber, obras, máquinas, placas solares, vida em grupo e rural. Veja para que serve cada um.',
     og: 'og-seguros', ogAlt: 'Outros seguros da MS Corretora', tipo: 'CollectionPage',
     caminho: [['Início', `${SITE}/`], ['Seguros', `${SITE}/produtos.html`], ['Outros seguros']],
     grafo: [{ '@type': 'ItemList', '@id': `${url}#lista`, itemListElement: grupos.flatMap((g) => g.itens).map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.nome, url: `${url}#${i.id}` })) }],

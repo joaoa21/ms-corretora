@@ -257,9 +257,9 @@
       }
     ],
     "relacionados": [
-      "seguro-de-vida",
-      "seguro-eletronicos",
-      "seguro-auto"
+      "seguro-condominio",
+      "seguro-fianca-locaticia",
+      "seguro-de-vida"
     ],
     "naoCobre": [
       "Infiltração e desgaste por falta de manutenção",
@@ -410,8 +410,8 @@
     ],
     "relacionados": [
       "seguro-moto",
-      "seguro-residencial",
-      "seguro-de-vida"
+      "seguro-frota",
+      "seguro-residencial"
     ],
     "naoCobre": [
       "Desgaste, falta de manutenção e defeito mecânico",
@@ -884,9 +884,9 @@
       }
     ],
     "relacionados": [
+      "seguro-frota",
       "seguro-empresarial",
-      "seguro-responsabilidade-civil-geral",
-      "seguro-d-o"
+      "seguro-responsabilidade-civil-geral"
     ],
     "naoCobre": [
       "Embarque que não foi averbado",
@@ -1318,8 +1318,8 @@
     ],
     "relacionados": [
       "seguro-empresarial",
-      "seguro-e-o",
-      "seguro-d-o"
+      "seguro-garantia",
+      "seguro-e-o"
     ],
     "naoCobre": [
       "Dano causado de propósito",
@@ -1852,6 +1852,658 @@
       }
     ],
     "tenhaEmMaos": "o número do CRM ou CRO, a especialidade e a lista de procedimentos que você realiza"
+  },
+  {
+    "slug": "seguro-fianca-locaticia",
+    "nome": "Seguro Fiança Locatícia",
+    "chamada": "Seguro Fiança",
+    "opcaoFormulario": "Fiança Locatícia",
+    "titulo": "Seguro fiança locatícia para alugar sem fiador",
+    "descricao": "Seguro fiança para aluguel residencial ou comercial: o que garante ao proprietário, quem paga, a diferença para o caução e o que fica de fora. Cote com a MS.",
+    "h1": "Seguro fiança locatícia para alugar sem fiador",
+    "lead": "Garante o aluguel ao proprietário e dispensa o inquilino de procurar um fiador.",
+    "intro": [
+      "No seguro fiança, a seguradora indeniza o proprietário quando o inquilino deixa de pagar. Ele substitui o fiador ou o caução, porque a Lei do Inquilinato só permite um tipo de garantia por contrato.",
+      "A cobertura de aluguel é a básica. Condomínio, IPTU, contas, danos ao imóvel e pintura são contratados à parte, conforme o que o contrato de locação pede."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Aluguéis atrasados",
+        "texto": "É a cobertura básica e está em todas as apólices, até o limite contratado."
+      },
+      {
+        "titulo": "Condomínio e IPTU",
+        "texto": "Cobre as despesas comuns do condomínio e o imposto que o contrato deixa a cargo do inquilino."
+      },
+      {
+        "titulo": "Água, luz e gás",
+        "texto": "Contas de consumo que ficaram em aberto durante a locação."
+      },
+      {
+        "titulo": "Danos ao imóvel",
+        "texto": "Estragos causados pelo inquilino, comparando as vistorias de entrada e de saída."
+      },
+      {
+        "titulo": "Pintura",
+        "texto": "Costuma exigir que o imóvel tenha sido entregue com pintura nova, registrada na vistoria."
+      },
+      {
+        "titulo": "Multa por rescisão",
+        "texto": "A multa prevista no contrato quando o inquilino sai antes do prazo."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Valor do aluguel",
+        "texto": "O cálculo parte do aluguel e dos encargos que entram na apólice."
+      },
+      {
+        "titulo": "Coberturas escolhidas",
+        "texto": "Danos, pintura e multa aumentam a proteção do proprietário e também o preço."
+      },
+      {
+        "titulo": "Análise do inquilino",
+        "texto": "A seguradora avalia a renda e o histórico de crédito antes de aceitar."
+      },
+      {
+        "titulo": "Tipo de locação",
+        "texto": "Residencial e comercial têm análises diferentes, assim como empresa recém-aberta."
+      }
+    ],
+    "idealPara": [
+      "Inquilinos que não têm ou não querem pedir um fiador",
+      "Proprietários que alugam direto ou por imobiliária",
+      "Imobiliárias que administram locações",
+      "Empresas que alugam loja, escritório ou galpão"
+    ],
+    "extra": {
+      "titulo": "Seguro fiança, caução ou fiador",
+      "texto": "O contrato de locação pode ter apenas uma dessas garantias.",
+      "itens": [
+        {
+          "titulo": "Seguro fiança",
+          "texto": "O inquilino paga pelo seguro e não recebe o valor de volta no fim. O proprietário recebe da seguradora o que a apólice garante."
+        },
+        {
+          "titulo": "Caução em dinheiro",
+          "texto": "O inquilino deposita até três aluguéis, que voltam no fim do contrato se não houver dívida. O que passar disso fica sem garantia."
+        },
+        {
+          "titulo": "Fiador",
+          "texto": "Não tem custo direto, mas outra pessoa responde pela dívida do inquilino, muitas vezes com o próprio imóvel."
+        }
+      ]
+    },
+    "bomSaber": [
+      "O seguro protege o proprietário, não o inquilino. Depois de indenizar, a seguradora cobra a dívida de quem deixou de pagar.",
+      "O proprietário deve avisar a seguradora logo no início do atraso, no prazo da apólice. Demorar pode comprometer a indenização.",
+      "Faça uma vistoria de entrada detalhada, com fotos e assinatura. Sem ela, é difícil comprovar danos e pintura.",
+      "Se o contrato de locação for prorrogado, a apólice não acompanha sozinha. A seguradora precisa aceitar a renovação."
+    ],
+    "faq": [
+      {
+        "p": "Quanto custa um seguro fiança?",
+        "r": "Depende do valor do aluguel e dos encargos, das coberturas escolhidas e da análise de crédito do inquilino. O mesmo imóvel pode ter preços diferentes conforme a seguradora, por isso vale comparar."
+      },
+      {
+        "p": "Quem paga o seguro fiança, o inquilino ou o proprietário?",
+        "r": "O inquilino. A Lei do Inquilinato coloca o pagamento desse seguro entre as obrigações dele. Quem recebe a indenização é o proprietário."
+      },
+      {
+        "p": "O dinheiro do seguro fiança volta no fim do contrato?",
+        "r": "Não. Ele é um seguro, e não um depósito como o caução. Se a locação terminar antes do prazo e não houver sinistro, a seguradora devolve a parte proporcional ao tempo que faltava."
+      },
+      {
+        "p": "Com seguro fiança ainda preciso de fiador?",
+        "r": "Não. A lei proíbe mais de um tipo de garantia no mesmo contrato de locação. Se o contrato já tem o seguro, o proprietário não pode exigir também fiador ou caução."
+      },
+      {
+        "p": "Se o seguro pagar o aluguel, minha dívida acaba?",
+        "r": "Não. O inquilino continua responsável pelo que deixou de pagar, e a seguradora pode cobrar dele o valor indenizado."
+      },
+      {
+        "p": "Posso contratar com o nome negativado?",
+        "r": "Cada seguradora tem a sua análise e pode recusar. Se o nome está restrito, conte isso ao consultor logo no começo, para ele verificar onde há chance de aceitação."
+      },
+      {
+        "p": "O seguro fiança vale para aluguel comercial?",
+        "r": "Vale. Loja, escritório e galpão podem ser garantidos, com análise da empresa e, em alguns casos, dos sócios."
+      },
+      {
+        "p": "O seguro fiança substitui o seguro incêndio do imóvel?",
+        "r": "Não. O fiança garante as obrigações do inquilino. O seguro incêndio protege o imóvel, e o contrato de locação diz quem paga por ele."
+      }
+    ],
+    "relacionados": [
+      "seguro-residencial",
+      "seguro-empresarial",
+      "consorcio"
+    ],
+    "naoCobre": [
+      "Despesas extraordinárias do condomínio, como obras",
+      "Desgaste natural do imóvel pelo uso",
+      "Aluguéis posteriores à entrega das chaves",
+      "Encargos e danos, quando só o aluguel foi contratado",
+      "A dívida do inquilino, que continua existindo"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Perfil",
+        "pergunta": "Quem é você na locação?",
+        "opcoes": [
+          "Inquilino",
+          "Proprietário",
+          "Imobiliária"
+        ]
+      },
+      {
+        "rotulo": "Imóvel",
+        "pergunta": "Como o imóvel será usado?",
+        "opcoes": [
+          "Moradia",
+          "Comércio ou escritório"
+        ]
+      },
+      {
+        "rotulo": "Fase",
+        "pergunta": "Em que fase está a locação?",
+        "opcoes": [
+          "Procurando imóvel",
+          "Imóvel escolhido",
+          "Já alugado"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o valor do aluguel, do condomínio e do IPTU e a data prevista para o contrato"
+  },
+  {
+    "slug": "seguro-condominio",
+    "nome": "Seguro Condomínio",
+    "chamada": "Seguro Condomínio",
+    "opcaoFormulario": "Condomínio",
+    "titulo": "Seguro condomínio para síndicos e administradoras",
+    "descricao": "O seguro do condomínio é obrigatório por lei. Veja o que cobre no prédio e nos apartamentos, a proteção do síndico e o que fica com cada morador.",
+    "h1": "Seguro condomínio para síndicos e administradoras",
+    "lead": "Protege o prédio e cumpre o seguro que a lei exige do condomínio.",
+    "intro": [
+      "Todo condomínio precisa de seguro contra incêndio ou destruição do prédio, total ou parcial. É o que diz o Código Civil, que deixa a contratação a cargo do síndico.",
+      "Além do obrigatório, a apólice pode incluir danos elétricos, roubo, responsabilidade civil e proteção para o síndico. Atendemos prédios residenciais, comerciais e mistos e condomínios de casas."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Incêndio, raio e explosão",
+        "texto": "A base do seguro. Vale para a estrutura das áreas comuns e das unidades."
+      },
+      {
+        "titulo": "Responsabilidade civil do condomínio",
+        "texto": "Danos a moradores, visitantes e vizinhos, como a queda de um revestimento da fachada."
+      },
+      {
+        "titulo": "Responsabilidade civil do síndico",
+        "texto": "Prejuízos causados por erro de gestão, sem intenção."
+      },
+      {
+        "titulo": "Danos elétricos",
+        "texto": "Queima de elevador, bomba, portão e interfone por problemas na rede."
+      },
+      {
+        "titulo": "Vendaval, granizo e impacto de veículos",
+        "texto": "Danos ao prédio, aos muros e aos portões."
+      },
+      {
+        "titulo": "Garagem, portões e roubo de bens",
+        "texto": "Portão que atinge um carro, veículos sob a guarda do condomínio e bens de uso comum."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Valor de reconstrução",
+        "texto": "Quanto custaria refazer o prédio. Não é o preço de venda dos apartamentos."
+      },
+      {
+        "titulo": "Tamanho e idade",
+        "texto": "Número de blocos, andares e elevadores e o estado das instalações."
+      },
+      {
+        "titulo": "Uso do prédio",
+        "texto": "Lojas no térreo mudam o risco, principalmente restaurantes."
+      },
+      {
+        "titulo": "Coberturas e limites",
+        "texto": "Responsabilidade civil, danos elétricos e garagem, com o limite de cada uma."
+      }
+    ],
+    "idealPara": [
+      "Síndicos moradores e profissionais",
+      "Administradoras de condomínios",
+      "Prédios residenciais, comerciais e mistos",
+      "Condomínios de casas"
+    ],
+    "extra": {
+      "titulo": "O que é do condomínio e o que é do morador",
+      "texto": "A apólice do prédio não protege o que está dentro do apartamento. Para isso existe o seguro residencial de cada morador.",
+      "tabela": {
+        "colunas": [
+          "",
+          "Seguro do condomínio",
+          "Seguro residencial"
+        ],
+        "linhas": [
+          [
+            "Estrutura do prédio e das unidades",
+            "Cobre, é a parte obrigatória",
+            "Pode complementar"
+          ],
+          [
+            "Elevador, portaria e áreas comuns",
+            "Cobre, conforme a apólice",
+            "Não cobre"
+          ],
+          [
+            "Móveis, roupas e eletrônicos",
+            "Não cobre",
+            "Cobre, conforme o plano"
+          ],
+          [
+            "Vazamento do apartamento no vizinho",
+            "Em geral, não cobre",
+            "Cobre com responsabilidade civil familiar"
+          ]
+        ]
+      }
+    },
+    "bomSaber": [
+      "Em prédio novo, o seguro deve ser feito em até 120 dias depois do habite-se. Passado o prazo, a Lei 4.591/1964 prevê multa mensal de 1/12 do imposto predial.",
+      "Se o valor segurado for menor que o custo de reconstruir o prédio, a indenização pode ser reduzida na mesma proporção. Revise o valor a cada renovação.",
+      "O síndico que não contrata o seguro pode responder pelos prejuízos. Guarde a apólice e apresente as propostas em assembleia.",
+      "A seguradora pode pedir os laudos elétricos, do para-raios e dos bombeiros. Mantenha todos em dia."
+    ],
+    "faq": [
+      {
+        "p": "O seguro do condomínio é obrigatório?",
+        "r": "Sim. O artigo 1.346 do Código Civil exige o seguro de toda a edificação contra incêndio ou destruição, total ou parcial. As demais coberturas são escolha do condomínio."
+      },
+      {
+        "p": "Quanto custa o seguro de um condomínio?",
+        "r": "Depende do valor de reconstrução, do número de blocos e elevadores, da idade do prédio, das lojas no térreo e das coberturas. O custo entra nas despesas ordinárias e é dividido na taxa de condomínio."
+      },
+      {
+        "p": "Quem é responsável por contratar o seguro, o síndico ou a administradora?",
+        "r": "O síndico, pelo artigo 1.348 do Código Civil. A administradora pode cuidar da cotação e dos documentos, mas a obrigação de fazer o seguro é do síndico."
+      },
+      {
+        "p": "O seguro do condomínio cobre dentro do meu apartamento?",
+        "r": "Cobre a estrutura da unidade em casos como incêndio. Móveis, roupas e eletrônicos ficam de fora e pedem um seguro residencial. Se você reformou, pergunte como o acabamento é tratado."
+      },
+      {
+        "p": "O seguro cobre carro danificado ou roubado na garagem?",
+        "r": "Só se a apólice tiver a cobertura de guarda de veículos e o caso se encaixar nas condições dela. Algumas exigem controle de acesso ou garagista. Confira esse ponto antes de renovar."
+      },
+      {
+        "p": "O que é a responsabilidade civil do síndico?",
+        "r": "É a cobertura para prejuízos que o síndico cause ao condomínio ou a terceiros por erro de gestão, sem intenção. Fraude e atos intencionais não entram."
+      },
+      {
+        "p": "Condomínio de casas também precisa de seguro?",
+        "r": "Sim. A obrigação vale para condomínios verticais e horizontais. A convenção ajuda a definir como segurar as casas e as áreas comuns. Envie o documento na cotação."
+      },
+      {
+        "p": "O que muda entre a cobertura simples e a ampla?",
+        "r": "A simples parte de incêndio, raio, explosão e queda de aeronave, e o resto é contratado item por item. A ampla já reúne mais danos ao prédio. A responsabilidade civil costuma ser contratada à parte nas duas."
+      }
+    ],
+    "relacionados": [
+      "seguro-residencial",
+      "seguro-responsabilidade-civil-geral",
+      "seguro-empresarial"
+    ],
+    "naoCobre": [
+      "Móveis e objetos dentro dos apartamentos",
+      "Desgaste, infiltração antiga e falta de manutenção",
+      "Defeito de construção",
+      "Atos intencionais do síndico ou dos moradores",
+      "Inadimplência da taxa de condomínio"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Tipo",
+        "pergunta": "Que tipo de condomínio é?",
+        "opcoes": [
+          "Residencial",
+          "Comercial",
+          "Misto",
+          "Casas"
+        ]
+      },
+      {
+        "rotulo": "Perfil",
+        "pergunta": "Quem está pedindo a cotação?",
+        "opcoes": [
+          "Síndico",
+          "Administradora",
+          "Morador"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "O condomínio já tem seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o endereço, o número de blocos, andares e unidades e a apólice atual"
+  },
+  {
+    "slug": "seguro-frota",
+    "nome": "Seguro de Frota",
+    "chamada": "Seguro de Frota",
+    "opcaoFormulario": "Frota",
+    "titulo": "Seguro de frota para carros, motos e caminhões",
+    "descricao": "Seguro de frota para empresas: carros, motos, utilitários e caminhões no mesmo contrato. Veja o que cobre, o que forma o preço e quando vale a pena.",
+    "h1": "Seguro de frota para carros, motos e caminhões",
+    "lead": "Reúne os veículos da empresa em um só contrato, com uma data de renovação.",
+    "intro": [
+      "Em vez de uma apólice por veículo, cada uma com o seu vencimento, a empresa administra tudo em um contrato. Fica mais fácil incluir, trocar ou retirar um veículo durante o ano.",
+      "As coberturas podem mudar de um veículo para outro: o caminhão de entrega não precisa ter a mesma proteção do carro do vendedor."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Colisão, incêndio, roubo e furto",
+        "texto": "Conserto ou indenização do veículo, com a franquia escolhida."
+      },
+      {
+        "titulo": "Danos a terceiros",
+        "texto": "Danos materiais e corporais causados pelos veículos da empresa."
+      },
+      {
+        "titulo": "Acidentes pessoais",
+        "texto": "Morte e invalidez do motorista e dos passageiros do veículo."
+      },
+      {
+        "titulo": "Assistência 24 horas",
+        "texto": "Guincho, socorro mecânico e chaveiro, conforme o plano de cada veículo."
+      },
+      {
+        "titulo": "Vidros, faróis e retrovisores",
+        "texto": "Troca ou reparo dessas peças, quando contratado."
+      },
+      {
+        "titulo": "Carro reserva",
+        "texto": "Para a equipe continuar rodando durante o conserto, quando contratado."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Veículos",
+        "texto": "Quantidade, modelo, ano e valor de cada um."
+      },
+      {
+        "titulo": "Uso e região",
+        "texto": "Entrega urbana, viagem e visita a clientes têm riscos diferentes, assim como as cidades onde a frota roda."
+      },
+      {
+        "titulo": "Histórico de sinistros",
+        "texto": "As batidas e os roubos dos últimos anos pesam na renovação."
+      },
+      {
+        "titulo": "Coberturas e franquias",
+        "texto": "Franquia maior reduz o preço, mas a empresa paga mais a cada conserto."
+      }
+    ],
+    "idealPara": [
+      "Empresas com equipe de vendas ou de visitas",
+      "Distribuidoras e serviços de entrega",
+      "Construtoras e prestadores de serviço em campo",
+      "Transportadoras, junto com o seguro da carga"
+    ],
+    "bomSaber": [
+      "O número mínimo de veículos para formar uma frota muda de uma seguradora para outra. Com poucos veículos, vale cotar dos dois jeitos: frota e apólices separadas.",
+      "Veículo novo não entra sozinho no contrato. Peça a inclusão e espere a confirmação antes de colocá-lo na rua.",
+      "Informe o uso real de cada veículo. Um carro declarado para visitas que faz entregas pode ficar sem indenização.",
+      "A carga transportada não faz parte deste seguro. Quem leva mercadoria precisa de um seguro de carga."
+    ],
+    "faq": [
+      {
+        "p": "Quantos veículos são necessários para fazer seguro de frota?",
+        "r": "Não existe um número único, cada seguradora define o seu. Algumas aceitam frotas pequenas e outras pedem mais veículos. Diga quantos a empresa tem e verificamos quais aceitam."
+      },
+      {
+        "p": "Seguro de frota é mais barato que o individual?",
+        "r": "Pode ser, mas não é regra. O preço depende do histórico de sinistros e do perfil da frota. A MS pode comparar as duas formas antes de você decidir."
+      },
+      {
+        "p": "Posso colocar carros, motos e caminhões na mesma apólice?",
+        "r": "Depende da seguradora. Quando ela aceita, cada tipo de veículo tem as suas coberturas. Algumas separam os veículos pesados em outro contrato."
+      },
+      {
+        "p": "Qualquer funcionário pode dirigir?",
+        "r": "As regras mudam conforme a apólice. A habilitação precisa ser válida e da categoria certa, e pode haver limite de idade. Confira esse ponto na proposta, principalmente se houver rodízio de motoristas."
+      },
+      {
+        "p": "Como incluo ou retiro um veículo durante o ano?",
+        "r": "Com um pedido por escrito. A MS encaminha à seguradora, que ajusta o contrato e o valor. Guarde a confirmação antes de usar o veículo novo."
+      },
+      {
+        "p": "Veículos em nome dos sócios podem entrar na frota?",
+        "r": "Depende da seguradora e da relação do veículo com a empresa. Informe em nome de quem está cada documento já na cotação."
+      },
+      {
+        "p": "O seguro de frota cobre a carga?",
+        "r": "Não. A frota cobre os veículos e os danos a terceiros. A mercadoria precisa de um seguro de carga, que para o transportador é obrigatório."
+      },
+      {
+        "p": "O que acontece com o preço se a frota tiver muitos sinistros?",
+        "r": "A renovação pode subir, e a seguradora pode mudar a franquia ou não renovar. Acompanhar as ocorrências e orientar os motoristas ajuda a controlar esse custo."
+      }
+    ],
+    "relacionados": [
+      "seguro-auto",
+      "seguro-transporte-cargas",
+      "seguro-empresarial"
+    ],
+    "naoCobre": [
+      "A mercadoria transportada",
+      "Motorista sem habilitação válida para o veículo",
+      "Desgaste, pneus e manutenção mecânica",
+      "Uso diferente do que foi declarado",
+      "Multas de trânsito"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Veículos",
+        "pergunta": "Quantos veículos são?",
+        "opcoes": [
+          "Até 5",
+          "De 6 a 20",
+          "Mais de 20"
+        ]
+      },
+      {
+        "rotulo": "Tipo",
+        "pergunta": "Quais são os veículos?",
+        "opcoes": [
+          "Carros e utilitários",
+          "Motos",
+          "Caminhões",
+          "Tipos diferentes"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "A frota já tem seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, a lista de veículos com modelo e ano e a apólice atual, se houver"
+  },
+  {
+    "slug": "seguro-garantia",
+    "nome": "Seguro Garantia",
+    "chamada": "Seguro Garantia",
+    "opcaoFormulario": "Seguro Garantia",
+    "titulo": "Seguro garantia para licitação, contrato e processo",
+    "descricao": "Seguro garantia para licitações, contratos de obra e fornecimento e processos judiciais. Veja como funciona, os percentuais da lei e o que forma o preço.",
+    "h1": "Seguro garantia para licitação, contrato e processo",
+    "lead": "Garante a obrigação da sua empresa sem deixar dinheiro parado em depósito.",
+    "intro": [
+      "Quem contrata uma obra, um serviço ou um fornecimento pode exigir uma garantia de que o combinado será cumprido. No seguro garantia, a seguradora assume esse compromisso perante o contratante.",
+      "São três partes: a sua empresa contrata e paga o seguro, o contratante é o protegido e a seguradora indeniza se a obrigação não for cumprida."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Garantia da proposta",
+        "texto": "Para participar da licitação. Protege o órgão se o vencedor não assinar o contrato."
+      },
+      {
+        "titulo": "Execução do contrato",
+        "texto": "Para obras, serviços e fornecimentos, públicos ou privados."
+      },
+      {
+        "titulo": "Adiantamento de pagamento",
+        "texto": "Garante o valor que o contratante pagou antes da entrega."
+      },
+      {
+        "titulo": "Manutenção corretiva",
+        "texto": "Para defeitos que aparecem depois da entrega da obra ou do serviço."
+      },
+      {
+        "titulo": "Judicial",
+        "texto": "Garante a dívida discutida em processo cível, fiscal ou trabalhista, no lugar de depósito ou penhora."
+      },
+      {
+        "titulo": "Depósito recursal",
+        "texto": "Substitui o depósito em dinheiro para recorrer na Justiça do Trabalho."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Valor garantido",
+        "texto": "O percentual do contrato ou o valor do processo que a apólice precisa cobrir."
+      },
+      {
+        "titulo": "Prazo",
+        "texto": "Quanto mais longa a obrigação, maior o custo total."
+      },
+      {
+        "titulo": "Saúde financeira da empresa",
+        "texto": "A seguradora analisa balanço, faturamento e dívidas para definir um limite de crédito."
+      },
+      {
+        "titulo": "Tipo de obrigação",
+        "texto": "Uma obra, um fornecimento e um processo têm riscos diferentes."
+      }
+    ],
+    "idealPara": [
+      "Empresas que participam de licitações",
+      "Construtoras e prestadores de serviço",
+      "Fornecedores que recebem adiantamento",
+      "Empresas com processos trabalhistas, fiscais ou cíveis"
+    ],
+    "extra": {
+      "titulo": "Quanto o poder público pode pedir de garantia",
+      "texto": "São os limites da Lei 14.133/2021 para a execução do contrato. O valor exato está no edital.",
+      "itens": [
+        {
+          "titulo": "Até 5%",
+          "texto": "É a regra geral, calculada sobre o valor inicial do contrato."
+        },
+        {
+          "titulo": "Até 10%",
+          "texto": "Quando o órgão justifica pela complexidade técnica e pelos riscos."
+        },
+        {
+          "titulo": "Até 30%",
+          "texto": "Em obras e serviços de engenharia de grande vulto, quando o edital prevê que a seguradora assuma e conclua a obra."
+        }
+      ]
+    },
+    "bomSaber": [
+      "O seguro protege o contratante, não a sua empresa. Se a seguradora indenizar, ela cobra o valor de você, e por isso pode pedir garantias dos sócios.",
+      "Comece pelo cadastro na seguradora. A análise do balanço leva tempo e não deve ficar para a véspera da licitação.",
+      "Envie o edital ou o contrato completo. A apólice precisa seguir as exigências dele, e uma diferença pode fazer o órgão recusar.",
+      "Na licitação, quem escolhe o seguro garantia tem pelo menos um mês para apresentá-lo, contado da homologação e antes de assinar o contrato."
+    ],
+    "faq": [
+      {
+        "p": "Quanto custa um seguro garantia?",
+        "r": "Depende do valor garantido, do prazo, do tipo de obrigação e da situação financeira da empresa. Por isso duas empresas podem pagar valores diferentes pela mesma licitação."
+      },
+      {
+        "p": "Qual a diferença entre seguro garantia, caução e fiança bancária?",
+        "r": "No caução, a empresa deixa dinheiro ou títulos parados até o fim do contrato. A fiança é dada por um banco e costuma ocupar o limite de crédito da empresa. No seguro garantia, ela paga o preço do seguro e mantém o dinheiro livre."
+      },
+      {
+        "p": "O órgão público é obrigado a aceitar seguro garantia?",
+        "r": "Quando o edital exige garantia, a Lei 14.133/2021 deixa a empresa escolher entre as modalidades previstas, e o seguro é uma delas. A apólice precisa atender ao edital."
+      },
+      {
+        "p": "Empresa nova ou pequena consegue contratar?",
+        "r": "Pode conseguir, mas a análise tende a ser mais rigorosa e o limite menor. A seguradora pode pedir documentos dos sócios ou uma garantia extra."
+      },
+      {
+        "p": "O seguro garantia serve para processo judicial?",
+        "r": "Serve. O Código de Processo Civil equipara o seguro garantia judicial ao dinheiro na troca da penhora, desde que cubra a dívida com acréscimo de 30%. A apólice também precisa cumprir as regras do tribunal."
+      },
+      {
+        "p": "Posso usar no lugar do depósito recursal trabalhista?",
+        "r": "Pode. A CLT permite trocar o depósito por seguro garantia judicial. Os tribunais têm exigências próprias para a apólice, então envie o caso com antecedência."
+      },
+      {
+        "p": "Se minha empresa não cumprir o contrato, o que acontece?",
+        "r": "O contratante avisa a seguradora, que apura o caso e indeniza o prejuízo até o limite da apólice ou assume a conclusão do serviço. Depois, ela cobra o valor da sua empresa."
+      },
+      {
+        "p": "O contrato atrasou. Preciso mexer na apólice?",
+        "r": "Avise assim que houver mudança de prazo ou de valor, para a apólice ser ajustada. Sem isso, a garantia pode vencer antes do fim do contrato."
+      }
+    ],
+    "relacionados": [
+      "seguro-responsabilidade-civil-geral",
+      "seguro-d-o",
+      "seguro-empresarial"
+    ],
+    "naoCobre": [
+      "Prejuízo da empresa que contratou o seguro",
+      "Obrigações que não estão descritas na apólice",
+      "Descumprimento causado pelo próprio contratante",
+      "Valores acima do limite garantido",
+      "Danos a terceiros na obra, que pedem responsabilidade civil"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Finalidade",
+        "pergunta": "Para que você precisa da garantia?",
+        "opcoes": [
+          "Licitação",
+          "Contrato público",
+          "Contrato privado",
+          "Processo judicial"
+        ]
+      },
+      {
+        "rotulo": "Prazo",
+        "pergunta": "Para quando precisa?",
+        "opcoes": [
+          "Nesta semana",
+          "Neste mês",
+          "Ainda planejando"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "A empresa já usou seguro garantia?",
+        "opcoes": [
+          "Seria o primeiro",
+          "Já usou"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o edital, o contrato ou o número do processo e o último balanço"
   },
   {
     "slug": "consorcio",
