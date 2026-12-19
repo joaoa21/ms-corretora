@@ -54,7 +54,7 @@ function pagina({ endereco, titulo, descricao, og = 'og-corretora', ogAlt, corpo
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="${NOME}">
 <meta property="og:url" content="${url}">
-<meta property="og:title" content="${esc(titulo)}">
+<meta property="og:title" content="${esc(titulo)} | MS Corretora">
 <meta property="og:description" content="${esc(descricao)}">
 <meta property="og:image" content="${SITE}/assets/${og}.jpg">
 <meta property="og:image:width" content="1200">

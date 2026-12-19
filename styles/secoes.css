@@ -41,9 +41,12 @@
 
 /* ===== SEGURADORAS ===== */
 .seguradoras { padding-top: var(--space-section-sm); }
-.seguradoras .container { row-gap: var(--space-stack); align-items: center; padding-bottom: var(--space-section-sm); border-bottom: var(--line); text-align: center; }
-.seguradoras ul { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-stack) var(--space-group); }
-.seguradoras img { width: auto; max-width: 104px; height: 28px; object-fit: contain; }
+.seguradoras .container { row-gap: var(--space-group); align-items: center; padding-bottom: var(--space-section-sm); border-bottom: var(--line); text-align: center; }
+.seguradoras ul { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: calc(var(--space-stack) * 2) var(--space-group); }
+/* três por linha, alinhados em colunas */
+.seguradoras li { display: flex; justify-content: center; width: calc((100% - 2 * var(--space-group)) / 3); }
+@media (min-width: 768px) { .seguradoras li { width: auto; } }
+.seguradoras img { width: auto; max-width: min(104px, 100%); height: 28px; object-fit: contain; }
 @media (min-width: 1024px) {
   .seguradoras .container { text-align: left; }
   .seguradoras ul { justify-content: space-between; }
