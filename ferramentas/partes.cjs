@@ -40,7 +40,7 @@ const LOGO = `<svg viewBox="0 0 387.47 119.15" role="img" aria-label="MS Correto
   fs.readFileSync(path.join(RAIZ, 'assets/logo-1.svg'), 'utf8').match(/<(rect|path)[^>]*\/>/g).join('').replace(/ class="cls-1"/g, '')}</svg>`;
 
 // ── Seguros ──
-const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962, condominio: 933, fianca: 1400, frota: 1117, garantia: 1400, moto: 933, eletronicos: 1400, viagem: 933, cargas: 1400, diretores: 1400, saude: 1400, responsabilidade: 1400 };
+const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962, condominio: 933, fianca: 1400, frota: 1117, garantia: 1400, moto: 933, aparelhos: 1400, viagem: 933, cargas: 1400, diretores: 1400, saude: 1400, responsabilidade: 1400 };
 // a foto quadrada é cortada dos lados, por isso precisa de um arquivo mais largo que a caixa
 const foto = (raiz, nome, { adiada, principal, classe = '', attrs = '' } = {}) => {
   const w = FOTOS[nome];
