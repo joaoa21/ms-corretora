@@ -8,6 +8,25 @@
   status = 301
   force = true
 
+# ── Endereços duplicados criados pelo Netlify ("pretty URLs") → endereço oficial ──
+[[redirects]]
+  from = "/produtos"
+  to = "/produtos.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacidade"
+  to = "/privacidade.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/seguros/:slug/index.html"
+  to = "/seguros/:slug/"
+  status = 301
+  force = true
+
 # ── Modo manutenção ──
 # Para ativar, tire o "#" das linhas abaixo e publique. Todo o site passa a mostrar
 # a página 503.html (os arquivos que ela usa continuam liberados). Para voltar, comente de novo.
@@ -20,16 +39,16 @@
 #   to = "/fonts/:splat"
 #   status = 200
 # [[redirects]]
-#   from = "/assets/*"
-#   to = "/assets/:splat"
-#   status = 200
-# [[redirects]]
 #   from = "/icons/*"
 #   to = "/icons/:splat"
 #   status = 200
 # [[redirects]]
-#   from = "/script.js"
-#   to = "/script.js"
+#   from = "/componentes.js"
+#   to = "/componentes.js"
+#   status = 200
+# [[redirects]]
+#   from = "/site.js"
+#   to = "/site.js"
 #   status = 200
 # [[redirects]]
 #   from = "/favicon.ico"
@@ -42,11 +61,13 @@
 #   force = true
 
 # ── Segurança básica ──
+# O Trackik (estatísticas) carrega e envia dados pelo endereço do railway.app, e o painel dele abre o site no mapa de calor.
+# Por isso não há X-Frame-Options: quem decide onde o site pode ser aberto é o frame-ancestors.
 [[headers]]
   for = "/*"
   [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-MSOHl5G+YGp8tkRjUgmVcTR12FaIZusRXJEhoirNW8I=' https://analytics-hub-production-9abd.up.railway.app; connect-src 'self' https://analytics-hub-production-9abd.up.railway.app; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://app.trackik.com.br"
     X-Content-Type-Options = "nosniff"
-    X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 

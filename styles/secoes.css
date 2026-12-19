@@ -1,0 +1,190 @@
+/* ===== PRIMEIRA TELA ===== */
+.hero { padding-block: var(--space-stack) var(--space-block); }
+.hero-texto { display: grid; gap: var(--space-group); align-content: center; min-width: 0; text-align: center; }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-inline) var(--space-group); }
+.acoes .btn { width: 100%; }
+.cena { display: grid; align-content: center; }
+.fotos { position: relative; isolation: isolate; height: 320px; overflow: hidden; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--neutro-200); }
+.fotos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--foco); opacity: 0; }
+.fotos .anterior { opacity: 1; }
+.fotos .ativa { z-index: 1; opacity: 1; transition: opacity var(--duration-very-slow) var(--ease-in-out); }
+.passando .fotos .ativa { transition-duration: var(--duration-foto); }
+.cena .folha { position: relative; z-index: 2; margin: calc(var(--space-group) * -1.5) var(--space-tight) 0; padding: 20px; }
+/* todas as listas ocupam o mesmo espaço: a folha tem a altura da maior e nada pula na troca */
+.coberturas { display: grid; margin-block: var(--space-inline) var(--space-tight); }
+.coberturas > * { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity var(--duration-fast) var(--ease-in-out), visibility var(--duration-fast); }
+.coberturas > .ativa { visibility: visible; opacity: 1; }
+.coberturas > :not(.ativa) .painel > div { visibility: hidden; }
+@media (min-width: 768px) {
+  .hero-texto { text-align: left; }
+  .acoes { justify-content: flex-start; }
+  .acoes .btn { width: auto; }
+  /* a foto e a folha dividem as colunas e se sobrepõem em uma delas */
+  .cena { grid-template-columns: repeat(8, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .fotos { grid-area: 1 / 4 / auto / -1; height: 520px; }
+  .fotos img { object-position: var(--foco-largo); }
+  .fotos .espelhar { transform: scaleX(-1); }
+  .cena .folha { grid-area: 1 / 1 / auto / span 4; align-self: end; margin: 0 0 var(--space-group); }
+}
+@media (min-width: 1024px) {
+  .cena { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .fotos { grid-area: 1 / 1 / auto / -1; height: 288px; }
+  .cena .folha { grid-area: 2 / 1 / auto / span 5; margin: calc(var(--space-group) * -1) 0 0; }
+}
+@media (min-width: 1280px) {
+  .fotos { grid-area: 1 / 3 / auto / -1; height: clamp(520px, 43vw, 640px); }
+  .cena .folha { grid-area: 1 / 1 / auto / span 3; margin: 0 0 var(--space-group); }
+  /* ajuste óptico: o título usa também o vão ao lado para caber em duas linhas */
+  .hero-texto h1 { margin-right: calc(var(--grid-gap) * -1); }
+}
+@media (min-width: 1280px) and (max-height: 800px) { .fotos { height: 560px; } }
+
+/* ===== SEGURADORAS ===== */
+.seguradoras { padding-top: var(--space-section-sm); }
+.seguradoras .container { row-gap: var(--space-stack); align-items: center; padding-bottom: var(--space-section-sm); border-bottom: var(--line); text-align: center; }
+.seguradoras ul { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-stack) var(--space-group); }
+.seguradoras img { width: auto; max-width: 104px; height: 28px; object-fit: contain; }
+@media (min-width: 1024px) {
+  .seguradoras .container { text-align: left; }
+  .seguradoras ul { justify-content: space-between; }
+}
+
+/* ===== ÍNDICE DE SEGUROS ===== */
+.fatos { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-micro) var(--space-group); }
+.fatos b { font-weight: 600; color: var(--texto); }
+.grupo { row-gap: var(--space-stack); padding-block: var(--space-group); border-top: 1px solid var(--marinho); }
+@media (min-width: 768px) {
+  .fatos { justify-content: flex-start; }
+}
+@media (min-width: 1024px) { .grupo li:first-child .linha { padding-top: 0; } .movimento .grupo > h3 { position: sticky; top: var(--topo-fixo); align-self: start; } }
+
+/* ===== SOBRE: números ===== */
+.numeros { display: grid; }
+.numeros > div { display: grid; gap: var(--space-micro); padding-block: var(--space-group); border-top: var(--line); }
+.numeros > div:first-child { border-color: var(--marinho); }
+.numeros dt { order: 2; color: var(--texto-secundario); }
+.numeros dd { font-variant-numeric: tabular-nums; }
+.tambor > span { display: inline-grid; }
+.tambor > span > span { grid-area: 1 / 1; will-change: transform, filter, opacity; }
+@media (min-width: 768px) {
+  .numeros > div { grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: baseline; gap: var(--grid-gap); }
+  .numeros > div > * { grid-column: span 4; }
+}
+@media (min-width: 1024px) { .numeros > div { grid-template-columns: repeat(7, minmax(0, 1fr)); } .numeros dt { grid-column: span 3; } }
+
+/* ===== COMO FUNCIONA ===== */
+.passos { display: grid; gap: var(--space-group) var(--grid-gap); counter-reset: passo; }
+.passos li { display: grid; gap: var(--space-inline); align-content: start; padding-top: var(--space-stack); border-top: 1px solid var(--marinho); counter-increment: passo; }
+.passos h3::before { content: counter(passo) ". "; color: var(--laranja-texto); }
+@media (min-width: 768px) { .passos--quatro { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .passos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .passos--quatro { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ===== COTAÇÃO ===== */
+.formulario { display: grid; gap: var(--space-group) var(--space-stack); }
+@media (min-width: 768px) {
+  .formulario { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .formulario > .largo { grid-column: 1 / -1; }
+  .formulario .btn { justify-self: start; }
+}
+
+.perguntas { display: grid; gap: var(--space-group); }
+.perguntas > legend { padding-bottom: var(--space-stack); }
+/* a prévia fica embaixo do texto, ao lado do formulário */
+@media (min-width: 1024px) {
+  .cotacao { grid-template-rows: auto 1fr; row-gap: var(--space-group); }
+  .cotacao > .col-7 { grid-area: 1 / 6 / span 2 / span 7; }
+  .cotacao > .previa { position: sticky; top: var(--topo-fixo); align-self: start; }
+}
+
+/* ===== SINISTRO ===== */
+.situacoes-escolha { display: grid; gap: var(--space-group); align-content: start; }
+.escolha--duas .opcao:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.situacoes-folhas { display: grid; gap: var(--space-group); align-content: start; }
+.situacao { display: grid; gap: var(--space-group); scroll-margin-top: var(--space-group); }
+.situacao-documentos { display: grid; gap: var(--space-tight); }
+@media (min-width: 768px) { .situacao .lista-certa { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-tight) var(--grid-gap); } }
+/* sem script todas as folhas ficam à vista */
+html:not(.js) .situacoes-escolha fieldset { display: none; }
+
+/* ===== DÚVIDAS ===== */
+@media (min-width: 1024px) { .fixo { position: sticky; top: var(--topo-fixo); align-self: start; } }
+
+/* ===== RODAPÉ ===== */
+.rodape { padding-block: var(--space-section-sm) var(--space-group); }
+.rodape .grade { row-gap: var(--space-block); text-align: center; }
+.rodape .logo { justify-content: center; margin: 0; }
+.rodape-marca { display: grid; gap: var(--space-stack); align-content: start; }
+.rodape-lista { display: grid; gap: var(--space-inline); align-content: start; }
+.rodape-lista :is(a, button) { display: inline-flex; align-items: center; min-height: var(--toque); }
+.rodape-pe { margin-top: var(--space-block); padding-top: var(--space-group); border-top: var(--line); text-align: center; }
+@media (hover: hover) { .rodape-lista :is(a, button) { transition: color var(--duration-quick) ease-out; } .rodape-lista :is(a, button):hover { color: var(--laranja-texto); } }
+@media (min-width: 768px) {
+  .rodape .grade { text-align: left; }
+  .rodape .logo { justify-content: flex-start; }
+  .rodape-seguros ul { columns: 2; column-gap: var(--grid-gap); }
+  .rodape-seguros li { break-inside: avoid; }
+  .rodape-lista :is(a, button) { min-height: 32px; }
+  .rodape-pe { text-align: left; }
+}
+
+/* ===== TOPO DAS PÁGINAS INTERNAS ===== */
+.topo { display: grid; gap: var(--space-stack); padding-block: var(--space-stack) var(--space-section-sm); }
+.topo--solto { padding-top: var(--space-section-sm); }
+.topo-texto { row-gap: var(--space-group); text-align: center; }
+.chamada { display: grid; gap: var(--space-group); align-content: start; text-align: center; }
+@media (min-width: 768px) { .topo-texto, .chamada { text-align: left; } }
+.hero--seguro .folha-titulo { padding-bottom: var(--space-stack); }
+.hero--seguro .lista-certa { font-size: var(--fs-small); }
+/* sem foto, a folha ocupa a coluna */
+.cena:not(:has(.fotos)) .folha { grid-column: 1 / -1; margin: 0; padding: var(--pad-card); }
+.cena:not(:has(.fotos)) .lista-certa { font-size: inherit; gap: var(--space-stack); }
+@media (min-width: 1280px) { .cena:not(:has(.fotos)) { min-height: 440px; } }
+
+/* ===== VITRINE: a foto troca conforme o grupo ===== */
+.vitrine { display: none; }
+.vitrine img, .vitrine-foto img { width: 100%; height: 100%; object-fit: cover; object-position: var(--foco); }
+.vitrine-foto { height: 240px; margin-bottom: var(--space-group); overflow: hidden; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); }
+.vitrine-grupos { display: grid; gap: var(--space-section); }
+.vitrine-grupo h2 { padding-bottom: var(--space-group); text-align: center; }
+@media (min-width: 768px) { .vitrine-grupo h2 { text-align: left; } }
+@media (min-width: 1024px) {
+  .vitrine { position: sticky; top: var(--topo-fixo); display: block; height: min(calc(100svh - var(--topo-fixo) - var(--space-group)), 720px); overflow: hidden; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--neutro-200); }
+  .vitrine img { position: absolute; inset: 0; }
+  .vitrine img + img { visibility: hidden; }
+  .vitrine-foto { display: none; }
+}
+
+/* ===== CENA: do pedido à apólice. Sem movimento, ficam só as três colunas ===== */
+.palco-folhas { display: none; }
+.movimento .passos-cena .grade { row-gap: var(--space-group); }
+.movimento .palco-folhas { position: relative; display: grid; place-items: center; height: 448px; overflow: clip; padding-bottom: var(--space-group); border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--papel); }
+.palco-nota { position: absolute; bottom: var(--space-stack); }
+.folha--cena { grid-area: 1 / 1; display: grid; gap: var(--space-tight); align-content: start; width: 208px; padding: var(--space-stack); visibility: hidden; }
+.folha--cena[data-pedido] { visibility: visible; }
+.folha--cena dl { font-size: var(--fs-small); }
+.folha--cena dl > div { padding-block: var(--space-inline); border-top: var(--line); }
+.folha--cena dt { color: var(--texto-secundario); }
+.folha--cena dd { font-weight: 500; }
+.folha-nome { display: grid; }
+.folha-nome > * { grid-area: 1 / 1; }
+.folha-nome [data-apolice] { opacity: 0; }
+.assinatura { display: grid; align-content: end; height: 56px; }
+.assinatura svg { width: 112px; height: 32px; fill: none; stroke: var(--marinho); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.assinatura .caption { border-top: 1px solid var(--neutro-500); }
+.movimento .passos-cena .passos { grid-template-columns: minmax(0, 1fr); gap: var(--space-stack); }
+.movimento .passos-cena li { position: relative; border-color: var(--fio); }
+.movimento .passos-cena li::after { content: ""; position: absolute; top: -1px; left: 0; width: 100%; height: 1px; background: var(--marinho); transform: scaleX(var(--p, 0)); transform-origin: left; }
+.passos button { padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+/* a etapa inteira é clicável */
+.passos button::after { content: ""; position: absolute; inset: 0; }
+.passos button:focus-visible { outline: 0; }
+.passos li:has(button:focus-visible) { outline: 2px solid var(--marinho); outline-offset: 4px; }
+.passos-cena li p { transition: color var(--duration-fast) var(--ease-in-out); }
+.passos-cena li.ativo p { color: var(--texto); }
+@media (min-width: 1024px) {
+  .movimento .passos-cena .grade { grid-template-rows: auto 1fr; align-items: start; }
+  .movimento .passos-cena :is(.cabecalho, .passos) { grid-column: 1 / span 5; }
+  .movimento .palco-folhas { grid-area: 1 / 6 / span 2 / span 7; height: 100%; min-height: 512px; }
+  .folha--cena { width: 29%; }
+  .movimento .passos-cena .passos { align-content: space-between; height: 100%; }
+}

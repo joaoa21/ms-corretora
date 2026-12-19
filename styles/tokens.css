@@ -1,0 +1,97 @@
+/* Única fonte de medidas, cores e movimento. Nenhum outro arquivo define esses valores. */
+:root {
+  /* ===== CORES: marca ===== */
+  --marinho: oklch(0.2531 0.084 263.58);
+  --marinho-hover: oklch(0.345 0.095 263.58);
+  --laranja: oklch(0.7147 0.1713 54.48);
+  --laranja-texto: oklch(0.5569 0.1539 46.08);
+  --marca-texto: oklch(0.8944 0.0748 65.97);
+
+  /* ===== CORES: neutros, todos no matiz do marinho ===== */
+  --branco: oklch(1 0 0);
+  --papel: oklch(0.957 0.006 264);
+  --neutro-200: oklch(0.893 0.018 264);
+  --neutro-500: oklch(0.6 0.035 264);
+  --neutro-600: oklch(0.52 0.042 264);
+  --neutro-700: oklch(0.443 0.049 264);
+  --fio: oklch(0.2531 0.084 263.58 / 0.12);
+
+  /* ===== CORES: papéis do texto e avisos ===== */
+  --texto: var(--marinho);
+  --texto-secundario: var(--neutro-700);
+  --texto-discreto: var(--neutro-600);
+  --texto-no-escuro: oklch(0.87 0.025 264);
+  --erro: oklch(0.5 0.182 29.5);
+  --sucesso: oklch(0.48 0.11 156);
+
+  /* ===== TIPOGRAFIA ===== */
+  --fonte-titulo: "STIX Two Text", "STIX reserva", Georgia, serif;
+  --fonte-texto: "Public Sans", "Public reserva", system-ui, sans-serif;
+  --fs-h1: clamp(2.25rem, 1.667rem + 2.59vw, 4rem);
+  --fs-h2: clamp(1.75rem, 1.333rem + 1.852vw, 3rem);
+  --fs-h3: clamp(1.375rem, 1.25rem + 0.556vw, 1.75rem);
+  --fs-h4: clamp(1.125rem, 1.083rem + 0.185vw, 1.25rem);
+  --fs-lead: clamp(1.125rem, 1.062rem + 0.278vw, 1.3125rem);
+  --fs-body: clamp(1rem, 0.9583rem + 0.185vw, 1.125rem);
+  --fs-small: clamp(0.875rem, 0.8542rem + 0.0926vw, 0.9375rem);
+  --fs-caption: clamp(0.75rem, 0.7292rem + 0.0926vw, 0.8125rem);
+
+  /* ===== ESPAÇAMENTO: do mais próximo ao mais distante ===== */
+  --space-micro: 4px;
+  --space-inline: 8px;
+  --space-tight: 12px;
+  --space-stack: 16px;
+  --space-group: clamp(24px, 1.333rem + 0.741vw, 32px);
+  --space-block: clamp(64px, 3.667rem + 1.481vw, 80px);
+  --space-section-sm: clamp(56px, 3rem + 2.222vw, 80px);
+  --space-section: clamp(80px, 4.333rem + 2.963vw, 112px);
+  --gutter: clamp(24px, 0.667rem + 3.704vw, 64px);
+  --pad-card: clamp(20px, 1rem + 1.111vw, 32px);
+  --pad-control-y: 12px;
+  --pad-control-x: 20px;
+
+  /* ===== GRID: 12 colunas de 72px com 32px entre elas em 1440px ===== */
+  --container: 1216px;
+  --container-text: 680px;
+  --colunas: 4;
+  --grid-gap: clamp(16px, 0.667rem + 1.481vw, 32px);
+  --line: 1px solid var(--fio);
+  --altura-nav: 64px;
+  --topo-fixo: calc(var(--altura-nav) + var(--space-group)); /* blocos que acompanham a rolagem param abaixo do menu */
+  --toque: 44px;
+  --controle: 48px;
+
+  /* ===== FORMAS ===== */
+  --raio-p: 4px;
+  --raio: 6px;
+  --canto-folha: 40px;
+  --canto-foto: clamp(96px, 4.333rem + 7.41vw, 176px);
+  --sombra-folha: 0 1px 2px oklch(0.2531 0.084 263.58 / 0.08), 0 16px 40px oklch(0.2531 0.084 263.58 / 0.16);
+  --sombra-botao: 0 6px 16px oklch(0.2531 0.084 263.58 / 0.24);
+  --sombra-botao-leve: 0 4px 12px oklch(0.2531 0.084 263.58 / 0.12);
+  --subida-botao: -3px;
+  --hover-botao: 350ms ease;
+  --marinho-leve: oklch(0.2531 0.084 263.58 / 0.07);
+  --icone: 24px;
+  --icone-p: 16px;
+  --traco: 1.5;
+  --traco-p: 2.25; /* 1,5px depois de reduzido para 16px */
+
+  /* ===== MOVIMENTO: transitions.dev ===== */
+  --duration-quick: 150ms;
+  --duration-fast: 250ms;
+  --duration-medium: 350ms;
+  --duration-slow: 400ms;
+  --duration-very-slow: 500ms;
+  --duration-marca: 700ms;
+  --duration-passagem: 4s;
+  --duration-foto: 900ms;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: ease-in-out;
+  --distance-micro: 4px;
+  --distance-small: 6px;
+  --distance-medium: 12px;
+  --blur-small: 2px;
+}
+@media (min-width: 768px) { :root { --colunas: 8; } }
+@media (min-width: 1024px) { :root { --colunas: 12; --altura-nav: 80px; } }

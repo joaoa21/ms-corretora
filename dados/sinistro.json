@@ -1,0 +1,72 @@
+{
+  "situacoes": [
+    { "id": "colisao", "rotulo": "Bati o carro ou a moto", "icone": "carro", "titulo": "Colisão de carro ou moto", "seguros": ["seguro-auto", "seguro-moto"],
+      "passos": ["Ligue o pisca-alerta, sinalize a via e veja se alguém se feriu. Com feridos, chame o SAMU no 192 e não mova os veículos até a chegada da autoridade.", "Sem feridos, tire os veículos da pista para não atrapalhar o trânsito. Fotografe antes a posição deles, as placas e os danos.", "Anote nome, telefone, placa e seguradora dos outros envolvidos e o contato de quem viu.", "Registre o boletim de ocorrência. Em muitos estados dá para fazer pela internet quando não há feridos.", "Avise a MS e a seguradora. Se o veículo não anda, peça o guincho pela assistência 24 horas."],
+      "documentos": ["CNH de quem dirigia", "Documento do veículo", "Boletim de ocorrência", "Fotos do local e dos danos", "Dados dos outros envolvidos"],
+      "cuidado": "Não autorize o conserto nem combine pagamento com o outro motorista antes da resposta da seguradora." },
+    { "id": "roubo", "rotulo": "Levaram meu veículo", "icone": "chave", "titulo": "Roubo ou furto de carro ou moto",
+      "passos": ["Vá para um lugar seguro e ligue para a polícia no 190 com a placa e o modelo.", "Se houver rastreador, acione a central dele na mesma hora.", "Registre o boletim de ocorrência e guarde o número.", "Avise a MS e a seguradora, que dirá quais documentos enviar.", "Se o veículo for encontrado, comunique antes de retirar do pátio ou levar para uma oficina."],
+      "documentos": ["Boletim de ocorrência", "Documento do veículo", "CNH e documentos do segurado", "Chaves, inclusive a reserva", "Contrato ou saldo do financiamento, se houver"],
+      "cuidado": "Continue pagando o financiamento até a seguradora concluir o caso. O atraso gera juros mesmo sem o veículo." },
+    { "id": "casa", "rotulo": "Problema em casa", "icone": "casa", "titulo": "Incêndio, roubo ou dano em casa", "seguros": ["seguro-residencial"],
+      "passos": ["Garanta que todos estão seguros. Em caso de incêndio ou risco de desabamento, chame os bombeiros no 193.", "Faça o que for possível para o dano não aumentar, como fechar o registro ou desligar a energia.", "Fotografe e filme tudo antes de limpar ou mexer.", "Em caso de roubo ou furto, registre o boletim de ocorrência com a lista do que foi levado.", "Avise a MS e a seguradora e espere a vistoria ou a liberação para consertar."],
+      "documentos": ["Documentos do segurado", "Fotos e vídeos dos danos", "Lista dos bens, com notas fiscais ou fotos", "Boletim de ocorrência, em caso de roubo", "Orçamentos ou laudo técnico, em danos elétricos"],
+      "cuidado": "Não jogue fora o que foi danificado. A seguradora pode pedir para ver, e mexer no local pode prejudicar a análise." },
+    { "id": "empresa", "rotulo": "Problema na empresa", "icone": "empresa", "titulo": "Incêndio, roubo ou dano na empresa", "seguros": ["seguro-empresarial"],
+      "passos": ["Proteja as pessoas e chame os bombeiros no 193 ou a polícia no 190, conforme o caso.", "Contenha o dano e isole a área, sem retirar equipamentos nem estoque.", "Fotografe tudo e anote a hora em que aconteceu e quem estava no local.", "Avise a MS e a seguradora antes de contratar reparo ou limpeza.", "Separe os registros de estoque e de faturamento. Eles servem para calcular o prejuízo e os lucros cessantes, se contratados."],
+      "documentos": ["Contrato social e CNPJ", "Boletim de ocorrência ou laudo dos bombeiros", "Notas fiscais dos bens e controle de estoque", "Orçamentos de reparo", "Balancetes, para lucros cessantes"],
+      "cuidado": "Guarde os comprovantes do que gastar para conter o dano. A lei prevê o reembolso dessas despesas, dentro de um limite." },
+    { "id": "carga", "rotulo": "Acidente ou roubo de carga", "icone": "carga", "titulo": "Acidente ou roubo de carga", "seguros": ["seguro-transporte-cargas"],
+      "passos": ["Cuide das pessoas. Com feridos, ligue para o 192. Na rodovia federal, a PRF atende no 191.", "Em caso de roubo, avise a polícia e a gerenciadora de risco na mesma hora.", "Proteja a carga que sobrou para evitar saque e novas perdas.", "Avise a MS e a seguradora e espere a orientação sobre vistoria e transbordo.", "Registre o boletim de ocorrência com o número dos documentos fiscais."],
+      "documentos": ["CT-e, MDF-e e notas fiscais da carga", "Comprovante da averbação do embarque", "Boletim de ocorrência", "CNH do motorista e documento do veículo", "Dados do rastreamento"],
+      "cuidado": "Não libere, venda nem descarte a carga danificada antes da vistoria da seguradora." },
+    { "id": "viagem", "rotulo": "Emergência em viagem", "icone": "aviao", "titulo": "Emergência durante a viagem", "seguros": ["seguro-viagem"],
+      "passos": ["Ligue para a central do seguro viagem, no número que está na apólice, e diga onde você está. Em risco de vida, procure primeiro o hospital mais próximo.", "Siga a indicação da central sobre hospital ou médico e anote o número do atendimento.", "Se precisar pagar, guarde receitas, laudos e recibos com o seu nome.", "Se a mala sumir, registre a ocorrência no balcão da companhia aérea antes de sair do aeroporto.", "Avise a MS, que acompanha o pedido de reembolso."],
+      "documentos": ["Apólice ou certificado do seguro", "Passaporte e passagens", "Relatório médico e receitas", "Recibos e notas originais", "Registro da bagagem feito na companhia aérea"],
+      "cuidado": "Sempre que der, fale com a central antes de ir ao hospital. Sem a autorização dela, parte da despesa pode ficar de fora." },
+    { "id": "vida", "rotulo": "Falecimento ou invalidez", "icone": "familia", "titulo": "Falecimento, invalidez ou doença grave", "seguros": ["seguro-de-vida"],
+      "passos": ["Em caso de falecimento, veja se a apólice tem assistência funeral e acione antes de contratar o serviço.", "Avise a MS. Se a família não encontrar a apólice, a gente ajuda a localizar a que foi contratada com a corretora.", "Reúna os documentos do segurado e de quem vai receber.", "Envie o pedido à seguradora e guarde o protocolo.", "Em invalidez ou doença grave, peça ao médico um relatório com o diagnóstico e as datas."],
+      "documentos": ["Certidão de óbito ou relatório médico", "Documentos do segurado", "Documentos e conta bancária dos beneficiários", "Certidão de casamento ou nascimento", "Boletim de ocorrência, em caso de acidente"],
+      "cuidado": "A indenização por morte não é herança. O pagamento não precisa esperar o inventário." },
+    { "id": "eletronicos", "rotulo": "Celular ou notebook", "icone": "celular", "titulo": "Roubo ou quebra de celular e notebook", "seguros": ["seguro-eletronicos"],
+      "passos": ["Em caso de roubo ou furto, bloqueie a linha, o aparelho e os aplicativos de banco.", "Registre o boletim de ocorrência com o IMEI ou o número de série e conte como aconteceu.", "Em caso de quebra ou líquido, desligue o aparelho e não tente consertar.", "Avise a MS e a seguradora, com fotos do dano.", "Leve só à assistência técnica que a seguradora indicar."],
+      "documentos": ["Nota fiscal do aparelho", "IMEI ou número de série", "Boletim de ocorrência, em caso de roubo", "Fotos do dano", "Documento do segurado"],
+      "cuidado": "Conserto feito por conta própria pode impedir a análise e deixar você sem a indenização." },
+    { "id": "reclamacao", "rotulo": "Reclamação de paciente ou cliente", "icone": "consultorio", "titulo": "Reclamação de paciente ou cliente", "seguros": ["seguro-responsabilidade-civil-medicos-dentistas", "seguro-e-o", "seguro-d-o", "seguro-responsabilidade-civil-geral"],
+      "passos": ["Avise a MS assim que receber a reclamação, mesmo que seja só uma mensagem ou uma notificação.", "Anote a data em que ela chegou. Processo e notificação têm prazo de resposta.", "Guarde tudo: prontuário, contrato, termo de consentimento, exames, e-mails e conversas.", "Espere a orientação da seguradora antes de responder por escrito.", "Combine com a seguradora quem fará a defesa. Algumas apólices deixam você escolher o advogado."],
+      "documentos": ["Notificação, citação ou mensagem recebida", "Prontuário ou registro do serviço", "Contrato e termo de consentimento", "Registro profissional, como CRM ou CRO", "Um relato dos fatos, com datas"],
+      "cuidado": "Não admita culpa, não ofereça devolver o dinheiro e não feche acordo sem a seguradora. Isso pode tirar a cobertura." }
+  ],
+  "quemFaz": {
+    "colunas": ["", "A MS", "A seguradora"],
+    "linhas": [
+      ["Aviso do sinistro", "Orienta você e ajuda a abrir o aviso", "Registra o aviso e informa o protocolo"],
+      ["Documentos", "Confere a lista com você antes do envio", "Diz o que precisa e analisa o que recebeu"],
+      ["Vistoria e análise", "Acompanha o andamento e cobra retorno", "Faz a vistoria e decide se há cobertura"],
+      ["Resposta", "Explica a decisão e, se for negada, ajuda no pedido de revisão", "Responde dentro do prazo da lei"],
+      ["Pagamento ou conserto", "Segue com você até o caso terminar", "Paga a indenização ou autoriza o conserto"]
+    ]
+  },
+  "prazos": [
+    { "titulo": "Até 30 dias para responder", "texto": "Contados do aviso com todos os documentos necessários. Se a seguradora não se manifestar no prazo, perde o direito de recusar a cobertura." },
+    { "titulo": "Até 30 dias para pagar", "texto": "Contados do reconhecimento da cobertura. Com atraso, há multa de 2%, correção e juros." },
+    { "titulo": "Pausa por falta de documento", "texto": "A seguradora pode pedir documentos extras, com justificativa, e o prazo para até a entrega. Em seguro de veículo, essa pausa só pode acontecer uma vez em cada etapa." },
+    { "titulo": "1 ano para ir à Justiça", "texto": "É o prazo do segurado, contado da negativa por escrito. Beneficiários e terceiros prejudicados têm 3 anos, contados de quando souberam do fato." }
+  ],
+  "negado": [
+    { "titulo": "Peça o motivo por escrito", "texto": "A seguradora precisa explicar a recusa e entregar os documentos em que se baseou, salvo os sigilosos." },
+    { "titulo": "Compare com a apólice", "texto": "A MS lê a resposta com você e confere a cobertura, as exclusões e o que foi informado na contratação." },
+    { "titulo": "Peça a reconsideração", "texto": "Envie o pedido com os documentos que faltaram ou que contestam o motivo. O prazo para ir à Justiça fica suspenso até a resposta, uma única vez." },
+    { "titulo": "Procure a ouvidoria e o consumidor.gov.br", "texto": "Se a recusa continuar, registre a reclamação na ouvidoria da seguradora e no site do governo. Depois disso, o caminho é falar com um advogado." }
+  ],
+  "duvidas": [
+    { "p": "O que é sinistro?", "r": "É quando acontece algo previsto no seguro, como uma batida, um roubo, um incêndio ou a reclamação de um cliente. A palavra também é usada para o processo de pedir a indenização." },
+    { "p": "Preciso fazer boletim de ocorrência?", "r": "Em roubo, furto e acidente com feridos, sim. Nos outros casos depende da seguradora, mas o registro ajuda a provar o que aconteceu. Em muitos estados ele pode ser feito pela internet." },
+    { "p": "Posso consertar antes da vistoria?", "r": "Só o que for urgente para o dano não aumentar, com fotos de antes e notas do que gastou. O resto espera a autorização da seguradora." },
+    { "p": "O seguro paga se a culpa da batida foi minha?", "r": "Em geral, sim. A cobertura de colisão cuida do seu carro e a de danos a terceiros cuida do prejuízo dos outros, se você contratou as duas. Dirigir sob efeito de álcool ou causar o acidente de propósito pode tirar o direito." },
+    { "p": "Pago franquia se a culpa foi do outro motorista?", "r": "Se você usar o seu seguro para consertar o carro, sim. A alternativa é pedir o conserto ao outro motorista ou ao seguro dele. A MS ajuda a comparar os dois caminhos." },
+    { "p": "Quando é perda total?", "r": "Quando o conserto custa mais do que um percentual do valor do veículo definido na apólice, que costuma ser 75%. Nesse caso a seguradora paga a indenização integral e não há conserto." },
+    { "p": "Usar a assistência 24 horas tira o bônus?", "r": "Normalmente não. Guincho, chaveiro e troca de pneu são serviços, não sinistro. O que costuma reduzir o bônus na renovação é receber indenização por colisão, roubo ou danos a terceiros." },
+    { "p": "Demorei para avisar. Perdi o direito?", "r": "Não necessariamente. A lei manda avisar logo, e a demora pode reduzir a indenização se tiver aumentado o prejuízo. Avise assim que puder e explique o motivo do atraso." }
+  ]
+}

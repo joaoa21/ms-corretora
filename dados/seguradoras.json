@@ -1,0 +1,37 @@
+{
+  "conferido": "18 de dezembro de 2026",
+  "lista": [
+    { "nome": "Porto", "logo": ["porto.webp", 350, 112], "fonte": "portoseguro.com.br/beneficios/assistencia-24h-para-o-seu-carro", "telefones": [
+      { "uso": "Central 24 horas", "numero": "4004 76786", "onde": "Capitais e regiões metropolitanas" },
+      { "uso": "Central 24 horas", "numero": "0300 337 6786", "onde": "Demais cidades" },
+      { "uso": "WhatsApp", "numero": "(11) 3003-9303", "onde": "Assistência e sinistro", "whatsapp": true }
+    ] },
+    { "nome": "Azul Seguros", "logo": ["azul.webp", 184, 112], "fonte": "portoseguro.com.br/azul", "telefones": [
+      { "uso": "Sinistro e assistência 24 horas", "numero": "4004 3700", "onde": "Capitais e grandes centros" },
+      { "uso": "Sinistro e assistência 24 horas", "numero": "0300 123 2985", "onde": "Demais cidades" },
+      { "uso": "WhatsApp 24 horas", "numero": "(21) 3906-2985", "onde": "Todo o Brasil", "whatsapp": true }
+    ] },
+    { "nome": "Tokio Marine", "logo": ["tokio.webp", 415, 112], "fonte": "tokiomarine.com.br/telefones, /assistencia-24h e /sinistros", "telefones": [
+      { "uso": "Assistência 24 horas e sinistro", "numero": "0800 31 86546", "onde": "Sinistro de segunda a sexta, das 8h às 20h" },
+      { "uso": "Seguro viagem", "numero": "0800 771 2165", "onde": "Ligação do Brasil" },
+      { "uso": "Seguro viagem", "numero": "+55 11 4334-9132", "onde": "Ligação do exterior" }
+    ] },
+    { "nome": "Allianz", "logo": ["allianz.webp", 436, 112], "fonte": "allianz.com.br/contato.html", "telefones": [
+      { "uso": "Assistência 24 horas", "numero": "08000 130 700", "onde": "Carro, moto e caminhão" },
+      { "uso": "Assistência 24 horas", "numero": "08000 177 178", "onde": "Casa, condomínio e empresa" },
+      { "uso": "Sinistro de vida e outros seguros", "numero": "0800 777 7243", "onde": "Segunda a sexta, das 8h às 20h" }
+    ] },
+    { "nome": "Yelum", "logo": ["yelum.svg", 496, 162], "fonte": "yelumseguros.com.br/Pages/atendimento/nossos-telefones.aspx e /Ajuda/sinistro-auto-perda-parcial-cliente.aspx", "telefones": [
+      { "uso": "Assistência 24 horas", "numero": "0800 701 4120", "onde": "Carro sem condições de rodar" },
+      { "uso": "WhatsApp", "numero": "(11) 3206-1414", "onde": "Assistência de carro e casa e aviso de sinistro", "whatsapp": true }
+    ] },
+    { "nome": "HDI", "logo": ["hdi.svg", 288, 115], "fonte": "hdiseguros.com.br/contato/telefones-uteis", "telefones": [
+      { "uso": "Sinistro", "numero": "3003-5390", "onde": "Regiões metropolitanas" },
+      { "uso": "Sinistro", "numero": "0800 434 4340", "onde": "Demais cidades" },
+      { "uso": "WhatsApp 24 horas", "numero": "(11) 99524-8188", "onde": "Guincho e assistência para a casa", "whatsapp": true }
+    ] },
+    { "nome": "Unimed", "logo": ["unimed.svg", 522, 216], "fonte": "segurosunimed.com.br/canais-de-atendimento/pessoa-fisica-pf", "telefones": [
+      { "uso": "Central de relacionamento", "numero": "0800 016 6633", "onde": "Segunda a sexta, das 8h às 20h" }
+    ] }
+  ]
+}

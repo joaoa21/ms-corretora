@@ -2,29 +2,16 @@
   {
     "slug": "seguro-de-vida",
     "nome": "Seguro de Vida",
-    "curto": "Vida",
+    "chamada": "Seguro de Vida",
     "opcaoFormulario": "Seguro de Vida",
-    "cor": "navy",
-    "titulo": "Seguro de Vida: proteção financeira para sua família | MS Corretora",
+    "foto": "familia",
+    "titulo": "Seguro de Vida: proteção financeira para sua família",
     "descricao": "Seguro de vida com cobertura para morte, invalidez e doenças graves. Compare as principais seguradoras e peça sua cotação com a MS Corretora.",
-    "h1": "Seguro de Vida: tranquilidade para quem você <span>ama</span>",
+    "h1": "Seguro de Vida para proteger quem depende de você",
+    "lead": "Paga uma indenização à sua família em caso de morte, invalidez ou doença grave.",
     "intro": [
       "O seguro de vida garante que a sua família mantenha o padrão de vida se algo acontecer com você. A indenização ajuda a pagar contas, quitar dívidas, custear os estudos dos filhos e dar tempo para a família se reorganizar.",
-      "Comparamos as opções das principais seguradoras do país e montamos a cobertura no tamanho da sua necessidade e do seu bolso, sem exageros e sem faltar o essencial."
-    ],
-    "destaques": [
-      {
-        "valor": "24h",
-        "texto": "assistência funeral e apoio à família"
-      },
-      {
-        "valor": "0",
-        "texto": "burocracia: contratação digital"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas na cotação"
-      }
+      "Comparamos as opções das principais seguradoras do país e montamos a cobertura no tamanho da sua necessidade e do seu bolso."
     ],
     "coberturas": [
       {
@@ -52,6 +39,24 @@
         "texto": "É possível estender parte das coberturas para a família na mesma apólice."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Idade e saúde",
+        "texto": "A idade na contratação e as respostas da declaração de saúde pesam mais que qualquer outro item."
+      },
+      {
+        "titulo": "Profissão e hábitos",
+        "texto": "Atividades de risco, esportes radicais e o hábito de fumar aumentam o valor."
+      },
+      {
+        "titulo": "Valor da indenização",
+        "texto": "Quanto maior o capital contratado para a família, maior a mensalidade."
+      },
+      {
+        "titulo": "Coberturas escolhidas",
+        "texto": "Invalidez, doenças graves e diárias por incapacidade são somadas à cobertura de morte."
+      }
+    ],
     "idealPara": [
       "Quem tem filhos, cônjuge ou pais que dependem da sua renda",
       "Autônomos e profissionais liberais sem a proteção de um empregador",
@@ -65,6 +70,10 @@
     ],
     "faq": [
       {
+        "p": "Quanto custa um seguro de vida?",
+        "r": "O preço depende da sua idade, da saúde, da profissão, do valor da indenização e das coberturas. Não dá para estimar só pelo valor segurado: duas pessoas que contratam R$ 500 mil pagam mensalidades diferentes. Com a sua idade e a indenização desejada, já conseguimos iniciar a cotação."
+      },
+      {
         "p": "Preciso fazer exame médico para contratar?",
         "r": "Na maioria dos casos, não. Para os valores mais comuns, basta responder a uma declaração de saúde. Exames só costumam ser pedidos para capitais segurados altos ou quando a declaração indica alguma condição a avaliar."
       },
@@ -75,35 +84,88 @@
       {
         "p": "Qual valor de cobertura devo contratar?",
         "r": "Uma referência comum é algo entre 3 e 5 anos da sua renda anual, somado às dívidas que você deixaria. Na cotação, a gente faz essa conta junto com você e mostra quanto custa cada faixa de valor."
+      },
+      {
+        "p": "O seguro de vida cobre morte natural?",
+        "r": "Cobre, quando a apólice inclui morte por qualquer causa. Existe um produto mais barato, o seguro de acidentes pessoais, que só paga em caso de acidente. Confira na proposta qual dos dois você está contratando."
+      },
+      {
+        "p": "Seguro de vida tem carência?",
+        "r": "Pode ter. A carência precisa estar no contrato e não pode passar da metade da vigência. Não há carência para morte por acidente. Em caso de suicídio, a lei prevê dois anos a partir da contratação."
+      },
+      {
+        "p": "O seguro de vida entra no inventário?",
+        "r": "Não. Pela Lei 15.040/2024, a indenização por morte não é considerada herança. Ela vai direto para os beneficiários, sem esperar a divisão dos bens, e não responde pelas dívidas de quem morreu."
+      },
+      {
+        "p": "Quem recebe se eu não indicar um beneficiário?",
+        "r": "A lei divide: metade vai para o cônjuge, se houver, e o restante para os demais herdeiros. Para decidir você mesmo quem recebe e quanto, indique os beneficiários na apólice e atualize a lista quando a família mudar."
+      },
+      {
+        "p": "Precisa declarar seguro de vida no imposto de renda?",
+        "r": "Quem recebe a indenização por morte informa o valor como rendimento isento, sem pagar imposto sobre ele. As mensalidades de um seguro de vida comum não são dedutíveis. Planos com resgate têm regra própria, por isso confirme com um contador."
+      },
+      {
+        "p": "Empresa é obrigada a oferecer seguro de vida?",
+        "r": "Não há uma lei geral que obrigue, mas a convenção coletiva da categoria pode exigir. Para estagiários, a lei do estágio obriga o seguro contra acidentes pessoais. Verifique a convenção da sua atividade antes de contratar."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-residencial",
+      "seguro-auto",
+      "seguro-viagem"
+    ],
+    "naoCobre": [
+      "Doença que você já tinha e omitiu de propósito na contratação",
+      "Morte ou invalidez por doença, se a apólice for só de acidentes pessoais",
+      "Eventos dentro do prazo de carência, quando houver",
+      "Suicídio nos dois primeiros anos do contrato",
+      "Esportes e atividades de risco que não foram declarados"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Para quem",
+        "pergunta": "Quem o seguro vai proteger?",
+        "opcoes": [
+          "Só a mim",
+          "A mim e à família",
+          "Funcionários"
+        ]
+      },
+      {
+        "rotulo": "Idade",
+        "pergunta": "Qual a sua faixa de idade?",
+        "opcoes": [
+          "Até 30",
+          "31 a 45",
+          "46 a 60",
+          "Mais de 60"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "a data de nascimento, a profissão e uma ideia das despesas mensais da família"
   },
   {
     "slug": "seguro-residencial",
     "nome": "Seguro Residencial",
-    "curto": "Residencial",
+    "chamada": "Seguro Residencial",
     "opcaoFormulario": "Residencial",
-    "cor": "orange",
-    "titulo": "Seguro Residencial para casa e apartamento | MS Corretora",
+    "foto": "casa",
+    "titulo": "Seguro Residencial para casa e apartamento",
     "descricao": "Seguro residencial contra incêndio, roubo, danos elétricos e mais, com assistência 24h de chaveiro, encanador e eletricista. Cote com a MS Corretora.",
-    "h1": "Seguro Residencial: seu lar protegido por <span>pouco</span> por mês",
+    "h1": "Seguro Residencial para casa ou apartamento",
+    "lead": "Cobre o imóvel e o que está dentro dele, com assistência de chaveiro, encanador e eletricista.",
     "intro": [
-      "O seguro residencial custa menos do que muita gente imagina, em geral uma fração do valor do condomínio, e cobre tanto o imóvel quanto o que está dentro dele. Vale para casa ou apartamento, próprio ou alugado.",
-      "Além das coberturas contra imprevistos grandes, ele traz assistências do dia a dia, como chaveiro, encanador e eletricista, que sozinhas já costumam pagar o seguro."
-    ],
-    "destaques": [
-      {
-        "valor": "24h",
-        "texto": "chaveiro, encanador e eletricista"
-      },
-      {
-        "valor": "0",
-        "texto": "vistoria na maioria dos casos"
-      },
-      {
-        "valor": "100%",
-        "texto": "digital, da cotação à apólice"
-      }
+      "O seguro residencial cobre tanto o imóvel quanto o que está dentro dele. Vale para casa ou apartamento, próprio ou alugado.",
+      "Além das coberturas contra imprevistos grandes, ele traz assistências do dia a dia, como chaveiro, encanador e eletricista."
     ],
     "coberturas": [
       {
@@ -131,6 +193,24 @@
         "texto": "Chaveiro, encanador, eletricista, vidraceiro e até conserto de eletrodomésticos, sem custo adicional."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Tipo de imóvel",
+        "texto": "Casa costuma custar mais que apartamento, e imóvel que fica fechado parte do ano também."
+      },
+      {
+        "titulo": "Localização",
+        "texto": "O histórico de roubo, vendaval e alagamento da região entra na conta."
+      },
+      {
+        "titulo": "Valor segurado",
+        "texto": "É o custo de reconstruir o imóvel e repor os bens, sem contar o terreno."
+      },
+      {
+        "titulo": "Coberturas adicionais",
+        "texto": "Roubo, danos elétricos, alagamento e responsabilidade civil são somados à cobertura básica."
+      }
+    ],
     "idealPara": [
       "Proprietários de casas e apartamentos",
       "Inquilinos, que podem segurar os próprios bens e a responsabilidade civil",
@@ -153,36 +233,83 @@
       },
       {
         "p": "Quanto custa um seguro residencial?",
-        "r": "Varia com o tamanho, a localização e as coberturas, mas para a maioria dos imóveis fica entre algumas dezenas e poucas centenas de reais por ano. É um dos seguros com melhor relação entre custo e proteção."
+        "r": "Depende do tipo de imóvel, da localização, do custo de reconstruir a casa e das coberturas escolhidas. Como a base do cálculo é a reconstrução, e não o preço de venda, o valor do terreno fica fora da conta."
+      },
+      {
+        "p": "Seguro residencial é obrigatório?",
+        "r": "Para quem mora em casa própria quitada, não. No financiamento imobiliário, o banco exige o seguro habitacional, que é outro produto. No aluguel, a lei deixa o seguro contra incêndio com o proprietário, mas o contrato pode passar esse custo para o inquilino."
+      },
+      {
+        "p": "Qual a diferença entre seguro residencial e seguro habitacional?",
+        "r": "O habitacional acompanha o financiamento: quita a dívida em caso de morte ou invalidez e cobre danos à estrutura do imóvel. O residencial é opcional e protege também o que está dentro de casa, como móveis e eletrônicos, além dos danos que você causar a vizinhos."
+      },
+      {
+        "p": "O seguro do condomínio já protege o meu apartamento?",
+        "r": "Só em parte. O seguro do condomínio é obrigatório e cobre a estrutura do prédio. Móveis, eletrônicos, roubo dentro do apartamento e danos ao vizinho ficam por conta do seguro residencial de cada morador."
+      },
+      {
+        "p": "O seguro residencial cobre infiltração e vazamento?",
+        "r": "Depende da causa e da cobertura contratada. Rompimento repentino de tubulação pode ser coberto, se a apólice tiver essa garantia. Infiltração por falta de manutenção ou desgaste normalmente fica de fora."
+      },
+      {
+        "p": "O seguro residencial cobre placa solar?",
+        "r": "Pode cobrir, mas não presuma que está incluída. Informe o sistema e o valor dele na cotação, para a proposta dizer se as placas entram e contra quais danos, como granizo, vendaval e raio."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-de-vida",
+      "seguro-eletronicos",
+      "seguro-auto"
+    ],
+    "naoCobre": [
+      "Infiltração e desgaste por falta de manutenção",
+      "Furto simples, sem sinal de arrombamento",
+      "Alagamento e vendaval, quando não foram contratados",
+      "Estoque e equipamento de trabalho guardados em casa",
+      "Dinheiro, joias e obras de arte, salvo se previstos na apólice"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Imóvel",
+        "pergunta": "Que tipo de imóvel é?",
+        "opcoes": [
+          "Casa",
+          "Apartamento"
+        ]
+      },
+      {
+        "rotulo": "Ocupação",
+        "pergunta": "O imóvel é seu?",
+        "opcoes": [
+          "Próprio",
+          "Alugado"
+        ]
+      },
+      {
+        "rotulo": "Uso",
+        "pergunta": "Como ele é usado?",
+        "opcoes": [
+          "Moradia",
+          "Veraneio",
+          "Aluguel por temporada"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CEP, o valor aproximado para reconstruir o imóvel e o dos bens de dentro"
   },
   {
     "slug": "seguro-auto",
     "nome": "Seguro Auto",
-    "curto": "Auto",
+    "chamada": "Seguro Auto",
     "opcaoFormulario": "Seguro Auto",
-    "cor": "navy",
-    "titulo": "Seguro Auto: compare as melhores seguradoras | MS Corretora",
-    "descricao": "Seguro auto com cobertura contra roubo, colisão e terceiros, assistência 24h e carro reserva. Compare seguradoras e cote com a MS Corretora.",
-    "h1": "Seguro Auto: o melhor preço entre as grandes <span>seguradoras</span>",
+    "foto": "carro",
+    "titulo": "Seguro Auto: cotação em várias seguradoras",
+    "descricao": "Cotação de seguro auto em várias seguradoras: roubo, colisão, terceiros, assistência 24h e carro reserva. Compare preços e cote com a MS Corretora.",
+    "h1": "Seguro Auto em várias seguradoras",
+    "lead": "Cobre batida, roubo e danos a terceiros. A MS mostra lado a lado o que muda em cada proposta.",
     "intro": [
       "O preço do seguro auto varia bastante de uma seguradora para outra, para o mesmo carro e o mesmo motorista. Por isso comparar faz tanta diferença: cotamos nas principais seguradoras e mostramos lado a lado o que cada uma cobre e quanto custa.",
-      "Você escolhe o nível de proteção, do básico contra terceiros ao completo com carro reserva e vidros, e nós cuidamos de tudo, inclusive se precisar acionar o seguro."
-    ],
-    "destaques": [
-      {
-        "valor": "24h",
-        "texto": "guincho e assistência em todo o Brasil"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas na cotação"
-      },
-      {
-        "valor": "0",
-        "texto": "burocracia: nós acionamos o sinistro por você"
-      }
+      "Você escolhe o nível de proteção, do básico contra terceiros ao completo com carro reserva e vidros, e a MS acompanha você se precisar acionar o seguro."
     ],
     "coberturas": [
       {
@@ -210,6 +337,24 @@
         "texto": "Indenização por morte ou invalidez e reembolso de despesas médicas dos ocupantes do veículo."
       }
     ],
+    "preco": [
+      {
+        "titulo": "O veículo",
+        "texto": "Modelo, ano, valor na tabela FIPE, custo das peças e frequência de roubo daquele carro."
+      },
+      {
+        "titulo": "Quem dirige",
+        "texto": "Idade, tempo de habilitação e histórico de sinistros de quem usa o carro."
+      },
+      {
+        "titulo": "Uso e endereço",
+        "texto": "Onde o carro circula e dorme, se há garagem e se é usado para trabalho ou aplicativo."
+      },
+      {
+        "titulo": "Cobertura e franquia",
+        "texto": "Limite para terceiros, carro reserva, vidros e o valor da franquia mudam a mensalidade."
+      }
+    ],
     "idealPara": [
       "Carros de uso pessoal e familiar, novos ou usados",
       "Motoristas de aplicativo, com cobertura para uso comercial",
@@ -223,45 +368,109 @@
     ],
     "faq": [
       {
+        "p": "Quanto custa um seguro auto?",
+        "r": "Não existe valor de tabela: o mesmo carro tem preços diferentes conforme quem dirige, onde ele dorme, o uso, as coberturas e a franquia. Por isso a comparação precisa ser feita com as mesmas coberturas em todas as propostas. Com os dados do carro e do motorista, a gente cota em várias seguradoras."
+      },
+      {
         "p": "O que é cobertura compreensiva?",
         "r": "É a mais completa: cobre colisão, incêndio, roubo e furto do seu veículo, além de danos a terceiros e assistência. Existem opções mais básicas, como só roubo e incêndio ou só terceiros, para quem quer pagar menos."
       },
       {
         "p": "Carro usado ou antigo pode ser segurado?",
-        "r": "Sim. A maioria das seguradoras aceita veículos com até 20 ou 25 anos, e alguns aceitam mais. O valor da indenização segue a tabela FIPE do mês do sinistro."
+        "r": "Sim. A maioria das seguradoras aceita veículos com até 20 ou 25 anos, e algumas aceitam mais. O valor da indenização segue a tabela FIPE do mês do sinistro."
       },
       {
         "p": "Como funciona em caso de batida?",
         "r": "Você entra em contato com a gente e nós abrimos o sinistro na seguradora, orientamos sobre a documentação e acompanhamos o conserto até a entrega do carro. A assistência 24h da seguradora atende no local da ocorrência."
+      },
+      {
+        "p": "O seguro auto cobre enchente, granizo e queda de árvore?",
+        "r": "Em geral, sim, quando você contrata a cobertura compreensiva. Opções mais básicas, como só roubo e furto ou só terceiros, deixam esses danos de fora. Confira a lista de riscos cobertos na proposta, porque ela muda entre as seguradoras."
+      },
+      {
+        "p": "Como funciona a franquia do seguro de carro?",
+        "r": "A franquia é a parte do conserto que fica por sua conta. Se o reparo custa menos que ela, não compensa acionar o seguro. Se custa mais, você paga a franquia e a seguradora paga o restante. Na perda total ou no roubo, a cobrança depende do contrato, então confira antes de assinar."
+      },
+      {
+        "p": "Outra pessoa pode dirigir o meu carro?",
+        "r": "Pode, mas quem usa o carro com frequência precisa ser informado na contratação, principalmente motoristas jovens. A seguradora calcula o preço com essas respostas, e omitir a informação de propósito pode fazer você perder o direito à indenização."
+      },
+      {
+        "p": "Qual a diferença entre seguro auto e proteção veicular?",
+        "r": "No seguro, uma seguradora autorizada pela SUSEP assume o risco e a indenização está prevista na apólice. Na proteção veicular, você entra em uma associação e os prejuízos são divididos entre os participantes. A Lei Complementar 213/2025 colocou essas associações sob supervisão da SUSEP, mas os dois produtos continuam diferentes."
+      },
+      {
+        "p": "Carro de aplicativo pode ter seguro?",
+        "r": "Pode. O uso para transporte de passageiros ou entregas precisa ser informado na cotação, porque muda o preço e nem toda seguradora aceita. Um seguro contratado para uso particular pode não cobrir um acidente durante o trabalho."
+      },
+      {
+        "p": "Seguro de carro é obrigatório no Brasil?",
+        "r": "Não. O seguro auto é opcional, e o antigo seguro obrigatório, o DPVAT, não está em vigor. Sem seguro, os prejuízos que você causar a outras pessoas saem do seu bolso, e por isso a cobertura de terceiros costuma ser a primeira a considerar."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-moto",
+      "seguro-residencial",
+      "seguro-de-vida"
+    ],
+    "naoCobre": [
+      "Desgaste, falta de manutenção e defeito mecânico",
+      "Motorista sem habilitação ou sob efeito de álcool",
+      "Uso em aplicativo ou trabalho que não foi informado",
+      "Objetos deixados dentro do carro",
+      "Roubo, enchente e colisão, quando você contrata só a cobertura para terceiros"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Uso",
+        "pergunta": "Como você usa o carro?",
+        "opcoes": [
+          "Particular",
+          "Trabalho",
+          "Aplicativo"
+        ]
+      },
+      {
+        "rotulo": "Garagem",
+        "pergunta": "Onde o carro dorme?",
+        "opcoes": [
+          "Garagem fechada",
+          "Estacionamento",
+          "Na rua"
+        ]
+      },
+      {
+        "rotulo": "Ano",
+        "pergunta": "Qual a idade do carro?",
+        "opcoes": [
+          "Zero km",
+          "Até 5 anos",
+          "Mais de 5 anos"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "a placa ou o modelo do carro, a CNH de quem mais dirige e o CEP onde ele dorme"
   },
   {
     "slug": "seguro-eletronicos",
     "nome": "Seguro de Eletrônicos",
-    "curto": "Eletrônicos",
+    "chamada": "Seguro de Eletrônicos",
     "opcaoFormulario": "Eletrônicos",
-    "cor": "orange",
-    "titulo": "Seguro para Celular, Notebook e Eletrônicos | MS Corretora",
+    "titulo": "Seguro para Celular, Notebook e Eletrônicos",
     "descricao": "Seguro para celular, notebook, tablet, câmera e TV contra quebra acidental, roubo e danos por líquido. Peça sua cotação com a MS Corretora.",
-    "h1": "Seguro de Eletrônicos: proteção para o que você <span>usa</span> todo dia",
+    "h1": "Seguro para celular, notebook e outros eletrônicos",
+    "lead": "Cobre quebra acidental, roubo e danos por líquido em aparelhos novos e seminovos.",
     "intro": [
       "Celular, notebook e tablet acompanham você o dia inteiro e estão expostos a quedas, roubos e acidentes com líquido. Quando acontece, o prejuízo é alto e imediato.",
-      "O seguro de eletrônicos cobre o conserto ou a reposição do aparelho, por um valor mensal pequeno em relação ao que ele custa. Cotamos em mais de uma seguradora para achar a melhor condição."
-    ],
-    "destaques": [
-      {
-        "valor": "48h",
-        "texto": "prazo médio para análise do sinistro"
-      },
-      {
-        "valor": "100%",
-        "texto": "online: contratação e acionamento pelo celular"
-      },
-      {
-        "valor": "+5",
-        "texto": "tipos de aparelho aceitos"
-      }
+      "O seguro de eletrônicos cobre o conserto ou a reposição do aparelho, por um valor mensal pequeno em relação ao que ele custa. Cotamos em mais de uma seguradora e mostramos a diferença entre as propostas."
     ],
     "coberturas": [
       {
@@ -289,6 +498,24 @@
         "texto": "Em caso de perda total, você recebe um aparelho equivalente ou o valor para comprar outro."
       }
     ],
+    "preco": [
+      {
+        "titulo": "O aparelho",
+        "texto": "Marca, modelo e valor na nota fiscal são a base do cálculo."
+      },
+      {
+        "titulo": "Tempo de uso",
+        "texto": "Aparelhos mais novos têm mais opções de seguradora."
+      },
+      {
+        "titulo": "Coberturas",
+        "texto": "Só quebra custa menos que quebra, roubo e danos por líquido juntos."
+      },
+      {
+        "titulo": "Franquia",
+        "texto": "É o percentual que fica por sua conta em cada sinistro."
+      }
+    ],
     "idealPara": [
       "Celulares e notebooks de alto valor, novos ou seminovos",
       "Quem usa o aparelho para trabalhar e não pode ficar sem ele",
@@ -302,6 +529,10 @@
     ],
     "faq": [
       {
+        "p": "Quanto custa um seguro de celular?",
+        "r": "O cálculo parte do modelo, do valor e do tempo de uso do aparelho, e muda conforme as coberturas. Some a franquia à conta: um seguro com mensalidade baixa e franquia alta pode sair mais caro quando você precisar usar."
+      },
+      {
         "p": "Posso segurar um celular que já tenho há um tempo?",
         "r": "Depende da idade do aparelho. A maior parte das seguradoras aceita aparelhos com até 12 meses da nota fiscal; algumas vão além. Na cotação, verificamos as opções disponíveis para o seu modelo."
       },
@@ -312,35 +543,79 @@
       {
         "p": "Como aciono o seguro se quebrar a tela?",
         "r": "Você comunica o sinistro pelo aplicativo ou site da seguradora, envia fotos e a nota fiscal, e a seguradora indica a assistência técnica ou faz a reposição. A gente acompanha o processo com você."
+      },
+      {
+        "p": "O seguro celular cobre furto?",
+        "r": "O furto qualificado, com sinais de arrombamento, costuma ser coberto. O furto simples, quando você só percebe depois que o aparelho sumiu, quase sempre fica de fora ou exige uma cobertura específica. Perda também não costuma ser coberta."
+      },
+      {
+        "p": "Precisa de nota fiscal para fazer seguro de celular?",
+        "r": "Na maioria das seguradoras, sim, porque a nota comprova a compra, o modelo e o valor. Se você perdeu a sua, peça a segunda via na loja antes de contratar."
+      },
+      {
+        "p": "O programa Celular Seguro do governo é um seguro?",
+        "r": "Não. O Celular Seguro é um serviço gratuito do governo federal para bloquear o aparelho, a linha e aplicativos depois de roubo, furto ou perda. Ele não paga indenização. Os dois se complementam."
+      },
+      {
+        "p": "O seguro residencial já cobre notebook e celular?",
+        "r": "Em parte. Ele pode cobrir os aparelhos contra incêndio, roubo e danos elétricos dentro de casa. Queda, tela quebrada, líquido e roubo na rua normalmente pedem um seguro próprio para o aparelho."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-residencial",
+      "seguro-viagem",
+      "seguro-empresarial"
+    ],
+    "naoCobre": [
+      "Furto simples, sem violência nem arrombamento",
+      "Perda ou esquecimento do aparelho",
+      "Riscos e desgaste que não afetam o funcionamento",
+      "Defeito de fabricação, que é da garantia",
+      "Conserto feito sem autorização da seguradora"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Aparelho",
+        "pergunta": "Qual aparelho você quer proteger?",
+        "opcoes": [
+          "Celular",
+          "Notebook",
+          "Tablet",
+          "Outro"
+        ]
+      },
+      {
+        "rotulo": "Tempo de uso",
+        "pergunta": "Há quanto tempo você tem?",
+        "opcoes": [
+          "Novo",
+          "Até 1 ano",
+          "Mais de 1 ano"
+        ]
+      },
+      {
+        "rotulo": "Nota fiscal",
+        "pergunta": "Você tem a nota fiscal?",
+        "opcoes": [
+          "Sim",
+          "Não"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "a marca, o modelo e a nota fiscal do aparelho"
   },
   {
     "slug": "seguro-viagem",
     "nome": "Seguro Viagem",
-    "curto": "Viagem",
+    "chamada": "Seguro Viagem",
     "opcaoFormulario": "Seguro Viagem",
-    "cor": "navy",
-    "titulo": "Seguro Viagem Nacional e Internacional | MS Corretora",
+    "titulo": "Seguro Viagem Nacional e Internacional",
     "descricao": "Seguro viagem com despesas médicas, bagagem e cancelamento, aceito no Tratado de Schengen. Compare planos e cote com a MS Corretora.",
-    "h1": "Seguro Viagem: viaje tranquilo para qualquer <span>destino</span>",
+    "h1": "Seguro Viagem para o Brasil e o exterior",
+    "lead": "Cobre despesas médicas, bagagem e cancelamento, de um fim de semana a um intercâmbio.",
     "intro": [
-      "Um atendimento médico simples no exterior pode custar milhares de dólares, e a maioria dos planos de saúde brasileiros não cobre fora do país. O seguro viagem resolve isso por um valor diário baixo, além de proteger você contra extravio de bagagem e cancelamentos.",
+      "Um atendimento médico simples no exterior pode custar milhares de dólares, e a maioria dos planos de saúde brasileiros não cobre fora do país. O seguro viagem cobre essas despesas e também protege contra extravio de bagagem e cancelamentos.",
       "Comparamos os planos de várias seguradoras conforme o destino, a duração e o perfil da viagem, de um fim de semana no Brasil a um intercâmbio de um ano."
-    ],
-    "destaques": [
-      {
-        "valor": "24h",
-        "texto": "central de atendimento em português"
-      },
-      {
-        "valor": "€30 mil",
-        "texto": "cobertura mínima exigida na Europa, já incluída"
-      },
-      {
-        "valor": "1 min",
-        "texto": "para emitir a apólice, até no aeroporto"
-      }
     ],
     "coberturas": [
       {
@@ -368,6 +643,24 @@
         "texto": "Apoio em caso de perda de passaporte, problemas legais e adiantamento de fiança."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Destino",
+        "texto": "Países com atendimento médico caro, como os Estados Unidos, pedem limites maiores."
+      },
+      {
+        "titulo": "Duração",
+        "texto": "O valor é calculado por dia de viagem."
+      },
+      {
+        "titulo": "Idade dos viajantes",
+        "texto": "A partir de certa idade, que muda por seguradora, o plano fica mais caro."
+      },
+      {
+        "titulo": "Limites e extras",
+        "texto": "Esportes, gestação, bagagem e cancelamento alteram o total."
+      }
+    ],
     "idealPara": [
       "Viagens internacionais de lazer, inclusive países que exigem o seguro",
       "Viagens a trabalho e eventos",
@@ -375,11 +668,15 @@
       "Viagens nacionais, principalmente para quem não tem plano de saúde com cobertura nacional"
     ],
     "bomSaber": [
-      "Os países do Tratado de Schengen, na Europa, exigem cobertura médica mínima de 30 mil euros. Todos os planos que indicamos para a Europa já atendem a isso.",
+      "O visto Schengen, usado em boa parte da Europa, exige cobertura médica mínima de 30 mil euros. Mesmo quem viaja sem visto pode usar esse valor como referência.",
       "Para esportes como esqui, mergulho e trilhas, é preciso incluir a cobertura de esportes de aventura.",
       "Gestantes e pessoas acima de 70 anos têm planos específicos. Informe na cotação para indicarmos o plano certo."
     ],
     "faq": [
+      {
+        "p": "Quanto custa um seguro viagem?",
+        "r": "O valor é calculado pelo destino, pelo número de dias, pela idade dos viajantes e pelo limite de despesas médicas. Ao comparar preços, olhe primeiro esse limite: um plano barato com cobertura baixa pode não pagar uma internação em um país caro."
+      },
       {
         "p": "Meu cartão de crédito já dá seguro viagem. Preciso de outro?",
         "r": "Alguns cartões oferecem seguro quando a passagem é paga com ele, mas as coberturas costumam ser limitadas e com regras específicas. Vale comparar: muitas vezes um plano contratado à parte cobre mais por um valor baixo. A gente ajuda a avaliar."
@@ -391,52 +688,111 @@
       {
         "p": "Como funciona o atendimento médico fora do país?",
         "r": "Você liga para a central da seguradora, que indica o hospital ou clínica da rede e, na maioria dos casos, paga direto o atendimento. Se precisar pagar algo, guarda os recibos e pede reembolso ao voltar."
+      },
+      {
+        "p": "Seguro viagem é obrigatório para a Europa?",
+        "r": "Para quem precisa de visto Schengen, sim, com cobertura mínima de 30 mil euros. Brasileiros em viagem de turismo de até 90 dias não precisam desse visto, mas a imigração pode perguntar como você pagaria um atendimento médico. Por isso o seguro continua recomendado."
+      },
+      {
+        "p": "Seguro viagem é obrigatório para a Argentina?",
+        "r": "O Decreto 366/2025 da Argentina passou a prever seguro de saúde para estrangeiros que visitam o país. A forma de cobrar na fronteira ainda gera informações diferentes, então viaje com a apólice em mãos e confirme a regra no consulado antes de embarcar."
+      },
+      {
+        "p": "O seguro viagem cobre cancelamento ou atraso de voo?",
+        "r": "Pode cobrir, conforme o plano. O cancelamento da viagem costuma valer só para os motivos listados na apólice, como doença ou acidente. No atraso de voo, há um número mínimo de horas. A companhia aérea também tem obrigações próprias com o passageiro."
+      },
+      {
+        "p": "O seguro viagem cobre doença preexistente?",
+        "r": "Muitos planos cobrem o atendimento de urgência de uma crise, até um limite, mas não o tratamento de rotina. Informe a condição na cotação e confira o valor dessa cobertura, que pode ser menor que o limite médico geral."
+      },
+      {
+        "p": "O seguro viagem cobre roubo de celular?",
+        "r": "Normalmente, não. A cobertura de bagagem trata das malas despachadas na companhia aérea. Para o aparelho, existe o seguro de eletrônicos, que conforme a apólice vale também fora do país."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-de-vida",
+      "seguro-eletronicos",
+      "seguro-residencial"
+    ],
+    "naoCobre": [
+      "Tratamento de rotina de doença que você já tinha",
+      "Esportes de aventura sem a cobertura específica",
+      "Desistência da viagem por motivo que não está na apólice",
+      "Celular e objetos de valor roubados, na maioria dos planos",
+      "Atendimento após consumo excessivo de álcool ou uso de drogas"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Destino",
+        "pergunta": "Para onde você vai?",
+        "opcoes": [
+          "Brasil",
+          "América do Sul",
+          "Europa",
+          "Outro destino"
+        ]
+      },
+      {
+        "rotulo": "Duração",
+        "pergunta": "Quanto tempo de viagem?",
+        "opcoes": [
+          "Até 15 dias",
+          "16 a 30 dias",
+          "Mais de 30 dias"
+        ]
+      },
+      {
+        "rotulo": "Motivo",
+        "pergunta": "Qual o motivo da viagem?",
+        "opcoes": [
+          "Turismo",
+          "Trabalho",
+          "Estudo"
+        ]
+      },
+      {
+        "rotulo": "Viajantes",
+        "pergunta": "Quantas pessoas vão?",
+        "opcoes": [
+          "1",
+          "2",
+          "3 a 5",
+          "6 ou mais"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "as datas de ida e volta e a idade de cada viajante"
   },
   {
     "slug": "seguro-transporte-cargas",
     "nome": "Seguro de Transporte de Cargas",
-    "curto": "Cargas",
+    "chamada": "Seguro de Carga",
     "opcaoFormulario": "Transporte de Cargas",
-    "cor": "orange",
-    "titulo": "Seguro de Transporte de Cargas: RCTR-C, RC-DC e mais | MS Corretora",
-    "descricao": "Seguro de carga para transportadoras, embarcadores e autônomos: RCTR-C, RC-DC e seguro de transporte nacional e internacional. Cote com a MS Corretora.",
-    "h1": "Seguro de Cargas: sua mercadoria protegida da coleta à <span>entrega</span>",
+    "titulo": "Seguro de Carga: RCTR-C, RC-DC e RC-V obrigatórios",
+    "descricao": "Seguro de carga para transportadora e caminhoneiro autônomo: RCTR-C, RC-DC e RC-V, obrigatórios pela ANTT, e seguro do embarcador. Cote com a MS Corretora.",
+    "h1": "Seguro de Carga: RCTR-C, RC-DC e RC-V",
+    "lead": "Os três seguros obrigatórios do transportador rodoviário e a apólice de quem embarca a mercadoria.",
     "intro": [
       "Quem transporta ou embarca mercadorias lida com acidentes, roubos e avarias que podem comprometer o faturamento de meses. O seguro de transporte cobre a carga em todo o trajeto, por via terrestre, aérea ou marítima.",
-      "Trabalhamos tanto com os seguros obrigatórios para transportadores quanto com as apólices do embarcador, montando a combinação certa para a sua operação."
-    ],
-    "destaques": [
-      {
-        "valor": "3",
-        "texto": "modais: rodoviário, aéreo e marítimo"
-      },
-      {
-        "valor": "100%",
-        "texto": "do trajeto coberto, da coleta à entrega"
-      },
-      {
-        "valor": "0",
-        "texto": "surpresas: averbação simplificada"
-      }
+      "Trabalhamos tanto com os três seguros obrigatórios para transportadores (RCTR-C, RC-DC e RC-V) quanto com as apólices do embarcador, conforme a sua operação."
     ],
     "coberturas": [
       {
         "titulo": "RCTR-C",
-        "texto": "Seguro obrigatório do transportador rodoviário: cobre danos à carga por colisão, capotagem, incêndio e explosão do veículo."
+        "texto": "Obrigatório para o transportador rodoviário: cobre danos à carga por colisão, capotagem, tombamento, incêndio e explosão do veículo."
       },
       {
         "titulo": "RC-DC",
-        "texto": "Cobre roubo e desaparecimento da carga, o risco mais frequente no transporte rodoviário no Brasil."
+        "texto": "Obrigatório desde a Lei 14.599/2023: cobre roubo, furto e desaparecimento da carga, o risco mais frequente no transporte rodoviário no Brasil."
       },
       {
-        "titulo": "Seguro de transporte nacional",
-        "texto": "Contratado pelo dono da mercadoria, cobre a carga contra avarias e perdas em qualquer transportador."
+        "titulo": "RC-V",
+        "texto": "Também obrigatório pela mesma lei: cobre danos materiais e corporais que o veículo de carga causar a terceiros."
       },
       {
-        "titulo": "Transporte internacional",
-        "texto": "Importação e exportação, com cobertura porto a porto ou porta a porta."
+        "titulo": "Seguro do embarcador",
+        "texto": "Contratado pelo dono da mercadoria, cobre a carga contra avarias e perdas no transporte nacional e internacional, com qualquer transportador."
       },
       {
         "titulo": "Carga e descarga",
@@ -444,9 +800,44 @@
       },
       {
         "titulo": "Gerenciamento de risco",
-        "texto": "Rastreamento, escolta e consulta de motoristas, que reduzem o risco e o preço do seguro."
+        "texto": "RCTR-C e RC-DC precisam de um Plano de Gerenciamento de Riscos (PGR) combinado com a seguradora. Rastreamento e escolta também reduzem o preço."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Mercadoria",
+        "texto": "Cargas visadas para roubo ou frágeis têm taxa maior."
+      },
+      {
+        "titulo": "Valor embarcado",
+        "texto": "A taxa é aplicada sobre o valor das mercadorias transportadas e averbadas."
+      },
+      {
+        "titulo": "Rotas",
+        "texto": "Origem, destino e trechos com mais ocorrências entram no cálculo."
+      },
+      {
+        "titulo": "Gerenciamento de risco",
+        "texto": "Rastreamento, escolta e cadastro de motoristas ajudam a reduzir a taxa."
+      }
+    ],
+    "extra": {
+      "titulo": "O que significam RCTR-C, RC-DC e RC-V",
+      "itens": [
+        {
+          "titulo": "RCTR-C",
+          "texto": "Responsabilidade Civil do Transportador Rodoviário de Carga. Trata dos danos à mercadoria em acidentes com o veículo."
+        },
+        {
+          "titulo": "RC-DC",
+          "texto": "Responsabilidade Civil do Transportador Rodoviário por Desaparecimento de Carga. Trata de roubo, furto e desvio."
+        },
+        {
+          "titulo": "RC-V",
+          "texto": "Responsabilidade Civil de Veículo. Trata dos danos que o veículo de carga causa a outras pessoas."
+        }
+      ]
+    },
     "idealPara": [
       "Transportadoras de qualquer porte",
       "Caminhoneiros autônomos e agregados",
@@ -454,51 +845,98 @@
       "Importadores e exportadores"
     ],
     "bomSaber": [
-      "O RCTR-C é obrigatório por lei para todo transportador rodoviário de carga; o RC-DC é opcional, mas é o que cobre roubo.",
-      "Cada embarque precisa ser averbado, ou seja, informado à seguradora. Hoje isso é feito de forma automática a partir da nota fiscal.",
+      "Desde a Lei 14.599/2023, o transportador rodoviário remunerado de carga precisa manter três seguros: RCTR-C, RC-DC e RC-V. Sem eles, o registro na ANTT (RNTRC) pode ser suspenso.",
+      "RCTR-C e RC-DC são contratados em apólice única por transportador, vinculada ao RNTRC, e cada embarque precisa ser averbado. Hoje a averbação é automática a partir dos documentos fiscais.",
       "Um bom plano de gerenciamento de risco pode reduzir bastante o custo do seguro. A gente ajuda a estruturar."
     ],
     "faq": [
       {
-        "p": "Sou autônomo. Preciso de seguro de carga?",
-        "r": "Sim. O RCTR-C é obrigatório para quem transporta carga de terceiros, mesmo com um único caminhão. Além dele, muitos embarcadores exigem o RC-DC para contratar o frete."
+        "p": "Quanto custa um seguro de carga?",
+        "r": "O preço normalmente é uma taxa sobre o valor das mercadorias transportadas, que muda com o tipo de carga, as rotas e o gerenciamento de risco. Para cotar, tenha em mãos o faturamento de frete, os valores médios por viagem e os trajetos."
+      },
+      {
+        "p": "Sou caminhoneiro autônomo. Preciso de seguro de carga?",
+        "r": "Sim. Se você atende o cliente diretamente, precisa manter RCTR-C, RC-DC e RC-V. Se é subcontratado por uma transportadora, o RCTR-C e o RC-DC ficam a cargo de quem contratou o frete, e o RC-V é contratado por viagem, em seu nome. Na cotação, verificamos qual é o seu caso."
       },
       {
         "p": "Qual a diferença entre o seguro do transportador e o do embarcador?",
-        "r": "O do transportador (RCTR-C e RC-DC) cobre a responsabilidade dele pelos danos à carga que transporta. O do embarcador cobre a mercadoria em si, independentemente de quem transporta e de culpa. Muitas operações precisam dos dois."
+        "r": "Os seguros do transportador (RCTR-C, RC-DC e RC-V) cobrem a responsabilidade dele pelos danos à carga e a terceiros. O do embarcador cobre a mercadoria em si, independentemente de quem transporta e de culpa. Muitas operações precisam dos dois."
       },
       {
         "p": "Como funciona a averbação?",
         "r": "Averbar é informar à seguradora cada embarque coberto. Com a averbação eletrônica, isso é feito automaticamente a partir dos documentos fiscais, sem trabalho manual."
+      },
+      {
+        "p": "Quais são os três seguros obrigatórios de carga?",
+        "r": "RCTR-C, RC-DC e RC-V. O primeiro cobre danos à carga em acidentes com o veículo, o segundo cobre roubo, furto e desvio da carga, e o terceiro cobre danos que o veículo causar a outras pessoas. A obrigação está na Lei 14.599/2023."
+      },
+      {
+        "p": "RC-DC e RCF-DC são a mesma coisa?",
+        "r": "Tratam do mesmo risco, o desaparecimento da carga. RCF-DC era o nome usado quando o seguro era facultativo. Com a Lei 14.599/2023, ele passou a ser obrigatório e a se chamar RC-DC."
+      },
+      {
+        "p": "Qual é a cobertura mínima do RC-V?",
+        "r": "A lei define 35 mil DES para danos corporais e 20 mil DES para danos materiais. DES é uma unidade do Fundo Monetário Internacional, então o valor em reais muda com a cotação. O seguro pode ser feito em uma apólice só para a frota inteira."
+      },
+      {
+        "p": "O dono da carga pode contratar o seguro no lugar do transportador?",
+        "r": "Não para os três obrigatórios, que são do transportador, com a exceção da subcontratação de autônomos. O dono da mercadoria pode contratar, por escolha própria, o seguro de transporte nacional, que protege a carga dele."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-empresarial",
+      "seguro-responsabilidade-civil-geral",
+      "seguro-d-o"
+    ],
+    "naoCobre": [
+      "Embarque que não foi averbado",
+      "Roubo em viagem que descumpriu o plano de gerenciamento de riscos",
+      "Embalagem inadequada ou carga mal acondicionada",
+      "Atraso na entrega e perda de mercado",
+      "Mercadoria excluída ou não declarada na apólice"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Perfil",
+        "pergunta": "Qual é o seu papel?",
+        "opcoes": [
+          "Transportador",
+          "Dono da carga",
+          "Caminhoneiro autônomo"
+        ]
+      },
+      {
+        "rotulo": "Trajeto",
+        "pergunta": "Por onde a carga circula?",
+        "opcoes": [
+          "No mesmo estado",
+          "Entre estados",
+          "Internacional"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o RNTRC, o tipo de mercadoria e o valor médio por embarque"
   },
   {
     "slug": "seguro-moto",
     "nome": "Seguro Moto",
-    "curto": "Moto",
+    "chamada": "Seguro Moto",
     "opcaoFormulario": "Seguro Moto",
-    "cor": "navy",
-    "titulo": "Seguro Moto contra roubo, colisão e terceiros | MS Corretora",
+    "titulo": "Seguro Moto contra roubo, colisão e terceiros",
     "descricao": "Seguro para moto com cobertura de roubo, furto, colisão, danos a terceiros e assistência 24h. Compare seguradoras e peça sua cotação com a MS Corretora.",
-    "h1": "Seguro Moto: proteção para seguir viagem com <span>segurança</span>",
+    "h1": "Seguro Moto para passeio, trabalho e entregas",
+    "lead": "Cobre roubo, colisão e danos a terceiros. Dá para contratar completo ou só contra roubo e furto.",
     "intro": [
-      "Moto é o veículo mais visado por roubo e furto, e nem toda seguradora aceita todos os modelos. Por isso cotar em várias faz diferença: encontramos quem aceita a sua moto e oferece o melhor preço.",
+      "Moto é o veículo mais visado por roubo e furto, e nem toda seguradora aceita todos os modelos. Por isso cotar em várias faz diferença: mostramos quais aceitam a sua moto e quanto cobra cada uma.",
       "Montamos a cobertura conforme o uso, seja passeio, deslocamento diário ou trabalho, com opções que vão da proteção contra roubo até o seguro completo com terceiros e assistência."
-    ],
-    "destaques": [
-      {
-        "valor": "24h",
-        "texto": "guincho e assistência em todo o país"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas, inclusive para motos usadas"
-      },
-      {
-        "valor": "0",
-        "texto": "burocracia: contratação e sinistro digitais"
-      }
     ],
     "coberturas": [
       {
@@ -526,6 +964,24 @@
         "texto": "Cobertura opcional para baú, capacete e outros acessórios declarados."
       }
     ],
+    "preco": [
+      {
+        "titulo": "A moto",
+        "texto": "Modelo, cilindrada, ano e frequência de roubo."
+      },
+      {
+        "titulo": "Quem pilota",
+        "texto": "Idade, tempo de habilitação e histórico de sinistros."
+      },
+      {
+        "titulo": "Uso",
+        "texto": "Passeio, deslocamento diário e entregas têm preços diferentes."
+      },
+      {
+        "titulo": "Proteção",
+        "texto": "Garagem, rastreador, coberturas e franquia escolhidas."
+      }
+    ],
     "idealPara": [
       "Motos de passeio e de uso diário",
       "Entregadores e motoboys, com cobertura para uso profissional",
@@ -539,8 +995,12 @@
     ],
     "faq": [
       {
+        "p": "Quanto custa um seguro de moto?",
+        "r": "Depende do modelo, do endereço, de quem pilota, do uso e das coberturas. Motos muito visadas para roubo pagam mais, mesmo sendo baratas. Escolher só roubo e furto reduz bastante o valor em relação ao seguro completo."
+      },
+      {
         "p": "Toda moto consegue seguro?",
-        "r": "A maioria sim, mas cada seguradora tem sua lista de modelos aceitos e regras de idade do veículo. Como trabalhamos com várias, conseguimos opção para a grande maioria dos casos, inclusive motos usadas."
+        "r": "A maioria sim, mas cada seguradora tem sua lista de modelos aceitos e regras de idade do veículo. Como trabalhamos com várias, a recusa de uma não encerra a busca, inclusive para motos usadas."
       },
       {
         "p": "Existe seguro só contra roubo?",
@@ -549,35 +1009,79 @@
       {
         "p": "Uso a moto para entregas. O seguro cobre?",
         "r": "Cobre, desde que o uso comercial seja informado na contratação. O preço é um pouco maior, mas é a única forma de garantir a indenização em caso de sinistro durante o trabalho."
+      },
+      {
+        "p": "O seguro de moto cobre queda?",
+        "r": "Cobre quando a apólice inclui colisão, e o conserto precisa passar do valor da franquia. Quem contrata só roubo e furto não tem essa proteção. Os ferimentos de quem pilota dependem de outra cobertura, a de acidentes pessoais."
+      },
+      {
+        "p": "O que fazer se a moto for roubada?",
+        "r": "Registre o boletim de ocorrência e avise a seguradora e a MS assim que puder. A seguradora pede os documentos da moto e analisa o caso. Se a moto não for recuperada, a indenização segue o valor previsto na apólice, normalmente um percentual da tabela FIPE."
+      },
+      {
+        "p": "Moto financiada pode ter seguro?",
+        "r": "Pode. Em caso de roubo ou perda total, a indenização quita primeiro a dívida com o banco, e o que sobrar é seu. Se a dívida for maior que a indenização, a diferença continua com você."
+      },
+      {
+        "p": "O seguro de moto é obrigatório?",
+        "r": "Não. O DPVAT, que era o seguro obrigatório, não está em vigor, e o seguro da moto é uma escolha sua. Quem trabalha com a moto deve considerar também a cobertura de terceiros e a de acidentes pessoais."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-auto",
+      "seguro-de-vida",
+      "seguro-eletronicos"
+    ],
+    "naoCobre": [
+      "Uso em entregas ou trabalho que não foi informado",
+      "Ferimentos do piloto, sem a cobertura de acidentes pessoais",
+      "Baú, capacete e acessórios que não foram declarados",
+      "Motorista sem habilitação ou sob efeito de álcool",
+      "Desgaste e defeito mecânico"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Uso",
+        "pergunta": "Como você usa a moto?",
+        "opcoes": [
+          "Passeio ou deslocamento",
+          "Entregas ou trabalho"
+        ]
+      },
+      {
+        "rotulo": "Garagem",
+        "pergunta": "Onde a moto dorme?",
+        "opcoes": [
+          "Garagem fechada",
+          "Estacionamento",
+          "Na rua"
+        ]
+      },
+      {
+        "rotulo": "Cobertura",
+        "pergunta": "O que você procura?",
+        "opcoes": [
+          "Só roubo e furto",
+          "Completa",
+          "Quero comparar"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "a placa ou o modelo da moto, a CNH e o CEP onde ela dorme"
   },
   {
     "slug": "seguro-empresarial",
     "nome": "Seguro Empresarial",
-    "curto": "Empresarial",
+    "chamada": "Seguro Empresarial",
     "opcaoFormulario": "Empresarial",
-    "cor": "orange",
-    "titulo": "Seguro Empresarial para loja, escritório e indústria | MS Corretora",
+    "foto": "empresa",
+    "titulo": "Seguro Empresarial para loja, escritório e indústria",
     "descricao": "Seguro empresarial com cobertura de incêndio, roubo, responsabilidade civil e lucros cessantes, montado para o porte do seu negócio. Cote com a MS Corretora.",
-    "h1": "Seguro Empresarial: seu negócio protegido para continuar <span>crescendo</span>",
+    "h1": "Seguro Empresarial para loja, escritório e indústria",
+    "lead": "Cobre o imóvel, o estoque e os equipamentos, e pode repor o faturamento perdido numa parada.",
     "intro": [
       "Um incêndio, um roubo ou um acidente com cliente pode interromper a operação e consumir anos de trabalho. O seguro empresarial protege o patrimônio e a continuidade do negócio, com coberturas montadas para a atividade e o porte da empresa.",
-      "Atendemos de pequenos comércios e escritórios a indústrias, comparando as seguradoras para encontrar a proteção certa pelo melhor custo."
-    ],
-    "destaques": [
-      {
-        "valor": "+10",
-        "texto": "coberturas combináveis conforme a atividade"
-      },
-      {
-        "valor": "24h",
-        "texto": "assistência para a empresa"
-      },
-      {
-        "valor": "1",
-        "texto": "apólice para patrimônio, equipe e clientes"
-      }
+      "Atendemos de pequenos comércios e escritórios a indústrias, comparando coberturas e preços entre as seguradoras."
     ],
     "coberturas": [
       {
@@ -605,6 +1109,24 @@
         "texto": "Danos ao prédio, à fachada e às vitrines causados por clima ou acidente."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Atividade",
+        "texto": "Um restaurante e um escritório têm riscos de incêndio e de acidente bem diferentes."
+      },
+      {
+        "titulo": "Valor em risco",
+        "texto": "Custo de repor o prédio, as instalações, os equipamentos e o estoque."
+      },
+      {
+        "titulo": "Endereço e proteção",
+        "texto": "Localização, tipo de construção, alarme, extintores e vigilância."
+      },
+      {
+        "titulo": "Coberturas adicionais",
+        "texto": "Lucros cessantes, responsabilidade civil e danos elétricos, com os limites de cada uma."
+      }
+    ],
     "idealPara": [
       "Lojas, restaurantes e prestadores de serviço",
       "Escritórios, clínicas e consultórios",
@@ -618,6 +1140,10 @@
     ],
     "faq": [
       {
+        "p": "Quanto custa um seguro empresarial?",
+        "r": "Depende da atividade, do valor do que precisa ser protegido, do endereço, dos itens de segurança e das coberturas. Um escritório e um restaurante do mesmo tamanho pagam valores diferentes, porque o risco de incêndio não é o mesmo."
+      },
+      {
         "p": "Minha empresa é pequena. Vale a pena?",
         "r": "Sim, e é justamente nas empresas menores que um sinistro faz mais falta, porque não há caixa para absorver o prejuízo. Existem apólices simplificadas para pequenos negócios, com preço acessível."
       },
@@ -628,35 +1154,78 @@
       {
         "p": "Equipamentos e estoque entram no seguro?",
         "r": "Entram. Você declara o valor dos equipamentos, do mobiliário e do estoque, e eles ficam cobertos contra incêndio, roubo e os demais riscos contratados. Mantenha um inventário atualizado para facilitar qualquer indenização."
+      },
+      {
+        "p": "Seguro empresarial é obrigatório?",
+        "r": "O seguro contra incêndio dos bens da empresa é obrigatório para pessoas jurídicas, pelo Decreto-Lei 73/1966. As demais coberturas, como roubo e lucros cessantes, são escolha sua, embora contratos de aluguel e financiamento possam exigi-las."
+      },
+      {
+        "p": "O seguro empresarial cobre processo trabalhista?",
+        "r": "A apólice básica, não. Acidente de trabalho pode ser tratado pela cobertura de responsabilidade civil do empregador, e reclamações por assédio ou discriminação têm um seguro próprio. Salários e verbas rescisórias devidos não são cobertos."
+      },
+      {
+        "p": "O seguro empresarial cobre alagamento?",
+        "r": "Só se essa cobertura for contratada. A básica trata de incêndio, raio e explosão. Em regiões que alagam, a seguradora pode limitar o valor ou recusar, por isso informe o histórico do endereço na cotação."
+      },
+      {
+        "p": "Trabalho em casa. O seguro residencial cobre a minha empresa?",
+        "r": "Nem sempre. Equipamentos de trabalho, estoque e danos a clientes costumam ficar fora do seguro residencial comum. Informe a atividade para verificarmos se cabe uma extensão ou se é melhor uma apólice empresarial."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-responsabilidade-civil-geral",
+      "seguro-d-o",
+      "seguro-transporte-cargas"
+    ],
+    "naoCobre": [
+      "Processo trabalhista e multas",
+      "Alagamento e vendaval, quando não foram contratados",
+      "Furto simples e diferença de estoque",
+      "Desgaste e falta de manutenção das instalações",
+      "Faturamento perdido, sem a cobertura de lucros cessantes"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Atividade",
+        "pergunta": "O que a empresa faz?",
+        "opcoes": [
+          "Comércio",
+          "Serviços",
+          "Escritório",
+          "Indústria"
+        ]
+      },
+      {
+        "rotulo": "Imóvel",
+        "pergunta": "O imóvel é da empresa?",
+        "opcoes": [
+          "Próprio",
+          "Alugado"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o endereço e o valor aproximado de equipamentos e estoque"
   },
   {
     "slug": "seguro-responsabilidade-civil-geral",
     "nome": "Seguro de Responsabilidade Civil Geral",
-    "curto": "RC Geral",
+    "chamada": "Seguro de RC Geral",
     "opcaoFormulario": "Responsabilidade Civil Geral",
-    "cor": "navy",
-    "titulo": "Seguro de Responsabilidade Civil Geral para empresas | MS Corretora",
+    "titulo": "Seguro de Responsabilidade Civil Geral para empresas",
     "descricao": "Seguro de responsabilidade civil para empresas: danos a terceiros nas operações, por produtos e acidentes de trabalho, com custos de defesa. Cote com a MS.",
-    "h1": "Responsabilidade Civil Geral: sua empresa protegida contra <span>imprevistos</span> com terceiros",
+    "h1": "Seguro de Responsabilidade Civil Geral para empresas",
+    "lead": "Paga indenizações e custos de defesa quando a empresa causa danos a clientes, funcionários ou terceiros.",
     "intro": [
       "Um cliente que escorrega na loja, um produto que causa um acidente, um funcionário que se machuca no trabalho: qualquer dano causado a outras pessoas pode virar um processo e uma indenização alta. O seguro de Responsabilidade Civil Geral paga essas indenizações e os custos de defesa no lugar da empresa.",
       "Montamos a cobertura conforme a atividade da empresa, combinando operações, produtos, empregador e outras extensões, com o limite de indenização adequado ao tamanho do risco."
-    ],
-    "destaques": [
-      {
-        "valor": "3",
-        "texto": "frentes cobertas: operações, produtos e empregador"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas na cotação"
-      },
-      {
-        "valor": "1",
-        "texto": "apólice que complementa o seguro empresarial"
-      }
     ],
     "coberturas": [
       {
@@ -684,6 +1253,24 @@
         "texto": "Honorários de advogados, custas processuais e indenizações por danos morais ligados ao sinistro coberto."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Atividade",
+        "texto": "O risco de uma obra é diferente do risco de uma loja ou de um evento."
+      },
+      {
+        "titulo": "Porte",
+        "texto": "Faturamento, número de funcionários e circulação de público."
+      },
+      {
+        "titulo": "Limite de indenização",
+        "texto": "O valor máximo que a apólice paga por sinistro e por ano."
+      },
+      {
+        "titulo": "Histórico",
+        "texto": "Reclamações e acidentes anteriores entram na análise da seguradora."
+      }
+    ],
     "idealPara": [
       "Lojas, restaurantes e estabelecimentos que recebem público",
       "Indústrias, distribuidores e importadores",
@@ -706,36 +1293,84 @@
       },
       {
         "p": "Como é definido o preço?",
-        "r": "Depende principalmente da atividade da empresa, do faturamento, do número de funcionários, do histórico de sinistros e do limite de indenização escolhido. Por isso cada cotação é feita sob medida, comparando as seguradoras que atendem aquele tipo de risco."
+        "r": "Depende principalmente da atividade da empresa, do faturamento, do número de funcionários, do histórico de sinistros e do limite de indenização escolhido. Por isso cada cotação parte das respostas da empresa, comparando as seguradoras que atendem aquele tipo de risco."
+      },
+      {
+        "p": "O que o seguro de responsabilidade civil geral cobre?",
+        "r": "Cobre os danos materiais e corporais que a empresa causar a outras pessoas sem intenção, até o limite da apólice. Exemplos: um cliente que cai na loja ou um equipamento quebrado durante um serviço na casa do cliente. Produtos, empregados e veículos sob guarda são coberturas à parte."
+      },
+      {
+        "p": "O seguro de responsabilidade civil é obrigatório para empresas?",
+        "r": "Para a maioria, não. Algumas atividades têm exigência em lei, como o construtor de imóveis em zona urbana e o transportador de cargas. Na prática, contratos, licitações, shoppings e locais de eventos também costumam pedir a apólice."
+      },
+      {
+        "p": "O seguro de responsabilidade civil cobre danos morais?",
+        "r": "Cobre se a apólice incluir essa garantia. Ela pode ter um limite próprio, menor que o principal, então confira o valor na proposta."
+      },
+      {
+        "p": "Dá para contratar só para um evento ou uma obra?",
+        "r": "Sim. Existem apólices por período, usadas em eventos, obras e reformas. Informe as datas, o local, o público esperado e o que será feito, e peça a cotação com antecedência."
+      },
+      {
+        "p": "Pessoa física pode ter seguro de responsabilidade civil?",
+        "r": "Pode. Para a vida pessoal, existe a responsabilidade civil familiar, normalmente contratada dentro do seguro residencial. Para o trabalho, o caminho é o seguro de responsabilidade civil profissional."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-empresarial",
+      "seguro-e-o",
+      "seguro-d-o"
+    ],
+    "naoCobre": [
+      "Dano causado de propósito",
+      "Prejuízo financeiro por erro profissional, que é do seguro E&O",
+      "Danos por produtos, sem a cobertura de RC Produtos",
+      "Veículos de clientes, sem a cobertura de guarda",
+      "Danos aos bens da própria empresa, que são do seguro empresarial"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Atividade",
+        "pergunta": "O que a empresa faz?",
+        "opcoes": [
+          "Comércio",
+          "Serviços",
+          "Indústria",
+          "Obras e eventos"
+        ]
+      },
+      {
+        "rotulo": "Local",
+        "pergunta": "Onde o trabalho acontece?",
+        "opcoes": [
+          "No estabelecimento",
+          "No local do cliente",
+          "Nos dois"
+        ]
+      },
+      {
+        "rotulo": "Prazo",
+        "pergunta": "Por quanto tempo precisa?",
+        "opcoes": [
+          "O ano todo",
+          "Só um evento ou obra"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o faturamento anual e o contrato, se ele exigir o seguro"
   },
   {
     "slug": "seguro-d-o",
     "nome": "Seguro D&O",
-    "curto": "D&O",
+    "chamada": "Seguro D&O",
     "opcaoFormulario": "D&O (Diretores e Administradores)",
-    "cor": "orange",
-    "titulo": "Seguro D&O para diretores e administradores | MS Corretora",
+    "titulo": "Seguro D&O: o que é, o que cobre e cotação",
     "descricao": "Seguro D&O protege o patrimônio pessoal de diretores, conselheiros e sócios-administradores contra processos por atos de gestão. Cote com a MS Corretora.",
-    "h1": "Seguro D&amp;O: proteção para quem <span>decide</span> pela empresa",
+    "h1": "Seguro D&O para diretores e sócios",
+    "lead": "Protege o patrimônio pessoal de quem responde pelas decisões de gestão da empresa.",
     "intro": [
-      "Quem administra uma empresa pode ter o próprio patrimônio, como casa, carro e conta bancária, atingido por processos ligados às decisões que tomou no cargo. Isso vale para ações de sócios, clientes, órgãos reguladores, e para dívidas trabalhistas e tributárias cobradas pessoalmente do gestor. O seguro D&O (Directors and Officers) arca com a defesa e as indenizações no lugar dele.",
+      "O seguro D&O (Directors and Officers) é o seguro de responsabilidade civil que protege o patrimônio pessoal de diretores, conselheiros, sócios-administradores e gerentes contra processos ligados às decisões que tomaram no cargo. Ele arca com a defesa e as indenizações de ações de sócios, clientes e órgãos reguladores, e também de dívidas trabalhistas e tributárias cobradas pessoalmente do gestor.",
       "A apólice é contratada pela empresa e protege toda a diretoria, o conselho e os gestores de uma vez, inclusive quem já saiu do cargo e quem ainda vai entrar."
-    ],
-    "destaques": [
-      {
-        "valor": "100%",
-        "texto": "foco no patrimônio pessoal dos administradores"
-      },
-      {
-        "valor": "1",
-        "texto": "apólice para toda a diretoria e o conselho"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas na cotação"
-      }
     ],
     "coberturas": [
       {
@@ -763,6 +1398,56 @@
         "texto": "Assessoria de comunicação para proteger a reputação do administrador durante uma reclamação coberta."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Empresa",
+        "texto": "Setor, faturamento, endividamento e resultado dos últimos balanços."
+      },
+      {
+        "titulo": "Estrutura",
+        "texto": "Presença de investidores, conselho, capital aberto ou operação fora do país."
+      },
+      {
+        "titulo": "Limite de indenização",
+        "texto": "O valor máximo que a apólice paga durante a vigência."
+      },
+      {
+        "titulo": "Histórico",
+        "texto": "Processos em andamento e reclamações já conhecidas precisam ser informados."
+      }
+    ],
+    "extra": {
+      "titulo": "Qual a diferença entre D&O e E&O",
+      "tabela": {
+        "colunas": [
+          "",
+          "D&O",
+          "E&O"
+        ],
+        "linhas": [
+          [
+            "Quem protege",
+            "Diretores, conselheiros e sócios-administradores",
+            "A empresa e os profissionais que prestam o serviço"
+          ],
+          [
+            "O que motiva",
+            "Uma decisão de gestão contestada",
+            "Um erro ou uma omissão no serviço prestado"
+          ],
+          [
+            "Quem reclama",
+            "Sócios, credores, funcionários e órgãos reguladores",
+            "O cliente que teve prejuízo"
+          ],
+          [
+            "Exemplo",
+            "Dívida da empresa cobrada do patrimônio do sócio",
+            "Multa ao cliente por um prazo que o contador perdeu"
+          ]
+        ]
+      }
+    },
     "idealPara": [
       "Sócios-administradores de empresas de qualquer porte, inclusive familiares",
       "Startups e empresas com investidores ou conselho",
@@ -776,6 +1461,14 @@
     ],
     "faq": [
       {
+        "p": "O que é seguro D&O?",
+        "r": "É o seguro de responsabilidade civil de diretores e administradores. A sigla vem do inglês Directors and Officers. Ele paga a defesa e as indenizações quando quem dirige a empresa é cobrado pessoalmente por uma decisão de gestão."
+      },
+      {
+        "p": "Quanto custa um seguro D&O?",
+        "r": "O preço depende do setor, do faturamento, da saúde financeira da empresa, do histórico de processos e do limite de indenização. A seguradora costuma pedir um questionário e os últimos balanços para calcular."
+      },
+      {
         "p": "Quem fica protegido pelo seguro D&O?",
         "r": "Diretores, conselheiros, sócios-administradores e gerentes com poder de decisão, conforme definido na apólice. Em geral, a proteção se estende a ex-administradores, a quem assumir o cargo durante a vigência e, em alguns casos, a cônjuges e herdeiros quando o processo atinge o patrimônio da família."
       },
@@ -786,35 +1479,75 @@
       {
         "p": "Qual a diferença entre D&O e E&O?",
         "r": "O D&O protege os administradores por decisões de gestão, como um contrato mal negociado ou uma falha de controle. O E&O protege a empresa e os profissionais por erros na prestação de um serviço técnico ao cliente. São seguros diferentes e um não substitui o outro."
+      },
+      {
+        "p": "Quem paga o seguro D&O, a empresa ou o administrador?",
+        "r": "Normalmente a empresa contrata e paga, e os administradores são os protegidos. Por isso vale o administrador conhecer a apólice: o limite, as exclusões e o que acontece quando ele deixa o cargo."
+      },
+      {
+        "p": "O que o seguro D&O não cobre?",
+        "r": "Fraude, atos intencionais, vantagens pessoais ilegais e fatos que já eram conhecidos antes da contratação e não foram informados. Danos físicos a pessoas e bens também ficam de fora, porque são assunto da RC Geral."
+      },
+      {
+        "p": "O D&O cobre decisões tomadas antes da contratação?",
+        "r": "Pode cobrir, se a apólice tiver data de retroatividade anterior à decisão e se você não sabia da reclamação ao contratar. Ao trocar de seguradora, peça para manter a data original."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-e-o",
+      "seguro-responsabilidade-civil-geral",
+      "seguro-empresarial"
+    ],
+    "naoCobre": [
+      "Fraude e atos intencionais",
+      "Vantagem pessoal obtida de forma ilegal",
+      "Processos e fatos que você já conhecia ao contratar",
+      "Danos físicos a pessoas e a bens",
+      "Pedidos sobre atos anteriores à data de retroatividade"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Empresa",
+        "pergunta": "Qual o tipo da empresa?",
+        "opcoes": [
+          "Limitada",
+          "S.A.",
+          "Associação ou outro"
+        ]
+      },
+      {
+        "rotulo": "Administradores",
+        "pergunta": "Quantos administradores?",
+        "opcoes": [
+          "1 a 3",
+          "4 a 10",
+          "Mais de 10"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, o contrato social e o último balanço"
   },
   {
     "slug": "seguro-e-o",
     "nome": "Seguro E&O",
-    "curto": "E&O",
+    "chamada": "Seguro E&O",
     "opcaoFormulario": "E&O (Responsabilidade Profissional)",
-    "cor": "navy",
-    "titulo": "Seguro E&O de Responsabilidade Civil Profissional | MS Corretora",
-    "descricao": "Seguro E&O protege profissionais e empresas contra reclamações por erros, negligência ou omissão na prestação de serviços. Peça sua cotação com a MS Corretora.",
-    "h1": "Seguro E&amp;O: proteção para quem presta <span>serviços</span>",
+    "foto": "profissao",
+    "titulo": "Seguro de Responsabilidade Civil Profissional (E&O)",
+    "descricao": "Seguro de responsabilidade civil profissional (E&O) para advogados, contadores, engenheiros, arquitetos, consultores e empresas de TI. Cote com a MS Corretora.",
+    "h1": "Seguro E&O, de responsabilidade civil profissional",
+    "lead": "Paga a defesa e as indenizações quando um erro no serviço causa prejuízo ao cliente.",
     "intro": [
       "Mesmo os melhores profissionais erram: um cálculo, um prazo, um parecer, uma linha de código. Quando esse erro causa prejuízo a um cliente, ele pode pedir indenização. O seguro E&O (Errors and Omissions), ou Responsabilidade Civil Profissional, paga a defesa e as indenizações por falhas, negligência, imprudência ou imperícia na prestação do serviço.",
       "Montamos a apólice de acordo com a profissão, o faturamento e os contratos da empresa, e comparamos as seguradoras especializadas em cada área."
-    ],
-    "destaques": [
-      {
-        "valor": "1",
-        "texto": "apólice para a empresa, os sócios e a equipe"
-      },
-      {
-        "valor": "+5",
-        "texto": "seguradoras comparadas na cotação"
-      },
-      {
-        "valor": "0",
-        "texto": "surpresa com advogados: custos de defesa incluídos"
-      }
     ],
     "coberturas": [
       {
@@ -842,6 +1575,24 @@
         "texto": "Reclamações por quebra involuntária de confidencialidade de informações do cliente, conforme a apólice."
       }
     ],
+    "preco": [
+      {
+        "titulo": "Profissão",
+        "texto": "Cada atividade tem um tipo de erro e um tamanho de prejuízo possível."
+      },
+      {
+        "titulo": "Faturamento",
+        "texto": "Serve de medida para o volume de serviços prestados."
+      },
+      {
+        "titulo": "Contratos",
+        "texto": "Valor dos projetos e exigências dos clientes definem o limite necessário."
+      },
+      {
+        "titulo": "Retroatividade e histórico",
+        "texto": "A data a partir da qual os serviços antigos ficam cobertos e as reclamações já recebidas."
+      }
+    ],
     "idealPara": [
       "Advogados, contadores e consultores",
       "Engenheiros, arquitetos e empresas de projetos",
@@ -855,8 +1606,16 @@
     ],
     "faq": [
       {
+        "p": "O que é seguro E&O?",
+        "r": "É o seguro de responsabilidade civil profissional. A sigla vem do inglês Errors and Omissions, erros e omissões. Ele protege quem presta serviço técnico quando uma falha causa prejuízo ao cliente."
+      },
+      {
+        "p": "Quanto custa um seguro de responsabilidade civil profissional?",
+        "r": "Depende da profissão, do faturamento, do limite de indenização, da retroatividade e das reclamações anteriores. Com essas cinco informações, a gente consegue pedir as cotações."
+      },
+      {
         "p": "Quais profissões podem contratar o E&O?",
-        "r": "Praticamente todas que prestam serviços técnicos ou intelectuais: advogados, contadores, engenheiros, arquitetos, consultores, corretores, agências, empresas de TI, entre outras. Profissões da saúde, como médicos e dentistas, costumam ter uma modalidade específica de RC Profissional, que também cotamos."
+        "r": "Praticamente todas que prestam serviços técnicos ou intelectuais: advogados, contadores, engenheiros, arquitetos, consultores, corretores, agências, empresas de TI, entre outras. Médicos e dentistas têm uma modalidade própria de responsabilidade civil profissional, com a qual trabalhamos bastante e que tem uma página específica aqui no site."
       },
       {
         "p": "O E&O cobre a empresa ou a pessoa?",
@@ -865,7 +1624,541 @@
       {
         "p": "Qual a diferença entre E&O e RC Geral?",
         "r": "O E&O cobre prejuízos financeiros que um erro profissional causa ao cliente, como uma multa por um prazo perdido ou uma falha num projeto. A RC Geral cobre danos materiais e corporais, como uma pessoa ferida ou um bem quebrado. As duas proteções se complementam."
+      },
+      {
+        "p": "O seguro de responsabilidade civil profissional é obrigatório?",
+        "r": "Para a maioria das profissões, não. A exigência costuma vir do cliente, em contratos e licitações, com um valor mínimo de cobertura. Mesmo sem exigência, o profissional pode responder com o próprio patrimônio por um erro."
+      },
+      {
+        "p": "Advogados e contadores podem contratar?",
+        "r": "Podem, tanto em nome próprio quanto pelo escritório. Para advogados, um risco comum é a perda de prazo. Para contadores, multas do cliente por erro ou atraso em uma obrigação. Confira se essas situações aparecem na proposta."
+      },
+      {
+        "p": "O que fazer quando um cliente reclama de um erro?",
+        "r": "Avise a seguradora logo, mesmo antes de existir um processo, e não assuma a culpa nem feche acordo sem falar com ela. Guarde contratos, mensagens e entregas. Acordos precisam da aprovação da seguradora para serem cobertos."
       }
-    ]
+    ],
+    "relacionados": [
+      "seguro-responsabilidade-civil-medicos-dentistas",
+      "seguro-d-o",
+      "seguro-responsabilidade-civil-geral"
+    ],
+    "naoCobre": [
+      "Erro intencional",
+      "Promessa de resultado além do que a lei exige",
+      "Reclamação que você já conhecia ao contratar",
+      "Serviço anterior à data de retroatividade",
+      "Multas aplicadas ao próprio profissional, na maioria das apólices"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Contratação",
+        "pergunta": "Quem vai contratar?",
+        "opcoes": [
+          "Pessoa física",
+          "Empresa"
+        ]
+      },
+      {
+        "rotulo": "Área",
+        "pergunta": "Qual a área de atuação?",
+        "opcoes": [
+          "Contabilidade",
+          "Advocacia",
+          "Engenharia ou arquitetura",
+          "Tecnologia",
+          "Outra"
+        ]
+      },
+      {
+        "rotulo": "Motivo",
+        "pergunta": "Por que você procura o seguro?",
+        "opcoes": [
+          "Proteção",
+          "Exigência de contrato"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o registro profissional, o faturamento anual e o contrato, se ele exigir o seguro"
+  },
+  {
+    "slug": "seguro-responsabilidade-civil-medicos-dentistas",
+    "nome": "Seguro de RC Profissional para Médicos e Dentistas",
+    "chamada": "RC para Médicos e Dentistas",
+    "chamadaFrase": "seguro para médicos e dentistas",
+    "opcaoFormulario": "RC Profissional (Médicos e Dentistas)",
+    "foto": "consultorio",
+    "titulo": "Seguro de Responsabilidade Civil para Médicos e Dentistas",
+    "descricao": "Seguro de responsabilidade civil profissional para médicos, dentistas e clínicas: defesa em processos e indenizações a pacientes. Cote com a MS Corretora.",
+    "h1": "Responsabilidade Civil para médicos e dentistas",
+    "lead": "Paga a defesa e as indenizações em processos de pacientes. É uma das áreas em que a MS mais atua.",
+    "intro": [
+      "Médicos e dentistas podem ser processados por um paciente insatisfeito mesmo quando fizeram tudo certo. Só a defesa já custa caro, e uma condenação pode atingir o patrimônio pessoal. O seguro de responsabilidade civil profissional paga os custos de defesa e as indenizações por danos materiais, morais e estéticos alegados por pacientes.",
+      "É uma das áreas em que a MS Corretora mais atua. Montamos a apólice conforme a especialidade, os procedimentos que você realiza e o local de atendimento, e comparamos as seguradoras especializadas em saúde."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Custos de defesa",
+        "texto": "Honorários de advogados, perícias e custas em processos movidos por pacientes, mesmo quando a reclamação é infundada."
+      },
+      {
+        "titulo": "Indenizações a pacientes",
+        "texto": "Danos materiais, morais e estéticos que você for condenado a pagar por um ato profissional, ou que forem acordados com aprovação da seguradora."
+      },
+      {
+        "titulo": "Defesa em processo ético",
+        "texto": "Muitas apólices incluem a defesa em processos no CRM ou no CRO. Na cotação, mostramos quais propostas trazem essa cobertura."
+      },
+      {
+        "titulo": "Clínicas e consultórios",
+        "texto": "A apólice pode cobrir também a pessoa jurídica da clínica e os profissionais que atendem nela."
+      },
+      {
+        "titulo": "Procedimentos estéticos",
+        "texto": "Cirurgia plástica, dermatologia, harmonização facial e outros procedimentos estéticos têm coberturas específicas, que precisam ser declaradas na contratação."
+      },
+      {
+        "titulo": "Gerenciamento de crise e imagem",
+        "texto": "Assessoria de comunicação para proteger a reputação do profissional durante uma reclamação coberta, conforme a apólice."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Especialidade",
+        "texto": "Cirurgia, obstetrícia e estética costumam custar mais que especialidades clínicas."
+      },
+      {
+        "titulo": "Procedimentos",
+        "texto": "O que você realiza, com que frequência e em que local."
+      },
+      {
+        "titulo": "Limite de indenização",
+        "texto": "O valor máximo que a apólice paga, incluindo a defesa quando for o caso."
+      },
+      {
+        "titulo": "Retroatividade e histórico",
+        "texto": "A data a partir da qual atendimentos antigos ficam cobertos e as reclamações já recebidas."
+      }
+    ],
+    "extra": {
+      "titulo": "Como funciona a retroatividade",
+      "texto": "O paciente pode reclamar anos depois do atendimento. Por isso a apólice olha para duas datas: a do atendimento e a da reclamação.",
+      "itens": [
+        {
+          "titulo": "Data de retroatividade",
+          "texto": "É a data mais antiga que a apólice aceita. Um atendimento anterior a ela fica sem cobertura, mesmo com o seguro em dia."
+        },
+        {
+          "titulo": "Troca de seguradora",
+          "texto": "Peça para manter a data da apólice anterior. Se ela recomeçar do zero, os atendimentos antigos ficam descobertos."
+        },
+        {
+          "titulo": "Fim da apólice",
+          "texto": "Quem para de atender pode ter um prazo extra para apresentar reclamações sobre atendimentos antigos. Confira esse prazo na proposta."
+        }
+      ]
+    },
+    "idealPara": [
+      "Médicos de todas as especialidades, inclusive cirurgiões e anestesistas",
+      "Dentistas, inclusive implantodontia, ortodontia e harmonização orofacial",
+      "Clínicas, consultórios e centros odontológicos",
+      "Profissionais que atendem em hospital e também em consultório próprio"
+    ],
+    "bomSaber": [
+      "O seguro do hospital protege o hospital, não necessariamente você. Quem atende como pessoa física ou pela própria clínica precisa de apólice própria.",
+      "A apólice é à base de reclamação: cobre pedidos feitos durante a vigência, inclusive sobre atendimentos anteriores, conforme a data de retroatividade. Renovar sem interrupção mantém essa proteção.",
+      "Declare corretamente a especialidade e os procedimentos que realiza. Isso define o preço e garante que a cobertura vale quando você precisar."
+    ],
+    "faq": [
+      {
+        "p": "Trabalho em hospital. Ainda preciso do meu seguro?",
+        "r": "Na maioria dos casos, sim. A apólice do hospital costuma proteger a instituição, e o paciente pode processar o profissional diretamente. Ter a sua própria apólice garante a sua defesa, independentemente do hospital."
+      },
+      {
+        "p": "O seguro cobre processo no CRM ou no CRO?",
+        "r": "Muitas apólices incluem os custos de defesa em processos ético-profissionais nos conselhos, mas isso varia entre as seguradoras. Na cotação, deixamos claro quais propostas trazem essa cobertura."
+      },
+      {
+        "p": "Quanto custa o seguro de responsabilidade civil para médicos e dentistas?",
+        "r": "O preço depende principalmente da especialidade, dos procedimentos realizados, do limite de indenização e do histórico de reclamações. Especialidades cirúrgicas e estéticas costumam custar mais. Na cotação, você vê as propostas lado a lado."
+      },
+      {
+        "p": "Médico e dentista são obrigados a ter seguro de responsabilidade civil?",
+        "r": "Não há uma lei geral que obrigue. Hospitais e clínicas podem exigir a apólice de quem atende neles. Como o paciente pode processar o profissional diretamente, o seguro protege o patrimônio de quem atende."
+      },
+      {
+        "p": "O seguro cobre cirurgias e procedimentos estéticos?",
+        "r": "Pode cobrir, desde que estejam declarados na contratação. Cirurgia plástica, harmonização facial e implantes costumam ter análise e preço próprios. Um procedimento que você faz e não declarou pode ficar sem cobertura."
+      },
+      {
+        "p": "A apólice cobre atendimentos feitos antes da contratação?",
+        "r": "Cobre os que aconteceram depois da data de retroatividade, se você ainda não sabia da reclamação quando contratou. É uma das condições mais importantes para comparar entre propostas, porque o paciente pode reclamar anos depois."
+      },
+      {
+        "p": "O que fazer ao receber uma reclamação de paciente?",
+        "r": "Avise a seguradora assim que souber, mesmo que seja só uma notificação ou uma ameaça de processo. Preserve o prontuário sem alterar nada e não prometa pagamento nem faça acordo antes de falar com ela."
+      },
+      {
+        "p": "A clínica precisa de um seguro separado do meu?",
+        "r": "Em geral, sim. O paciente pode processar a clínica, o profissional ou os dois. Algumas apólices da clínica incluem os profissionais, e outras protegem só a empresa. Confira quem está listado como segurado."
+      }
+    ],
+    "relacionados": [
+      "seguro-e-o",
+      "seguro-empresarial",
+      "seguro-de-vida"
+    ],
+    "naoCobre": [
+      "Procedimento que não foi declarado na contratação",
+      "Reclamação que você já conhecia ao contratar",
+      "Atendimento anterior à data de retroatividade",
+      "Dano causado de propósito",
+      "Promessa de resultado feita ao paciente, na maioria das apólices"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Profissão",
+        "pergunta": "Para quem é o seguro?",
+        "opcoes": [
+          "Médico",
+          "Dentista",
+          "Clínica"
+        ]
+      },
+      {
+        "rotulo": "Atendimento",
+        "pergunta": "Onde você atende?",
+        "opcoes": [
+          "Consultório",
+          "Hospital",
+          "Nos dois"
+        ]
+      },
+      {
+        "rotulo": "Procedimentos estéticos",
+        "pergunta": "Você faz procedimentos estéticos?",
+        "opcoes": [
+          "Sim",
+          "Não"
+        ]
+      },
+      {
+        "rotulo": "Situação",
+        "pergunta": "Você já tem esse seguro?",
+        "opcoes": [
+          "Seria o primeiro",
+          "É renovação"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o número do CRM ou CRO, a especialidade e a lista de procedimentos que você realiza"
+  },
+  {
+    "slug": "consorcio",
+    "endereco": "consorcio/",
+    "tipo": "Consórcio",
+    "nome": "Consórcio Porto",
+    "chamada": "Consórcio",
+    "chamadaFrase": "consórcio",
+    "opcaoFormulario": "Consórcio Porto",
+    "titulo": "Consórcio Porto de imóvel, carro e pesados",
+    "descricao": "Consórcio Porto para comprar imóvel, carro ou veículo pesado sem juros de financiamento. Entenda sorteio, lance, taxas e desistência e peça uma simulação.",
+    "h1": "Consórcio Porto para imóvel e veículo",
+    "lead": "Para quem quer comprar com planejamento e pode esperar a contemplação.",
+    "textos": {
+      "coberturas": "Como funciona o consórcio",
+      "ancora": "Ver como funciona",
+      "naoCobre": "O que o consórcio não garante",
+      "nota": "Valem as regras do contrato e do regulamento do grupo.",
+      "antes": "Antes de entrar no grupo"
+    },
+    "intro": [
+      "No consórcio, um grupo de pessoas paga parcelas mensais e, a cada assembleia, alguns participantes recebem o crédito para comprar o bem. Não há juros de financiamento, mas há taxa de administração.",
+      "A MS trabalha com o consórcio da Porto. Simulamos o valor do crédito, o prazo e a parcela e explicamos as regras do grupo antes de você assinar."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Consórcio de imóvel",
+        "texto": "Para casa, apartamento, terreno ou imóvel comercial, conforme o regulamento do plano."
+      },
+      {
+        "titulo": "Consórcio de carro",
+        "texto": "Para comprar o veículo à vista com o vendedor, usando o crédito da carta."
+      },
+      {
+        "titulo": "Veículos pesados",
+        "texto": "Para caminhão, ônibus, trator e implementos agrícolas e rodoviários."
+      },
+      {
+        "titulo": "Sorteio",
+        "texto": "Quem está com as parcelas em dia concorre todo mês. Os sorteios usam o resultado da Loteria Federal."
+      },
+      {
+        "titulo": "Lance",
+        "texto": "Você oferece antecipar parcelas para tentar receber o crédito antes. O lance pode ser livre, fixo ou embutido, quando usa parte da própria carta."
+      },
+      {
+        "titulo": "Carta de crédito",
+        "texto": "Depois da contemplação e da análise de crédito, a administradora paga o bem escolhido."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Valor do crédito",
+        "texto": "Quanto maior a carta, maior a parcela."
+      },
+      {
+        "titulo": "Prazo do grupo",
+        "texto": "Prazo longo reduz a parcela, e o valor pode ser atualizado ao longo do tempo."
+      },
+      {
+        "titulo": "Taxa de administração",
+        "texto": "Remunera a administradora e vem dividida nas parcelas. Ela muda conforme o plano."
+      },
+      {
+        "titulo": "Fundo de reserva",
+        "texto": "Percentual que protege o grupo contra atrasos. O que sobrar é devolvido no encerramento."
+      }
+    ],
+    "idealPara": [
+      "Quem pode esperar para comprar",
+      "Quem quer trocar de carro com planejamento",
+      "Famílias que planejam a casa própria",
+      "Empresas e autônomos que vão renovar a frota"
+    ],
+    "bomSaber": [
+      "Não existe data garantida para o sorteio. Se você precisa do bem agora, o consórcio pode não ser o melhor caminho, e a gente diz isso na conversa.",
+      "O crédito e as parcelas podem ser atualizados durante o grupo. Pergunte qual é o índice do seu contrato e simule com folga no orçamento.",
+      "Desconfie de quem promete contemplação em troca de pagamento, e confira se a administradora é autorizada pelo Banco Central."
+    ],
+    "naoCobre": [
+      "Data certa para ser sorteado",
+      "Contemplação para quem está com parcela em atraso",
+      "Parcela igual do começo ao fim, porque ela pode ser atualizada",
+      "Devolução imediata para quem desiste",
+      "Liberação do crédito sem análise depois da contemplação"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Objetivo",
+        "pergunta": "O que você quer comprar?",
+        "opcoes": [
+          "Imóvel",
+          "Carro",
+          "Veículo pesado"
+        ]
+      },
+      {
+        "rotulo": "Prazo",
+        "pergunta": "Quando você precisa do bem?",
+        "opcoes": [
+          "Posso esperar",
+          "Em até 1 ano",
+          "O quanto antes"
+        ]
+      },
+      {
+        "rotulo": "Lance",
+        "pergunta": "Você pretende dar lance?",
+        "opcoes": [
+          "Sim",
+          "Não",
+          "Ainda não sei"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o valor aproximado do bem e quanto cabe na parcela",
+    "faq": [
+      {
+        "p": "Consórcio tem juros?",
+        "r": "Não tem juros de financiamento. O custo está na taxa de administração e, quando previsto no contrato, no fundo de reserva. O crédito e as parcelas também podem ser atualizados."
+      },
+      {
+        "p": "Como funciona a contemplação?",
+        "r": "Todo mês o grupo faz uma assembleia. Parte dos créditos sai por sorteio, entre quem está em dia, e parte por lance. A quantidade depende do dinheiro disponível no grupo."
+      },
+      {
+        "p": "O que é lance embutido?",
+        "r": "É o lance pago com parte da própria carta de crédito, sem tirar dinheiro do bolso. Se você for contemplado, o valor é descontado do crédito que vai receber."
+      },
+      {
+        "p": "Posso usar o FGTS no consórcio?",
+        "r": "No consórcio de imóvel, sim. O saldo pode servir de lance, desde que você e o imóvel cumpram as regras do FGTS."
+      },
+      {
+        "p": "O que acontece se eu desistir do consórcio?",
+        "r": "A cota cancelada continua em sorteios próprios. Se for sorteada, você recebe o que pagou ao fundo comum, com o desconto previsto em contrato. Se não for, recebe no encerramento do grupo."
+      },
+      {
+        "p": "Consórcio ou financiamento, qual vale mais a pena?",
+        "r": "O financiamento entrega o bem na hora e cobra juros. O consórcio não cobra juros, mas você não sabe quando será contemplado. A escolha depende da sua pressa e do que cabe no orçamento."
+      },
+      {
+        "p": "Quem fiscaliza o consórcio?",
+        "r": "O Banco Central, e não a SUSEP. A administradora precisa de autorização dele para formar grupos. O consórcio que a MS oferece é administrado pela Porto."
+      }
+    ],
+    "relacionados": [
+      "seguro-auto",
+      "seguro-residencial",
+      "seguro-de-vida"
+    ],
+    "menu": "Consórcio"
+  },
+  {
+    "slug": "plano-de-saude-empresarial",
+    "endereco": "plano-de-saude-empresarial/",
+    "tipo": "Plano de saúde empresarial",
+    "nome": "Plano de saúde empresarial",
+    "chamada": "Plano de Saúde Empresarial",
+    "chamadaFrase": "plano de saúde empresarial",
+    "opcaoFormulario": "Plano de Saúde Empresarial",
+    "titulo": "Plano de saúde empresarial: como contratar",
+    "descricao": "Plano de saúde empresarial para sócios, funcionários e dependentes. Veja quem pode entrar, carência, reajuste e documentos e peça uma cotação à MS Corretora.",
+    "h1": "Plano de saúde empresarial",
+    "lead": "Assistência médica para sócios, funcionários e dependentes, contratada pelo CNPJ.",
+    "textos": {
+      "coberturas": "O que comparar no plano",
+      "ancora": "Ver o que o plano inclui",
+      "naoCobre": "O que costuma ficar de fora",
+      "nota": "Valem o contrato e as regras da Agência Nacional de Saúde Suplementar (ANS)."
+    },
+    "intro": [
+      "O plano de saúde empresarial é contratado pela empresa para quem tem vínculo com ela: sócios, administradores, funcionários e os dependentes de cada um.",
+      "A MS faz só planos empresariais. Comparamos rede, preço e regras de reajuste conforme o número de pessoas e as cidades onde elas moram."
+    ],
+    "coberturas": [
+      {
+        "titulo": "Consultas e exames",
+        "texto": "Atendimento na rede credenciada do plano, dentro da lista de procedimentos obrigatórios da ANS."
+      },
+      {
+        "titulo": "Internação",
+        "texto": "Incluída nos planos com cobertura hospitalar, em enfermaria ou apartamento."
+      },
+      {
+        "titulo": "Parto",
+        "texto": "Só nos planos com obstetrícia. Confira se a sua equipe precisa."
+      },
+      {
+        "titulo": "Abrangência",
+        "texto": "O plano pode valer na cidade, no estado ou no país. Importa para quem viaja ou tem equipe em vários lugares."
+      },
+      {
+        "titulo": "Coparticipação",
+        "texto": "Nesse modelo a mensalidade é menor e a pessoa paga uma parte de cada consulta ou exame."
+      },
+      {
+        "titulo": "Dependentes",
+        "texto": "Cônjuge, companheiro e familiares podem entrar, conforme o contrato."
+      }
+    ],
+    "preco": [
+      {
+        "titulo": "Número de pessoas",
+        "texto": "O tamanho do grupo muda as regras de carência e de reajuste."
+      },
+      {
+        "titulo": "Idade de cada um",
+        "texto": "A mensalidade muda conforme a faixa etária."
+      },
+      {
+        "titulo": "Rede e acomodação",
+        "texto": "Hospitais incluídos, abrangência e quarto privativo ou enfermaria."
+      },
+      {
+        "titulo": "Coparticipação",
+        "texto": "Com ela a mensalidade cai, e o custo passa a depender do uso."
+      }
+    ],
+    "idealPara": [
+      "Empresas que querem oferecer o benefício à equipe",
+      "Sócios que querem incluir a família",
+      "MEI e empresário individual com pelo menos 6 meses de atividade",
+      "Empresas que querem rever o plano atual"
+    ],
+    "bomSaber": [
+      "Com menos de 30 pessoas, o contrato pode prever carência. Com 30 ou mais, quem entra em até 30 dias da assinatura ou do vínculo com a empresa não cumpre.",
+      "O reajuste anual não segue o limite que a ANS define para planos individuais. Com menos de 30 pessoas, a operadora aplica um único percentual a todos os contratos desse porte. Com 30 ou mais, o reajuste é negociado.",
+      "Preencha a declaração de saúde com a verdade. Doença que já existia pode ter cobertura parcial por até 24 meses, mas a omissão pode levar ao cancelamento."
+    ],
+    "naoCobre": [
+      "Procedimentos só estéticos",
+      "Tratamento experimental",
+      "Parto, em plano sem obstetrícia",
+      "Atendimento fora da área do plano, salvo o que a lei garante",
+      "Cirurgia e UTI por doença preexistente, durante a cobertura parcial"
+    ],
+    "perguntasCotacao": [
+      {
+        "rotulo": "Pessoas",
+        "pergunta": "Quantas pessoas vão entrar?",
+        "opcoes": [
+          "1",
+          "2 a 5",
+          "6 a 29",
+          "30 ou mais"
+        ]
+      },
+      {
+        "rotulo": "Empresa",
+        "pergunta": "Qual o tipo da empresa?",
+        "opcoes": [
+          "MEI",
+          "Limitada",
+          "Outro"
+        ]
+      },
+      {
+        "rotulo": "Plano atual",
+        "pergunta": "A empresa já tem plano?",
+        "opcoes": [
+          "Sim",
+          "Não"
+        ]
+      },
+      {
+        "rotulo": "Coparticipação",
+        "pergunta": "Você aceita coparticipação?",
+        "opcoes": [
+          "Sim",
+          "Não",
+          "Quero comparar"
+        ]
+      }
+    ],
+    "tenhaEmMaos": "o CNPJ, a idade de cada pessoa e as cidades onde elas moram",
+    "faq": [
+      {
+        "p": "MEI pode contratar plano de saúde empresarial?",
+        "r": "Pode, se comprovar pelo menos 6 meses de atividade e mantiver o registro ativo na Receita Federal. A comprovação é pedida na contratação e todo ano, no aniversário do contrato. O número mínimo de pessoas depende da operadora."
+      },
+      {
+        "p": "Quem pode entrar no plano da empresa?",
+        "r": "Sócios, administradores, funcionários, estagiários e os dependentes deles. A empresa precisa comprovar o vínculo de cada pessoa."
+      },
+      {
+        "p": "Plano empresarial tem carência?",
+        "r": "Pode ter, quando o contrato tem menos de 30 pessoas. Com 30 ou mais, quem entra em até 30 dias da assinatura ou do vínculo com a empresa fica livre da carência. Quem já tem plano pode verificar a portabilidade."
+      },
+      {
+        "p": "Como funciona o reajuste do plano empresarial?",
+        "r": "Uma vez por ano, no aniversário do contrato. Contratos com menos de 30 pessoas recebem o mesmo percentual dentro da operadora. Com 30 ou mais, o reajuste é negociado. Também há aumento por mudança de faixa etária, se previsto."
+      },
+      {
+        "p": "A operadora pode cancelar o plano?",
+        "r": "Pode, nas condições do contrato e com aviso prévio. Por falta de pagamento, ela precisa notificar antes. Quem está internado continua atendido até a alta."
+      },
+      {
+        "p": "A MS faz plano de saúde individual?",
+        "r": "Não. Trabalhamos só com plano empresarial, contratado pelo CNPJ. Se você é MEI ou sócio de uma empresa, pode se encaixar."
+      }
+    ],
+    "relacionados": [
+      "seguro-de-vida",
+      "seguro-empresarial",
+      "seguro-d-o"
+    ],
+    "menu": "Plano de Saúde"
   }
 ]
