@@ -258,7 +258,7 @@ ${secao('componentes', 'Componentes', 'Todos funcionam. Passe o mouse, clique e 
   bloco('Telefones', `<ul class="telefones">${p.SEGURADORAS.slice(0, 2).map((s) => ps.linhaTelefones('', s)).join('')}</ul>`, 'Cada número é um link para ligar ou abrir o WhatsApp'),
   bloco('Comparação', p.comparacao(p.seguros.find((s) => s.slug === 'seguro-d-o').extra.tabela), 'No celular, cada linha vira um bloco'),
   bloco('Ficha de seguro', `<ul>${p.ficha('/', 'seguro-auto', p.INDICE[0][1]['seguro-auto'])}</ul>`, 'Página de seguros. A ficha inteira é clicável'),
-  bloco('Navegação e caminho', `<div class="sg-tela fundo-papel"><div class="container">${p.navegacao('./', 'Seguros', './#cotacao', 'mega-guia')}</div></div>${p.caminho([['Início', './'], ['Seguros', 'produtos.html'], ['Seguro Auto']])}`, 'Seguros abre um painel com a foto do grupo e todas as páginas. Abaixo de 1024px os links vão para o menu'),
+  bloco('Navegação e caminho', `<div class="sg-tela fundo-papel"><div class="container">${p.navegacao('./', 'Seguros', './#cotacao', 'guia')}</div></div>${p.caminho([['Início', './'], ['Seguros', 'produtos.html'], ['Seguro Auto']])}`, 'Seguros e Consórcio abrem um painel com a foto do grupo e todas as páginas. Abaixo de 1024px os links vão para o menu'),
   bloco('Aviso de cookies', `<div class="sg-parado">${p.avisoCookies('./', true)}</div>`, 'Aparece até a pessoa escolher. Os dois botões têm o mesmo peso'),
   bloco('Menu do celular', '<iframe class="sg-celular" title="Menu do celular aberto" inert src="style-guide.html?menu" loading="lazy"></iframe>')
 ].join(''))}

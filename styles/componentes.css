@@ -38,9 +38,9 @@
 .nav-links { display: none; }
 .nav-links :is(a, button) { position: relative; display: flex; align-items: center; gap: var(--space-micro); min-height: var(--toque); font-size: var(--fs-small); font-weight: 500; }
 .nav-links :is(a, button)::after { content: ""; position: absolute; inset: auto 0 var(--space-inline); height: 1px; background: currentColor; opacity: 0; transform: scaleX(0.6); transform-origin: left; transition: opacity var(--duration-quick) ease-out, transform var(--duration-quick) var(--ease-smooth-out); }
-.nav-links [aria-current]::after, .nav:has(+ .mega:popover-open) [data-mega]::after { opacity: 1; transform: none; }
+.nav-links [aria-current]::after, .nav:has(~ .mega--seguros:popover-open) [data-mega="seguros"]::after, .nav:has(~ .mega--consorcio:popover-open) [data-mega="consorcio"]::after { opacity: 1; transform: none; }
 .nav-links .icone { transition: transform var(--duration-fast) var(--ease-smooth-out); }
-.nav:has(+ .mega:popover-open) [data-mega] .icone { transform: scaleY(-1); }
+.nav:has(~ .mega--seguros:popover-open) [data-mega="seguros"] .icone, .nav:has(~ .mega--consorcio:popover-open) [data-mega="consorcio"] .icone { transform: scaleY(-1); }
 .btn-icone { display: inline-grid; place-items: center; width: var(--toque); height: var(--toque); border-radius: var(--raio); }
 @media (hover: hover) { .nav-links :is(a, button):hover::after { opacity: 1; transform: none; } }
 @media (min-width: 1024px) {

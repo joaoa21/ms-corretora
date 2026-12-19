@@ -1861,8 +1861,8 @@
     "chamada": "Consórcio",
     "chamadaFrase": "consórcio",
     "opcaoFormulario": "Consórcio Porto",
-    "titulo": "Consórcio Porto de imóvel, carro e pesados",
-    "descricao": "Consórcio Porto para comprar imóvel, carro ou veículo pesado sem juros de financiamento. Entenda sorteio, lance, taxas e desistência e peça uma simulação.",
+    "titulo": "Consórcio Porto de imóvel, carro, moto e caminhão",
+    "descricao": "Consórcio Porto para imóvel, reforma, carro, moto, caminhão e máquina agrícola, sem juros de financiamento. Entenda sorteio, lance e taxas e simule.",
     "h1": "Consórcio Porto para imóvel e veículo",
     "lead": "Para quem quer comprar com planejamento e pode esperar a contemplação.",
     "textos": {
@@ -1878,16 +1878,8 @@
     ],
     "coberturas": [
       {
-        "titulo": "Consórcio de imóvel",
-        "texto": "Para casa, apartamento, terreno ou imóvel comercial, conforme o regulamento do plano."
-      },
-      {
-        "titulo": "Consórcio de carro",
-        "texto": "Para comprar o veículo à vista com o vendedor, usando o crédito da carta."
-      },
-      {
-        "titulo": "Veículos pesados",
-        "texto": "Para caminhão, ônibus, trator e implementos agrícolas e rodoviários."
+        "titulo": "Grupo e parcela",
+        "texto": "Você escolhe o valor do crédito e o prazo e entra em um grupo. As parcelas formam o dinheiro que contempla os participantes."
       },
       {
         "titulo": "Sorteio",
@@ -1900,6 +1892,10 @@
       {
         "titulo": "Carta de crédito",
         "texto": "Depois da contemplação e da análise de crédito, a administradora paga o bem escolhido."
+      },
+      {
+        "titulo": "Despesas da compra",
+        "texto": "Parte do crédito pode pagar documentação e seguro do veículo, no limite do regulamento. Hoje ele é de até 10%."
       }
     ],
     "preco": [
@@ -1928,15 +1924,17 @@
     ],
     "bomSaber": [
       "Não existe data garantida para o sorteio. Se você precisa do bem agora, o consórcio pode não ser o melhor caminho, e a gente diz isso na conversa.",
+      "No plano com data certa, a Porto programa a contemplação do carro para o prazo escolhido. Ele depende de aprovação e pode incluir o financiamento do lance, então peça o custo total antes de assinar.",
       "O crédito e as parcelas podem ser atualizados durante o grupo. Pergunte qual é o índice do seu contrato e simule com folga no orçamento.",
       "Desconfie de quem promete contemplação em troca de pagamento, e confira se a administradora é autorizada pelo Banco Central."
     ],
     "naoCobre": [
-      "Data certa para ser sorteado",
+      "Data garantida para ser sorteado",
       "Contemplação para quem está com parcela em atraso",
       "Parcela igual do começo ao fim, porque ela pode ser atualizada",
       "Devolução imediata para quem desiste",
-      "Liberação do crédito sem análise depois da contemplação"
+      "Liberação do crédito sem análise depois da contemplação",
+      "Compra de imóvel na planta ou em construção"
     ],
     "perguntasCotacao": [
       {
@@ -1945,6 +1943,8 @@
         "opcoes": [
           "Imóvel",
           "Carro",
+          "Moto",
+          "Van ou náutico",
           "Veículo pesado"
         ]
       },
@@ -1982,6 +1982,14 @@
         "r": "É o lance pago com parte da própria carta de crédito, sem tirar dinheiro do bolso. Se você for contemplado, o valor é descontado do crédito que vai receber."
       },
       {
+        "p": "Dá para fazer consórcio de moto?",
+        "r": "Dá. A moto entra na carta de veículos da Porto, que também serve para carro, van e náuticos. Pode ser nova ou seminova com até 8 anos de fabricação."
+      },
+      {
+        "p": "Posso usar o consórcio de imóvel para reformar?",
+        "r": "Pode, desde que o imóvel esteja regularizado. A liberação segue as etapas da obra. Móveis planejados e decoração não contam como reforma no regulamento atual."
+      },
+      {
         "p": "Posso usar o FGTS no consórcio?",
         "r": "No consórcio de imóvel, sim. O saldo pode servir de lance, desde que você e o imóvel cumpram as regras do FGTS."
       },
@@ -1991,7 +1999,7 @@
       },
       {
         "p": "Consórcio ou financiamento, qual vale mais a pena?",
-        "r": "O financiamento entrega o bem na hora e cobra juros. O consórcio não cobra juros, mas você não sabe quando será contemplado. A escolha depende da sua pressa e do que cabe no orçamento."
+        "r": "O financiamento entrega o bem na hora e cobra juros. O consórcio não cobra juros, mas no plano tradicional você não sabe quando será contemplado. A escolha depende da sua pressa e do que cabe no orçamento."
       },
       {
         "p": "Quem fiscaliza o consórcio?",
@@ -2003,7 +2011,108 @@
       "seguro-residencial",
       "seguro-de-vida"
     ],
-    "menu": "Consórcio"
+    "menu": "Consórcio",
+    "usos": [
+      {
+        "grupo": "Imóvel",
+        "foto": [
+          "chaves",
+          "50% 40%"
+        ],
+        "itens": [
+          {
+            "id": "casa-apartamento",
+            "nome": "Casa ou apartamento",
+            "texto": "Imóvel pronto e com matrícula própria. Na planta não entra.",
+            "objetivo": "Imóvel"
+          },
+          {
+            "id": "terreno-construcao",
+            "nome": "Terreno e construção",
+            "texto": "Até metade do crédito pode pagar o terreno, e o restante vai para a obra.",
+            "objetivo": "Imóvel"
+          },
+          {
+            "id": "reforma",
+            "nome": "Reforma",
+            "texto": "Para imóvel regularizado. O dinheiro é liberado conforme a obra avança.",
+            "objetivo": "Imóvel"
+          },
+          {
+            "id": "quitar-financiamento",
+            "nome": "Quitar financiamento",
+            "texto": "Para o financiamento do imóvel em seu nome, se o banco aceitar a carta.",
+            "objetivo": "Imóvel"
+          },
+          {
+            "id": "imovel-exterior",
+            "nome": "Imóvel no exterior",
+            "texto": "Compra nos Estados Unidos, com um imóvel no Brasil como garantia.",
+            "objetivo": "Imóvel"
+          }
+        ]
+      },
+      {
+        "grupo": "Veículo",
+        "foto": [
+          "carro",
+          "50% 50%"
+        ],
+        "itens": [
+          {
+            "id": "carro",
+            "nome": "Carro",
+            "texto": "Novo ou seminovo com até 8 anos de fabricação, de loja ou de particular.",
+            "objetivo": "Carro"
+          },
+          {
+            "id": "data-certa",
+            "nome": "Carro com data certa",
+            "texto": "Você escolhe a contemplação em 12, 18, 24 ou 36 meses, sujeito a aprovação.",
+            "objetivo": "Carro"
+          },
+          {
+            "id": "moto",
+            "nome": "Moto",
+            "texto": "Nova ou seminova com até 8 anos de fabricação.",
+            "objetivo": "Moto"
+          },
+          {
+            "id": "van-nautico",
+            "nome": "Van e náuticos",
+            "texto": "Entram na mesma carta dos carros, também com até 8 anos.",
+            "objetivo": "Van ou náutico"
+          }
+        ]
+      },
+      {
+        "grupo": "Empresa e campo",
+        "foto": [
+          "empresa",
+          "50% 30%"
+        ],
+        "itens": [
+          {
+            "id": "caminhao-onibus",
+            "nome": "Caminhão e ônibus",
+            "texto": "Novos ou usados de até 6 anos, e também implementos rodoviários.",
+            "objetivo": "Veículo pesado"
+          },
+          {
+            "id": "trator-maquina-agricola",
+            "nome": "Trator e máquina agrícola",
+            "texto": "De até 2 anos, comprados em revenda ou concessionária.",
+            "objetivo": "Veículo pesado"
+          },
+          {
+            "id": "linha-amarela",
+            "nome": "Linha amarela",
+            "texto": "Máquinas de obra, como a retroescavadeira. Confirmamos com a Porto o modelo aceito.",
+            "objetivo": "Veículo pesado"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "plano-de-saude-empresarial",

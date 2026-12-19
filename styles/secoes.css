@@ -55,11 +55,14 @@
 /* ===== ÍNDICE DE SEGUROS ===== */
 .fatos { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-micro) var(--space-group); }
 .fatos b { font-weight: 600; color: var(--texto); }
+/* quem chega pelo menu vê o item marcado */
+.grupo li { scroll-margin-top: var(--topo-fixo); }
+.grupo .chegada strong { justify-self: start; background: var(--marca-texto); }
 .grupo { row-gap: var(--space-stack); padding-block: var(--space-group); border-top: 1px solid var(--marinho); }
 @media (min-width: 768px) {
   .fatos { justify-content: flex-start; }
 }
-@media (min-width: 1024px) { .grupo li:first-child .linha { padding-top: 0; } .movimento .grupo > h3 { position: sticky; top: var(--topo-fixo); align-self: start; } }
+@media (min-width: 1024px) { .grupo li:first-child .linha { padding-top: 0; } .movimento .grupo > :is(h2, h3) { position: sticky; top: var(--topo-fixo); align-self: start; } }
 
 /* ===== SOBRE: números ===== */
 .numeros { display: grid; }

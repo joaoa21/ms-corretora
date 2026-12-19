@@ -109,9 +109,7 @@ const inicio = () => pagina({
   corpo: [p.hero('/'), p.seguradoras('/'), p.indice('/'), p.sobre(), p.comoFunciona(), ps.chamadaSinistro('/'), p.cotacao('/'), p.duvidas('/')].join('\n')
 });
 
-const produtos = () => {
-  const linkOutro = empresa.whatsapp ? p.linkWhatsApp('Olá, vim pelo site e procuro um seguro que não está na lista') : '/?seguro=Outro#cotacao';
-  return pagina({
+const produtos = () => pagina({
     endereco: '/produtos.html',
     titulo: 'Tipos de seguro para pessoas, empresas e profissionais',
     descricao: 'Auto, moto, vida, residencial, viagem, empresarial, cargas, D&O, E&O e RC para médicos, além de consórcio Porto e plano de saúde empresarial.',
@@ -121,7 +119,24 @@ const produtos = () => {
     corpo: [
       p.topo([['Início', '/'], ['Seguros']], 'Tipos de seguro e o que cada um cobre', 'São 12 seguros, mais o consórcio da Porto e o plano de saúde empresarial. Abra cada um para ver o que inclui, o que fica de fora e o que forma o preço.'),
       p.vitrine('/'),
-      p.chamadaFinal('Não achou o seguro que procura?', 'Conte o que você precisa proteger e um consultor verifica as opções nas seguradoras.', linkOutro, 'Falar com um consultor')
+      p.chamadaFinal('Não achou o seguro que procura?', 'A MS também faz fiança locatícia, condomínio, frota, eventos, seguro garantia, equipamentos e seguro rural, entre outros.', '/outros-seguros/', 'Ver outros seguros')
+    ].join('\n')
+  });
+
+const outros = () => {
+  const url = `${SITE}/outros-seguros/`;
+  const grupos = JSON.parse(fs.readFileSync(path.join(p.RAIZ, 'dados/outros-seguros.json'), 'utf8'));
+  return pagina({
+    endereco: '/outros-seguros/', atual: 'Seguros',
+    titulo: 'Outros seguros: fiança, condomínio, frota, cyber',
+    descricao: 'Seguro fiança, condomínio, frota, caminhão, Carta Verde, eventos, garantia, cyber, obras, placas solares e rural. Veja para que serve cada um.',
+    og: 'og-seguros', ogAlt: 'Outros seguros da MS Corretora', tipo: 'CollectionPage',
+    caminho: [['Início', `${SITE}/`], ['Seguros', `${SITE}/produtos.html`], ['Outros seguros']],
+    grafo: [{ '@type': 'ItemList', '@id': `${url}#lista`, itemListElement: grupos.flatMap((g) => g.itens).map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.nome, url: `${url}#${i.id}` })) }],
+    corpo: [
+      p.topo([['Início', '/'], ['Seguros', '/produtos.html'], ['Outros seguros']], 'Outros seguros que a MS também faz', 'Veja para que serve cada um. Ao tocar no seguro, o WhatsApp abre com o pedido pronto.'),
+      p.outrosSeguros(grupos),
+      p.chamadaFinal('Seu caso não está na lista?', 'Conte o que você precisa proteger e um consultor verifica as opções nas seguradoras.', p.linkWhatsApp('Olá, vim pelo site e procuro um seguro que não está na lista'), 'Falar com um consultor')
     ].join('\n')
   });
 };
@@ -137,7 +152,7 @@ const seguro = (s) => {
       provider: { '@id': `${SITE}/#empresa` }, areaServed: { '@type': 'Country', name: 'Brasil' }
     }],
     corpo: [
-      p.topoSeguro('/', s), p.coberturasSeguro(s), p.precoSeguro(s), s.extra && p.extraSeguro(s), p.antesSeguro('/', s),
+      p.topoSeguro('/', s), s.usos && p.usosConsorcio(s), p.coberturasSeguro(s), p.precoSeguro(s), s.extra && p.extraSeguro(s), p.antesSeguro('/', s),
       p.cotacao('/', 'f', '', s.slug),
       p.duvidas('/', s.faq.map((f) => [f.p, f.r]), `Dúvidas sobre o ${s.chamadaFrase || s.chamada}`, '#cotacao', [5, 7]),
       p.relacionados('/', s)
@@ -198,6 +213,7 @@ const erro503 = () => pagina({
 const ARQUIVOS = [
   ['index.html', '/', inicio()],
   ['produtos.html', '/produtos.html', produtos()],
+  ['outros-seguros/index.html', '/outros-seguros/', outros()],
   ['sinistro/index.html', '/sinistro/', sinistro()],
   ...p.seguros.map((s) => [`${p.enderecoDe(s.slug)}index.html`, `/${p.enderecoDe(s.slug)}`, seguro(s)]),
   ['privacidade.html', '/privacidade.html', privacidade()],

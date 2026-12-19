@@ -1,0 +1,272 @@
+[
+  {
+    "grupo": "Veículos e transporte",
+    "itens": [
+      {
+        "id": "frota",
+        "nome": "Seguro de frota",
+        "texto": "Reúne carros, motos e caminhões da empresa no mesmo contrato."
+      },
+      {
+        "id": "caminhao",
+        "nome": "Seguro de caminhão",
+        "texto": "Colisão, incêndio, roubo e danos a terceiros. A carga tem seguro próprio."
+      },
+      {
+        "id": "taxi",
+        "nome": "Seguro para táxi",
+        "texto": "Para quem trabalha com o carro, com o uso profissional declarado na apólice."
+      },
+      {
+        "id": "passageiros",
+        "nome": "Seguro de passageiros",
+        "texto": "Acidentes pessoais para quem viaja em van, ônibus, fretamento ou transporte escolar."
+      },
+      {
+        "id": "carta-verde",
+        "nome": "Carta Verde",
+        "texto": "Danos a terceiros em viagem de carro pela Argentina, Paraguai e Uruguai."
+      },
+      {
+        "id": "carta-azul",
+        "nome": "Carta Azul (RCTR-VI)",
+        "texto": "Responsabilidade do transportador em viagem rodoviária internacional."
+      },
+      {
+        "id": "bicicleta",
+        "nome": "Seguro de bicicleta",
+        "texto": "Roubo e acidentes com a bike, conforme o plano contratado."
+      },
+      {
+        "id": "mudanca",
+        "nome": "Seguro de mudança",
+        "texto": "Danos aos móveis e objetos durante o transporte."
+      },
+      {
+        "id": "transporte-internacional",
+        "nome": "Transporte internacional",
+        "texto": "Para mercadoria importada ou exportada."
+      },
+      {
+        "id": "rc-ambiental",
+        "nome": "RC ambiental no transporte",
+        "texto": "Danos ao meio ambiente causados por acidente com a carga."
+      },
+      {
+        "id": "drone-aeronave",
+        "nome": "Seguro RETA para drones e aeronaves",
+        "texto": "Responsabilidade civil obrigatória para drones e aeronaves de uso comercial."
+      }
+    ]
+  },
+  {
+    "grupo": "Imóvel e aluguel",
+    "itens": [
+      {
+        "id": "fianca",
+        "nome": "Seguro fiança locatícia",
+        "texto": "Garante o aluguel ao proprietário e dispensa o fiador. O inquilino continua devendo o que não pagou."
+      },
+      {
+        "id": "aluguel-comercial",
+        "nome": "Fiança para aluguel comercial",
+        "texto": "A mesma garantia para loja, escritório ou galpão."
+      },
+      {
+        "id": "imovel-alugado",
+        "nome": "Seguro de imóvel alugado",
+        "texto": "Incêndio e outros danos ao imóvel, para proprietário ou inquilino."
+      },
+      {
+        "id": "veraneio",
+        "nome": "Seguro de casa de veraneio",
+        "texto": "Para casa de praia ou de campo que passa parte do ano vazia."
+      },
+      {
+        "id": "condominio",
+        "nome": "Seguro de condomínio",
+        "texto": "Obrigatório por lei contra incêndio e destruição. Pode incluir a responsabilidade civil do síndico."
+      },
+      {
+        "id": "habitacional",
+        "nome": "Seguro habitacional",
+        "texto": "Morte, invalidez e danos ao imóvel durante o financiamento."
+      }
+    ]
+  },
+  {
+    "grupo": "Pessoas e equipes",
+    "itens": [
+      {
+        "id": "vida-empresarial",
+        "nome": "Vida empresarial e em grupo",
+        "texto": "Seguro de vida para sócios e funcionários, contratado pela empresa."
+      },
+      {
+        "id": "convencao-coletiva",
+        "nome": "Vida por convenção coletiva",
+        "texto": "Para cumprir o seguro que a convenção da categoria exige."
+      },
+      {
+        "id": "acidentes-individual",
+        "nome": "Acidentes pessoais individual",
+        "texto": "Morte e invalidez por acidente, contratado por uma pessoa."
+      },
+      {
+        "id": "acidentes-pessoais",
+        "nome": "Acidentes pessoais coletivo",
+        "texto": "Morte, invalidez e despesas médicas por acidente, para um grupo."
+      },
+      {
+        "id": "acidentes-prazo-curto",
+        "nome": "Acidentes pessoais por prazo curto",
+        "texto": "Para os dias de um evento, uma excursão ou um trabalho temporário."
+      },
+      {
+        "id": "escolar",
+        "nome": "Seguro escolar",
+        "texto": "Acidentes pessoais de alunos, contratado pela escola."
+      },
+      {
+        "id": "prestamista",
+        "nome": "Seguro prestamista",
+        "texto": "Quita ou reduz uma dívida em caso de morte ou invalidez do devedor."
+      },
+      {
+        "id": "estagiario",
+        "nome": "Seguro para estagiário",
+        "texto": "O seguro contra acidentes pessoais que a Lei do Estágio exige."
+      },
+      {
+        "id": "funeral",
+        "nome": "Seguro funeral",
+        "texto": "Assistência e despesas do funeral, para a família não resolver tudo sozinha."
+      }
+    ]
+  },
+  {
+    "grupo": "Riscos da empresa",
+    "itens": [
+      {
+        "id": "cyber",
+        "nome": "Seguro cyber",
+        "texto": "Ataque digital, vazamento de dados e extorsão, para empresas de qualquer porte."
+      },
+      {
+        "id": "garantia",
+        "nome": "Seguro garantia",
+        "texto": "Garante ao contratante que a obrigação do contrato será cumprida."
+      },
+      {
+        "id": "servicos-em-terceiros",
+        "nome": "RC para serviços em locais de terceiros",
+        "texto": "Danos causados enquanto sua equipe trabalha no imóvel do cliente."
+      },
+      {
+        "id": "vigilancia",
+        "nome": "RC para empresas de vigilância",
+        "texto": "Danos a terceiros ligados à operação de vigilância."
+      },
+      {
+        "id": "riscos-operacionais",
+        "nome": "Riscos nomeados e operacionais",
+        "texto": "Para o patrimônio de indústrias e operações de maior porte."
+      },
+      {
+        "id": "rc-poluicao",
+        "nome": "RC ambiental para instalações",
+        "texto": "Poluição acidental causada por indústria, obra ou prestação de serviço."
+      },
+      {
+        "id": "valores",
+        "nome": "Seguro de valores",
+        "texto": "Dinheiro e outros valores guardados ou em transporte."
+      },
+      {
+        "id": "portuario",
+        "nome": "Seguro para operador portuário",
+        "texto": "Danos na carga, descarga e armazenagem de mercadorias no porto."
+      }
+    ]
+  },
+  {
+    "grupo": "Obras, eventos e equipamentos",
+    "itens": [
+      {
+        "id": "engenharia",
+        "nome": "Riscos de engenharia",
+        "texto": "Danos à própria obra, reforma ou montagem durante a execução."
+      },
+      {
+        "id": "eventos",
+        "nome": "Seguro para eventos",
+        "texto": "Para festas, feiras e eventos de empresa, conforme as coberturas escolhidas."
+      },
+      {
+        "id": "obras",
+        "nome": "RC para obras e montagem",
+        "texto": "Danos a terceiros causados pela obra ou pelo serviço de montagem."
+      },
+      {
+        "id": "anuncios-antenas",
+        "nome": "RC para anúncios e antenas",
+        "texto": "Danos a terceiros causados por letreiros, painéis e antenas."
+      },
+      {
+        "id": "maquinas",
+        "nome": "Seguro de máquinas e equipamentos",
+        "texto": "Para equipamentos industriais, de medição e de construção, como betoneira e retroescavadeira."
+      },
+      {
+        "id": "equipamentos-medicos",
+        "nome": "Seguro de equipamentos médicos e odontológicos",
+        "texto": "Para aparelhos de clínicas, consultórios, laboratórios e hospitais."
+      },
+      {
+        "id": "placas-solares",
+        "nome": "Seguro de placas solares",
+        "texto": "Danos, roubo e furto dos equipamentos de energia solar."
+      },
+      {
+        "id": "usina-solar",
+        "nome": "Seguro para usina solar",
+        "texto": "Da instalação à operação da usina, conforme o projeto."
+      },
+      {
+        "id": "filmes",
+        "nome": "RC para filmagens",
+        "texto": "Danos a terceiros em gravações de filmes, séries e comerciais."
+      },
+      {
+        "id": "obras-de-arte",
+        "nome": "Seguro de obras de arte",
+        "texto": "Para coleções, galerias e museus, em exposição, transporte ou restauro."
+      }
+    ]
+  },
+  {
+    "grupo": "Campo",
+    "itens": [
+      {
+        "id": "agricola",
+        "nome": "Seguro agrícola",
+        "texto": "Perdas na lavoura por eventos climáticos, conforme a cultura e a região."
+      },
+      {
+        "id": "horta-pomar",
+        "nome": "Seguro de horta e pomar",
+        "texto": "Prejuízos com o clima, como o granizo no pomar."
+      },
+      {
+        "id": "maquinas-agricolas",
+        "nome": "Seguro de máquinas agrícolas",
+        "texto": "Danos a tratores, colheitadeiras e outros equipamentos da lavoura."
+      },
+      {
+        "id": "rural",
+        "nome": "Patrimonial rural e penhor rural",
+        "texto": "Para construções e bens da propriedade, inclusive os dados em garantia de crédito rural."
+      }
+    ]
+  }
+]

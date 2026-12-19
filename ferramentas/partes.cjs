@@ -40,7 +40,7 @@ const LOGO = `<svg viewBox="0 0 387.47 119.15" role="img" aria-label="MS Correto
   fs.readFileSync(path.join(RAIZ, 'assets/logo-1.svg'), 'utf8').match(/<(rect|path)[^>]*\/>/g).join('').replace(/ class="cls-1"/g, '')}</svg>`;
 
 // ── Seguros ──
-const FOTOS = { carro: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962 };
+const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962 };
 // a foto quadrada é cortada dos lados, por isso precisa de um arquivo mais largo que a caixa
 const foto = (raiz, nome, { adiada, principal, classe = '', attrs = '' } = {}) => {
   const w = FOTOS[nome];
@@ -62,7 +62,7 @@ const INDICE = [
     'seguro-moto': ['Seguro Moto', 'Roubo, colisão e acidentes pessoais do condutor'],
     'seguro-viagem': ['Seguro Viagem', 'Despesas médicas, bagagem e cancelamento'],
     'seguro-eletronicos': ['Eletrônicos', 'Quebra, roubo e danos por líquido em celular e notebook'],
-    'consorcio': ['Consórcio Porto', 'Imóvel, carro e veículos pesados, por sorteio ou lance']
+    'consorcio': ['Consórcio Porto', 'Imóvel, carro, moto e veículos pesados, por sorteio ou lance']
   }],
   ['Para a sua empresa', {
     'seguro-empresarial': ['Empresarial', 'Imóvel, estoque, equipamentos e lucros cessantes'],
@@ -110,32 +110,40 @@ const entrada = (id, attrs = '', tag = 'input') => `<${tag} class="entrada" id="
 const selectSeguro = (id, attrs = '', escolhido = '') => `<select class="entrada" id="${id}" name="seguro" aria-describedby="${id}-msg" ${attrs}><option value="" disabled${escolhido ? '' : ' selected'}>Selecione</option>${
   INDICE.flatMap(([, itens]) => Object.keys(itens)).map((s) => `<option${s === escolhido ? ' selected' : ''}>${esc(doSeguro(s).opcaoFormulario)}</option>`).join('')}<option>Outro</option></select>`;
 
-const LINKS = [['Consórcio', 'consorcio/'], ['Plano de Saúde', 'plano-de-saude-empresarial/'], ['Sinistro', 'sinistro/'], ['Sobre', '#sobre'], ['Dúvidas', '#duvidas']];
+const LINKS = [['Plano de Saúde', 'plano-de-saude-empresarial/'], ['Sinistro', 'sinistro/'], ['Sobre', '#sobre'], ['Dúvidas', '#duvidas']];
 // quem tem item próprio no menu não se repete no painel
 const gruposMenu = (raiz) => `${INDICE.map(([grupo, itens]) => `<div class="mega-grupo"><p class="h4">${grupo}</p><ul>${Object.entries(itens).filter(([s]) => !doSeguro(s).menu).map(([s, [nome]]) => `<li><a class="mega-item" href="${raiz}${enderecoDe(s)}">${esc(nome)}${SETA}</a></li>`).join('')}</ul></div>`).join('')}`;
-const todosSeguros = (raiz) => `<a class="link" href="${raiz}produtos.html">Ver todos os seguros${SETA}</a>`;
-// menu de Seguros: a foto acompanha o grupo que está sob o mouse
-const mega = (raiz, id = 'mega-seguros') => `<div class="mega" id="${id}" popover aria-label="Seguros"><div class="container grade">
-  <div class="mega-quadro col-4"><div class="mega-fotos">${GRUPOS_FOTO.map(([f, foco]) => foto(raiz, f, { attrs: `loading="lazy" style="--foco:${foco}"` })).join('')}</div><p class="small">A MS compara as propostas das seguradoras e mostra o que cada uma cobre</p></div>
-  <div class="mega-listas col-8">${gruposMenu(raiz)}${todosSeguros(raiz)}</div>
+const todosSeguros = (raiz) => `<a class="link" href="${raiz}produtos.html">Ver todos os seguros${SETA}</a><a class="link" href="${raiz}outros-seguros/">Outros seguros${SETA}</a>`;
+const CONSORCIO = doSeguro('consorcio');
+const gruposConsorcio = (raiz) => `${CONSORCIO.usos.map(({ grupo, itens }) => `<div class="mega-grupo"><p class="h4">${grupo}</p><ul>${itens.map((i) => `<li><a class="mega-item" href="${raiz}consorcio/#${i.id}">${esc(i.nome)}${SETA}</a></li>`).join('')}</ul></div>`).join('')}<a class="link" href="${raiz}consorcio/">Como funciona o consórcio${SETA}</a>`;
+// painéis do menu: a foto acompanha o grupo que está sob o mouse
+const mega = (raiz, { id, tipo, rotulo, fotos, legenda, listas }) => `<div class="mega mega--${tipo}" id="${id}" popover aria-label="${rotulo}"><div class="container grade">
+  <div class="mega-quadro col-4"><div class="mega-fotos">${fotos.map(([f, foco]) => foto(raiz, f, { attrs: `loading="lazy" style="--foco:${foco}"` })).join('')}</div><p class="small">${legenda}</p></div>
+  <div class="mega-listas col-8">${listas}</div>
 </div></div>`;
+const PAINEIS = [
+  { tipo: 'seguros', rotulo: 'Seguros', fotos: GRUPOS_FOTO, legenda: 'A MS compara as propostas das seguradoras e mostra o que cada uma cobre', listas: (raiz) => gruposMenu(raiz) + todosSeguros(raiz) },
+  { tipo: 'consorcio', rotulo: 'Consórcio', fotos: CONSORCIO.usos.map((u) => u.foto), legenda: 'A MS simula o consórcio da Porto e explica as regras antes de você assinar', listas: gruposConsorcio }
+];
 const menu = (raiz, cotar = `${raiz}#cotacao`) => `<dialog class="menu" aria-label="Menu">
   <div class="menu-topo"><a class="logo" href="${raiz}">${LOGO}</a><button class="btn-icone" type="button" data-menu-fechar autofocus aria-label="Fechar menu">${icone('fechar')}</button></div>
-  <ul class="menu-lista"><li><details><summary class="h3">Seguros${iconeP('abrir')}</summary><div>${gruposMenu(raiz)}${todosSeguros(raiz)}</div></details></li>${LINKS.map(([t, h]) => `<li><a class="h3" href="${raiz}${h}">${t}</a></li>`).join('')}</ul>
+  <ul class="menu-lista">${PAINEIS.map((m) => `<li><details><summary class="h3">${m.rotulo}${iconeP('abrir')}</summary><div>${m.listas(raiz)}</div></details></li>`).join('')}${LINKS.map(([t, h]) => `<li><a class="h3" href="${raiz}${h}">${t}</a></li>`).join('')}</ul>
   <a class="btn" href="${cotar}">Pedir cotação</a>
 </dialog>`;
-const navegacao = (raiz, atual, cotar = `${raiz}#cotacao`, idMega = 'mega-seguros') => `<nav class="nav" aria-label="Principal">
+const navegacao = (raiz, atual, cotar = `${raiz}#cotacao`, prefixo = 'mega') => `<nav class="nav" aria-label="Principal">
   <a class="logo" href="${raiz}">${LOGO}</a>
-  <div class="nav-links"><button type="button" popovertarget="${idMega}" data-mega${atual === 'Seguros' ? ' aria-current="true"' : ''}>Seguros${iconeP('abrir')}</button>${LINKS.map(([t, h]) => `<a href="${raiz}${h}"${t === atual ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</div>
+  <div class="nav-links">${PAINEIS.map((m) => `<button type="button" popovertarget="${prefixo}-${m.tipo}" data-mega="${m.tipo}"${atual === m.rotulo ? ' aria-current="true"' : ''}>${m.rotulo}${iconeP('abrir')}</button>`).join('')}${LINKS.map(([t, h]) => `<a href="${raiz}${h}"${t === atual ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</div>
   <a class="btn btn--p" href="${cotar}">Pedir cotação</a>
   <button class="btn-icone nav-abrir" type="button" data-menu-abrir aria-label="Abrir menu" aria-haspopup="dialog">${icone('menu')}</button>
 </nav>
-${mega(raiz, idMega)}`;
+${PAINEIS.map((m) => mega(raiz, { ...m, id: `${prefixo}-${m.tipo}`, listas: m.listas(raiz) })).join('\n')}`;
 
 const caminho = (itens) => `<nav class="caminho" aria-label="Caminho"><ol>${itens.map(([t, h], i) =>
   `<li>${h ? `<a class="link-texto" href="${h}">${t}</a>` : `<span aria-current="page">${t}</span>`}${i < itens.length - 1 ? '<span aria-hidden="true">/</span>' : ''}</li>`).join('')}</ol></nav>`;
 
 const linha = (raiz, slug, [nome, resumo]) => `<li><a class="linha" href="${raiz}${enderecoDe(slug)}"><strong>${esc(nome)}</strong><span class="small">${esc(resumo)}</span>${SETA}</a></li>`;
+
+const grupoDeLinhas = (grupo, itens, destino, nivel = 'h3') => `<div class="grupo grade"><${nivel} class="h4 col-4">${grupo}</${nivel}><ul class="col-8">${itens.map((i) => `<li id="${i.id}"><a class="linha" ${destino(i)}><strong>${esc(i.nome)}</strong><span class="small">${esc(i.texto)}</span>${SETA}</a></li>`).join('')}</ul></div>`;
 
 // ── Seções ──
 const hero = (raiz, nivel = 'h1') => `<div class="fundo-papel" data-escolha="${raiz}">
@@ -284,7 +292,7 @@ const rodape = (raiz) => `<footer class="rodape fundo-papel"><div class="contain
   <div class="grade">
     <div class="rodape-marca col-4"><a class="logo" href="${raiz}">${LOGO}</a><p class="small">Corretora de seguros em Recife,<br>com atendimento em todo o Brasil</p>${contatos()}</div>
     <nav class="rodape-lista rodape-seguros tab-5 col-5" aria-label="Seguros"><h2 class="h4">Seguros</h2><ul class="small">${INDICE.flatMap(([, i]) => Object.entries(i)).map(([s, [n]]) => `<li><a href="${raiz}${enderecoDe(s)}">${esc(n)}</a></li>`).join('')}</ul></nav>
-    <nav class="rodape-lista tab-3 col-3" aria-label="Institucional"><h2 class="h4">A MS</h2><ul class="small"><li><a href="${raiz}produtos.html">Todos os seguros</a></li><li><a href="${raiz}sinistro/">Sinistro</a></li><li><a href="${raiz}#sobre">Sobre</a></li><li><a href="${raiz}#duvidas">Dúvidas</a></li><li><a href="${raiz}#cotacao">Pedir cotação</a></li><li><a href="${raiz}privacidade.html">Política de privacidade</a></li><li><button type="button" data-cookies-abrir>Preferências de cookies</button></li></ul></nav>
+    <nav class="rodape-lista tab-3 col-3" aria-label="Institucional"><h2 class="h4">A MS</h2><ul class="small"><li><a href="${raiz}produtos.html">Todos os seguros</a></li><li><a href="${raiz}outros-seguros/">Outros seguros</a></li><li><a href="${raiz}sinistro/">Sinistro</a></li><li><a href="${raiz}#sobre">Sobre</a></li><li><a href="${raiz}#duvidas">Dúvidas</a></li><li><a href="${raiz}#cotacao">Pedir cotação</a></li><li><a href="${raiz}privacidade.html">Política de privacidade</a></li><li><button type="button" data-cookies-abrir>Preferências de cookies</button></li></ul></nav>
   </div>
   <p class="rodape-pe small">${identificacao()}</p>
 </div></footer>`;
@@ -341,6 +349,13 @@ const precoSeguro = (s) => `<section class="secao fundo-papel"><div class="conta
 
 const comparacao = ({ colunas, linhas }) => `<table class="comparacao"><thead><tr>${colunas.map((c) => (c ? `<th scope="col" class="h3">${esc(c)}</th>` : '<td></td>')).join('')}</tr></thead><tbody>${linhas.map(([t, ...c]) => `<tr><th scope="row">${esc(t)}</th>${c.map((v, i) => `<td data-coluna="${esc(colunas[i + 1])}">${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 
+const usosConsorcio = (s) => `<section class="secao" id="usos"><div class="container grade">
+  <div class="cabecalho col-8"><h2>O que dá para comprar com o consórcio</h2><p>Escolha o que você quer e peça uma simulação. As idades e os limites são os do regulamento atual da Porto.</p></div>
+  <div>${s.usos.map((u) => grupoDeLinhas(u.grupo, u.itens, (i) => `href="#cotacao" data-objetivo="${i.objetivo}"`)).join('')}</div>
+</div></section>`;
+
+const outrosSeguros = (grupos) => `<section class="secao"><div class="container">${grupos.map((g) => grupoDeLinhas(g.grupo, g.itens, (i) => `href="${esc(linkWhatsApp(`Olá, vim pelo site e gostaria de uma cotação: ${i.nome}`))}" target="_blank" rel="noopener"`, 'h2')).join('')}</div></section>`;
+
 const extraSeguro = (s) => `<section class="secao"><div class="container grade">
   <div class="cabecalho col-8"><h2>${esc(s.extra.titulo)}</h2>${s.extra.texto ? `<p>${esc(s.extra.texto)}</p>` : ''}</div>
   ${s.extra.tabela ? comparacao(s.extra.tabela) : definicoes(s.extra.itens, 'definicoes--tres')}
@@ -374,4 +389,4 @@ const chamadaFinal = (titulo, texto, link, rotulo) => `<section class="secao"><d
   <div class="col-7 chamada"><p class="lead">${texto}</p><div class="acoes"><a class="btn" href="${link}">${rotulo}</a></div></div>
 </div></section>`;
 
-module.exports = { RAIZ, empresa, seguros, sinistro, SEGURADORAS, TELEFONES_EM, enderecoDe, marcaSeguradora, resposta, previa, foraSeguro, listaFora, linkWhatsApp, ICONES, icone, iconeP, SETA, LOGO, INDICE, ESCOLHAS, esc, doSeguro, acordeao, coberturas, opcao, campo, entrada, selectSeguro, menu, navegacao, caminho, linha, hero, seguradoras, indice, sobre, comoFunciona, cotacao, duvidas, avisoCookies, rodape, topo, definicoes, listaCerta, topoSeguro, coberturasSeguro, precoSeguro, comparacao, extraSeguro, antesSeguro, relacionados, resumoDe, ficha, vitrine, chamadaFinal };
+module.exports = { RAIZ, empresa, seguros, sinistro, SEGURADORAS, TELEFONES_EM, enderecoDe, marcaSeguradora, resposta, previa, foraSeguro, listaFora, linkWhatsApp, ICONES, icone, iconeP, SETA, LOGO, INDICE, ESCOLHAS, esc, doSeguro, acordeao, coberturas, opcao, campo, entrada, selectSeguro, menu, navegacao, caminho, linha, hero, seguradoras, indice, sobre, comoFunciona, cotacao, duvidas, avisoCookies, rodape, topo, definicoes, listaCerta, topoSeguro, coberturasSeguro, precoSeguro, comparacao, extraSeguro, antesSeguro, usosConsorcio, outrosSeguros, relacionados, resumoDe, ficha, vitrine, chamadaFinal };

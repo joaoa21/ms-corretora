@@ -45,6 +45,12 @@
   });
 
   /* ===== LINKS PARA A PRÓPRIA PÁGINA ===== */
+  // :target não muda com replaceState, por isso a marca é uma classe
+  function marcarChegada() {
+    $(".chegada")?.classList.remove("chegada");
+    if (location.hash) document.getElementById(location.hash.slice(1))?.classList.add("chegada");
+  }
+  marcarChegada();
   document.addEventListener("click", (e) => {
     const link = e.target.closest("a[href]");
     if (!link || link.target || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || link.matches(".pular-conteudo")) return;
@@ -54,7 +60,7 @@
     if (!alvo) return;
     e.preventDefault();
     escolherSeguro(url.search);
-    if (lenis) lenis.scrollTo(url.hash ? alvo : 0, { force: true });
+    if (lenis) lenis.scrollTo(url.hash ? alvo : 0, { force: true, offset: -parseFloat(getComputedStyle(alvo).scrollMarginTop) || 0 });
     else if (url.hash) alvo.scrollIntoView();
     else scrollTo(0, 0);
     if (url.hash) {
@@ -62,6 +68,7 @@
       alvo.focus({ preventScroll: true });
     }
     history.replaceState(null, "", url.pathname + url.hash);
+    marcarChegada();
   });
 
   /* ===== CABEÇALHO ===== */

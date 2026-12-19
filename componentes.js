@@ -78,7 +78,7 @@ document.querySelectorAll("[data-escolha]").forEach((hero) => {
   if (document.readyState === "complete") iniciar(); else addEventListener("load", iniciar);
 });
 
-// ── Menu de Seguros: abre no clique e, com mouse, ao passar por cima ──
+// ── Painéis do menu: abrem no clique e, com mouse, ao passar por cima ──
 document.querySelectorAll("[data-mega]").forEach((botao) => {
   const painel = document.getElementById(botao.getAttribute("popovertarget"));
   if (!painel.showPopover) return;
@@ -162,6 +162,11 @@ document.querySelectorAll("[data-formulario]").forEach((form) => {
   form.addEventListener("change", atualizar);
   // ao voltar para a página o navegador devolve o que estava preenchido
   addEventListener("pageshow", atualizar);
+  // lista do consórcio: o item escolhido já responde o que a pessoa quer comprar
+  document.querySelectorAll("[data-objetivo]").forEach((link) => link.addEventListener("click", () => {
+    const resposta = [...form.elements].find((c) => c.name === "resposta:Objetivo" && c.value === link.dataset.objetivo && !c.matches(":disabled"));
+    if (resposta) { resposta.checked = true; atualizar(); }
+  }));
   const campos = [...form.querySelectorAll("[required]")];
   form.elements.telefone.addEventListener("input", (e) => mascararTelefone(e.target));
   campos.forEach((c) => c.addEventListener(c.tagName === "SELECT" ? "change" : "input", () => c.getAttribute("aria-invalid") === "true" && validar(c)));
