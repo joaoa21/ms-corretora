@@ -122,6 +122,8 @@ html:not(.js) .situacoes-escolha fieldset { display: none; }
 .rodape-marca { display: grid; gap: var(--space-stack); align-content: start; }
 .rodape-lista { display: grid; gap: var(--space-inline); align-content: start; }
 .rodape-lista :is(a, button) { display: inline-flex; align-items: center; min-height: var(--toque); }
+.rodape-contatos { justify-self: center; text-align: left; }
+.rodape-contatos :is(a, span) { display: inline-flex; align-items: center; gap: var(--space-inline); min-height: var(--toque); }
 .rodape-pe { display: flex; flex-direction: column; align-items: center; gap: var(--space-inline); margin-top: var(--space-block); padding-top: var(--space-group); border-top: var(--line); text-align: center; }
 .rodape-pe p { text-wrap: balance; }
 .rodape-pe a { display: inline-flex; align-items: center; gap: var(--space-inline); min-height: var(--toque); }
@@ -132,7 +134,8 @@ html:not(.js) .situacoes-escolha fieldset { display: none; }
   .rodape .logo { justify-content: flex-start; }
   .rodape-seguros ul { columns: 2; column-gap: var(--grid-gap); }
   .rodape-seguros li { break-inside: avoid; }
-  .rodape-lista :is(a, button) { min-height: 32px; }
+  .rodape-lista :is(a, button, span) { min-height: 32px; }
+  .rodape-contatos { justify-self: start; }
   .rodape-pe { flex-direction: row; justify-content: space-between; gap: var(--space-group); text-align: left; }
   .rodape-pe a { flex: none; min-height: 32px; }
 }

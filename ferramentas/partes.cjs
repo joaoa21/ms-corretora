@@ -30,7 +30,10 @@ const ICONES = {
   pausar: '<rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/>',
   passar: '<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/>',
   certo: '<path d="M20 6 9 17l-5-5"/>',
-  erro: '<circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/>'
+  erro: '<circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/>',
+  whatsapp: '<path d="m3 21 1.65-3.8a9 9 0 1 1 3.4 2.9z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>',
+  instagram: '<rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
+  relogio: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>'
 };
 const icone = (n, classe = '') => `<svg class="icone${classe && ' ' + classe}" viewBox="0 0 24 24" aria-hidden="true">${ICONES[n]}</svg>`;
 const iconeP = (n, classe = '') => icone(n, `icone--p${classe && ' ' + classe}`);
@@ -279,13 +282,13 @@ const identificacao = () => [empresa.razaoSocial || 'MS Corretora de Seguros', e
 const telefone = () => empresa.whatsapp.replace(/^55(\d{2})(\d{4,5})(\d{4})$/, '($1) $2-$3');
 const contatos = () => {
   const itens = [
-    empresa.whatsapp && `<a href="${linkWhatsApp('Olá, vim pelo site da MS')}" target="_blank" rel="noopener">WhatsApp ${telefone()}</a>`,
+    empresa.whatsapp && `<a href="${linkWhatsApp('Olá, vim pelo site da MS')}" target="_blank" rel="noopener">${iconeP('whatsapp')}WhatsApp ${telefone()}</a>`,
     empresa.email && `<a href="mailto:${empresa.email}">${empresa.email}</a>`,
-    empresa.instagram && `<a href="https://instagram.com/${empresa.instagram}" target="_blank" rel="noopener">Instagram @${empresa.instagram}</a>`,
+    empresa.instagram && `<a href="https://instagram.com/${empresa.instagram}" target="_blank" rel="noopener">${iconeP('instagram')}Instagram @${empresa.instagram}</a>`,
     empresa.endereco && esc(empresa.endereco),
-    empresa.horario && esc(empresa.horario)
+    empresa.horario && `<span>${iconeP('relogio')}${esc(empresa.horario).replace(/(\d+h) às (\d+h)/, '$1&nbsp;às&nbsp;$2')}</span>`
   ].filter(Boolean);
-  return itens.length ? `<ul class="rodape-lista small">${itens.map((i) => `<li>${i}</li>`).join('')}</ul>` : '';
+  return itens.length ? `<ul class="rodape-lista rodape-contatos small">${itens.map((i) => `<li>${i}</li>`).join('')}</ul>` : '';
 };
 // parado: exemplo fixo no guia, sem a função de guardar a escolha
 const avisoCookies = (raiz, parado) => `<section class="aviso-cookies folha" aria-label="Preferências de cookies"${parado ? '' : ' data-cookies hidden'}>
