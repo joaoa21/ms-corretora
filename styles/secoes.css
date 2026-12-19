@@ -142,9 +142,6 @@ html:not(.js) .situacoes-escolha fieldset { display: none; }
 .hero--seguro .folha-titulo { padding-bottom: var(--space-stack); }
 .hero--seguro .lista-certa { font-size: var(--fs-small); }
 /* sem foto, a folha ocupa a coluna */
-.cena:not(:has(.fotos)) .folha { grid-column: 1 / -1; margin: 0; padding: var(--pad-card); }
-.cena:not(:has(.fotos)) .lista-certa { font-size: inherit; gap: var(--space-stack); }
-@media (min-width: 1280px) { .cena:not(:has(.fotos)) { min-height: 440px; } }
 
 /* ===== VITRINE: a foto troca conforme o grupo ===== */
 .vitrine { display: none; }

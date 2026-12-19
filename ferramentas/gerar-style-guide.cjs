@@ -288,7 +288,7 @@ ${padrao('Chamada de sinistro', 'Divisão 5 e 7, atalhos com ícone', ps.chamada
 ${padrao('Cotação', 'Divisão 5 e 7, o único fundo escuro da página. A mensagem aparece pronta enquanto a pessoa preenche', p.cotacao('', 'g', 'data-demonstracao'))}
 ${padrao('Dúvidas', 'Divisão 4 e 8, o título acompanha a rolagem', p.duvidas(''))}
 ${padrao('Topo de página interna', 'Caminho, título e linha de apoio', p.topo([['Início', './'], ['Seguros']], 'Tipos de seguro e o que cada um cobre', 'São 16 seguros para pessoas, empresas e profissionais.').replace(/h1>/g, 'h2>'))}
-${padrao('Topo de seguro', 'Sem foto, a folha ocupa a coluna', p.topoSeguro('./', p.seguros.find((s) => s.slug === 'seguro-viagem')).replace(/<(\/?)h1>/g, '<$1h3>').replace('href="#cotacao"', 'href="./#cotacao"').replace('href="#coberturas"', 'href="./seguros/seguro-viagem/#coberturas"'))}
+${padrao('Topo de seguro', 'A foto ocupa a coluna e a folha encaixa na borda', p.topoSeguro('./', p.seguros.find((s) => s.slug === 'seguro-viagem')).replace(/<(\/?)h1>/g, '<$1h3>').replace('href="#cotacao"', 'href="./#cotacao"').replace('href="#coberturas"', 'href="./seguros/seguro-viagem/#coberturas"'))}
 ${padrao('Rodapé', 'Os contatos entram quando chegarem os dados reais', '')}
 </div>
 </main>

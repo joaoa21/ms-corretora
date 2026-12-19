@@ -40,7 +40,7 @@ const LOGO = `<svg viewBox="0 0 387.47 119.15" role="img" aria-label="MS Correto
   fs.readFileSync(path.join(RAIZ, 'assets/logo-1.svg'), 'utf8').match(/<(rect|path)[^>]*\/>/g).join('').replace(/ class="cls-1"/g, '')}</svg>`;
 
 // ── Seguros ──
-const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962 };
+const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962, condominio: 933, fianca: 1400, frota: 1117, garantia: 1400, moto: 933, eletronicos: 1400, viagem: 933, cargas: 1400, diretores: 1400, saude: 1400, responsabilidade: 1400 };
 // a foto quadrada é cortada dos lados, por isso precisa de um arquivo mais largo que a caixa
 const foto = (raiz, nome, { adiada, principal, classe = '', attrs = '' } = {}) => {
   const w = FOTOS[nome];
@@ -317,16 +317,17 @@ const listaCerta = (itens) => `<ul class="lista-certa">${itens.map((i) => `<li>$
 const listaFora = (itens) => `<ul class="lista-certa lista-certa--fora">${itens.map((i) => `<li>${iconeP('fechar')}<span>${esc(i)}</span></li>`).join('')}</ul>`;
 
 const topoSeguro = (raiz, s) => {
-  const escolha = ESCOLHAS.find((o) => o.slug === s.slug);
+  // os seis da primeira tela já têm enquadramento lá; os outros trazem o próprio
+  const { foco, espelhar } = ESCOLHAS.find((o) => o.slug === s.slug) || s;
   return `<section class="fundo-papel"><div class="container">${caminho([['Início', raiz], ['Seguros', `${raiz}produtos.html`], [esc(s.chamada)]])}</div>
 <div class="hero hero--seguro container grade">
   <div class="hero-texto col-6">
-    <h1>${esc(s.h1)}</h1>
+    <h1>${esc(s.h1).replace(/RC\w*-\w+/g, '<span class="nb">$&</span>')}</h1>
     <p class="lead">${esc(s.lead)}</p>
     <div class="acoes"><a class="btn" href="#cotacao">Cotar ${esc(s.chamada)}</a><a class="link" href="#coberturas">${s.textos?.ancora || 'Ver coberturas'}${SETA}</a></div>
   </div>
   <div class="cena col-6">
-    ${escolha ? `<div class="fotos">${foto(raiz, s.foto, { principal: true, classe: `ativa${escolha.espelhar ? ' espelhar' : ''}`, attrs: `style="--foco:${escolha.foco[0]};--foco-largo:${escolha.foco[1]}"` })}</div>` : ''}
+    <div class="fotos">${foto(raiz, s.foto, { principal: true, classe: `ativa${espelhar ? ' espelhar' : ''}`, attrs: `style="--foco:${foco[0]};--foco-largo:${foco[1]}"` })}</div>
     <section class="folha"><h2 class="folha-titulo h3">Para quem é indicado</h2>${listaCerta(s.idealPara)}</section>
   </div>
 </div></section>`;
