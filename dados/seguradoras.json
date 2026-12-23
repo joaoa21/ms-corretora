@@ -1,5 +1,9 @@
 {
-  "conferido": "18 de dezembro de 2026",
+  "conferido": "dezembro de 2026",
+  "saude": [
+    { "nome": "SulAmérica", "logo": ["sulamerica.webp", 438, 112] },
+    { "nome": "Bradesco Saúde", "logo": ["bradesco-saude.svg", 170, 50] }
+  ],
   "lista": [
     { "nome": "Porto", "logo": ["porto.webp", 350, 112], "fonte": "portoseguro.com.br/beneficios/assistencia-24h-para-o-seu-carro", "telefones": [
       { "uso": "Central 24 horas", "numero": "4004 76786", "onde": "Capitais e regiões metropolitanas" },
@@ -32,6 +36,26 @@
     ] },
     { "nome": "Unimed", "logo": ["unimed.svg", 522, 216], "fonte": "segurosunimed.com.br/canais-de-atendimento/pessoa-fisica-pf", "telefones": [
       { "uso": "Central de relacionamento", "numero": "0800 016 6633", "onde": "Segunda a sexta, das 8h às 20h" }
+    ] },
+    { "nome": "FF Seguros (Fairfax)", "logo": ["ff.svg", 166, 48], "fonte": "fairfax.com.br e atendimento.fairfax.com.br", "telefones": [
+      { "uso": "SAC e aviso de sinistro", "numero": "0800 014 3004", "onde": "Atendimento 24 horas" },
+      { "uso": "Sinistro de seguro prestamista", "numero": "0800 014 3023", "onde": "Escolha a opção 2" }
+    ] },
+    { "nome": "Akad Seguros", "logo": ["akad.svg", 322, 91], "fonte": "akadseguros.com.br/central-de-atendimento", "telefones": [
+      { "uso": "Central de sinistros", "numero": "0800 777 2746", "onde": "Todo o Brasil" },
+      { "uso": "Atendimento", "numero": "4000 1246", "onde": "Capitais, de segunda a sexta, das 7h às 19h" },
+      { "uso": "Atendimento", "numero": "0800 942 2746", "onde": "Demais cidades, de segunda a sexta, das 7h às 19h" }
+    ] },
+    { "nome": "AIG", "logo": ["aig.webp", 89, 48], "fonte": "aig.com.br/home/contato e /home/sinistros", "telefones": [
+      { "uso": "Central de atendimento", "numero": "0800 726 6130", "onde": "Todos os dias, das 8h às 20h" }
+    ] },
+    { "nome": "Liberty Mutual", "logo": ["liberty.svg", 834, 215], "fonte": "business.libertymutual.com/en-br (Liberty Mutual Surety Brasil)", "telefones": [
+      { "uso": "SAC do seguro garantia", "numero": "0800 590 0074", "onde": "Aviso de sinistro pelo e-mail GarantiaSinistro@libertymutual.com" }
+    ] },
+    { "nome": "Berkley Brasil Seguros", "logo": ["berkley.webp", 322, 112], "fonte": "berkley.com.br/sinistros", "telefones": [
+      { "uso": "Sinistro", "numero": "0800 770 0797", "onde": "Plantão 24 horas" },
+      { "uso": "RC profissional de médicos e dentistas", "numero": "0800 580 2852", "onde": "Atendimento 24 horas" },
+      { "uso": "WhatsApp", "numero": "(11) 94527-3275", "onde": "RC profissional de médicos e dentistas", "whatsapp": true }
     ] }
   ]
 }

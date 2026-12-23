@@ -5,7 +5,7 @@ const path = require('path');
 const RAIZ = path.join(__dirname, '..');
 const empresa = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados/empresa.json'), 'utf8'));
 const seguros = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados/seguros.json'), 'utf8'));
-const { lista: SEGURADORAS, conferido: TELEFONES_EM } = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados/seguradoras.json'), 'utf8'));
+const { lista: SEGURADORAS, saude: OPERADORAS_SAUDE, conferido: TELEFONES_EM } = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados/seguradoras.json'), 'utf8'));
 const sinistro = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados/sinistro.json'), 'utf8'));
 const doSeguro = (slug) => seguros.find((s) => s.slug === slug);
 // consórcio e plano de saúde têm endereço próprio
@@ -43,7 +43,7 @@ const LOGO = `<svg viewBox="0 0 387.47 119.15" role="img" aria-label="MS Correto
   fs.readFileSync(path.join(RAIZ, 'assets/logo-1.svg'), 'utf8').match(/<(rect|path)[^>]*\/>/g).join('').replace(/ class="cls-1"/g, '')}</svg>`;
 
 // ── Seguros ──
-const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962, condominio: 933, fianca: 1400, frota: 1117, garantia: 1400, moto: 933, aparelhos: 1400, viagem: 933, cargas: 1400, diretores: 1400, saude: 1400, responsabilidade: 1400 };
+const FOTOS = { carro: 934, chaves: 934, familia: 1400, casa: 1400, empresa: 933, consultorio: 933, profissao: 962, condominio: 933, fianca: 1400, frota: 1117, garantia: 1400, moto: 933, aparelhos: 1400, viagem: 933, cargas: 1400, diretores: 1400, saude2: 1400, responsabilidade: 1400 };
 // a foto quadrada é cortada dos lados, por isso precisa de um arquivo mais largo que a caixa
 const foto = (raiz, nome, { adiada, principal, classe = '', attrs = '' } = {}) => {
   const w = FOTOS[nome];
@@ -344,7 +344,7 @@ const foraSeguro = (s) => `<div class="folha fora" id="nao-cobre">
 const coberturasSeguro = (s) => `<section class="secao" id="coberturas"><div class="container grade">
   <div class="col-5 cabecalho cabecalho--longo fixo">
     <h2>${esc(s.textos?.coberturas || `O que o ${s.chamadaFrase || s.chamada} pode cobrir`)}</h2>
-    ${s.intro.map((p) => `<p>${esc(p)}</p>`).join('')}
+    ${s.intro.map((p) => `<p>${esc(p)}</p>`).join('')}${s.operadoras ? `<ul class="operadoras" aria-label="Operadoras">${OPERADORAS_SAUDE.filter((o) => s.operadoras.includes(o.nome)).map((o) => `<li>${marcaSeguradora('/', o)}</li>`).join('')}</ul>` : ''}
     <p class="small">${s.textos?.nota || 'As coberturas e os limites mudam conforme a seguradora e o plano. Vale o que estiver na apólice contratada.'}</p>
   </div>
   <div class="col-7">${definicoes(s.coberturas)}</div>

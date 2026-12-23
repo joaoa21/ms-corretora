@@ -2789,15 +2789,15 @@
     ]
   },
   {
-    "slug": "plano-de-saude-empresarial",
+    "slug": "plano-de-saude-empresarial", "operadoras": ["SulAmérica", "Bradesco Saúde"],
     "endereco": "plano-de-saude-empresarial/",
     "tipo": "Plano de saúde empresarial",
     "nome": "Plano de saúde empresarial",
     "chamada": "Plano de Saúde Empresarial",
     "chamadaFrase": "plano de saúde empresarial",
     "opcaoFormulario": "Plano de Saúde Empresarial",
-    "foto": "saude",
-    "foco": ["50% 30%", "20% 4%"],
+    "foto": "saude2",
+    "foco": ["55% 30%", "72% 12%"],
     "titulo": "Plano de saúde empresarial: como contratar",
     "descricao": "Plano de saúde empresarial para sócios, funcionários e dependentes. Veja quem pode entrar, carência, reajuste e documentos e peça uma cotação à MS Corretora.",
     "h1": "Plano de saúde empresarial",
@@ -2810,7 +2810,7 @@
     },
     "intro": [
       "O plano de saúde empresarial é contratado pela empresa para quem tem vínculo com ela: sócios, administradores, funcionários e os dependentes de cada um.",
-      "A MS faz só planos empresariais. Comparamos rede, preço e regras de reajuste conforme o número de pessoas e as cidades onde elas moram."
+      "A MS faz só planos empresariais, com a SulAmérica e a Bradesco Saúde. Comparamos rede, preço e regras de reajuste conforme o número de pessoas e as cidades onde elas moram."
     ],
     "coberturas": [
       {
