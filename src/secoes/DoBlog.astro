@@ -1,0 +1,11 @@
+---
+// os três artigos mais novos, na página inicial
+import ItemArtigo from '../blog/ItemArtigo.astro';
+import { listarArtigos } from '../lib/artigos.js';
+const { raiz = '/' } = Astro.props;
+const artigos = (await listarArtigos()).slice(0, 3);
+---
+<section class="secao" id="blog"><div class="container grade">
+  <div class="col-4 cabecalho"><h2>Artigos do blog</h2><p>As regras da SUSEP e das seguradoras explicadas, com a fonte citada. <a class="link-texto" href={`${raiz}blog/`}>Todos os artigos</a></p></div>
+  <ul class="col-8">{artigos.map((a) => <ItemArtigo raiz={raiz} a={a} />)}</ul>
+</div></section>

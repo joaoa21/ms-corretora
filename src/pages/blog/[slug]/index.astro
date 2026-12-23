@@ -26,7 +26,7 @@ const post = {
 };
 ---
 <Pagina
-  endereco={endereco} titulo={d.titulo} descricao={d.descricao} artigo={d} cotar={`/${enderecoDe(d.seguro)}#cotacao`}
+  endereco={endereco} titulo={d.titulo} descricao={d.descricao} artigo={d} atual="Blog" cotar={`/${enderecoDe(d.seguro)}#cotacao`}
   caminho={[['Início', `${SITE}/`], ['Blog', `${SITE}/blog/`], [d.titulo]]}
   grafo={[post]}
 >

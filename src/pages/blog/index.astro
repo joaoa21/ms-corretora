@@ -9,7 +9,7 @@ const url = `${SITE}/blog/`;
 const blog = { '@type': 'Blog', '@id': `${url}#blog`, name: `Blog da ${NOME}`, url, inLanguage: 'pt-BR', publisher: { '@id': `${SITE}/#empresa` }, blogPost: artigos.map((a) => ({ '@id': `${SITE}/${enderecoArtigo(a)}#artigo` })) };
 ---
 <Pagina
-  endereco="/blog/" tipo="CollectionPage"
+  endereco="/blog/" tipo="CollectionPage" atual="Blog"
   titulo="Blog: dúvidas sobre seguros explicadas"
   descricao="Artigos curtos da MS Corretora sobre as dúvidas mais comuns de quem contrata seguro: RC para médicos e dentistas, seguro auto, fiança, condomínio e plano de saúde empresarial."
   caminho={[['Início', `${SITE}/`], ['Blog']]}
