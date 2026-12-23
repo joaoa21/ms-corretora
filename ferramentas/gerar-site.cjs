@@ -90,7 +90,7 @@ ${menu ? `${p.avisoCookies('/')}\n` : ''}<header class="topo-site fundo-papel"><
 <main id="conteudo">
 ${corpo}
 </main>
-${menu ? `${p.rodape('/')}\n${p.menu('/', cotar)}\n` : ''}</body>
+${menu ? `${p.rodape('/')}\n${p.menu('/', cotar)}\n${empresa.whatsapp ? `${p.atendimento('/')}\n` : ''}` : ''}</body>
 </html>
 `;
 }
