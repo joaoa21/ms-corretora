@@ -216,3 +216,26 @@ if (avisoCookies) {
   if (ler() === "aceito") trackik("consentir");
   else if (!ler()) avisoCookies.hidden = false;
 }
+
+// ── Cartão de atendimento ──
+// Só aparece depois da escolha dos cookies, sai da frente do rodapé e, fechado, não volta na mesma visita
+const atendimento = document.querySelector("[data-atendimento]");
+if (atendimento) {
+  const CHAVE = "ms-atendimento-fechado";
+  const fechado = () => { try { return sessionStorage.getItem(CHAVE); } catch { return null; } };
+  const cookies = document.querySelector("[data-cookies]");
+  const rodape = document.querySelector(".rodape");
+  let liberado = false;
+  let rodapeVisivel = false;
+  const atualizar = () => { atendimento.hidden = !liberado || !!fechado() || (cookies && !cookies.hidden) || rodapeVisivel; };
+  const liberar = () => { if (!liberado) { liberado = true; atualizar(); } };
+
+  setTimeout(liberar, 5000);
+  addEventListener("scroll", () => { if (scrollY > innerHeight / 2) liberar(); }, { passive: true });
+  if (cookies) new MutationObserver(atualizar).observe(cookies, { attributes: true, attributeFilter: ["hidden"] });
+  if (rodape) new IntersectionObserver(([e]) => { rodapeVisivel = e.isIntersecting; atualizar(); }).observe(rodape);
+  atendimento.querySelector("[data-atendimento-fechar]").addEventListener("click", () => {
+    try { sessionStorage.setItem(CHAVE, "1"); } catch { /* sem armazenamento: fecha só nesta página */ }
+    atendimento.hidden = true;
+  });
+}
