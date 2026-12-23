@@ -1,11 +1,25 @@
 ---
-// os três artigos mais novos, na página inicial
+// o artigo mais novo em destaque, com a capa; os dois seguintes em linhas
+import Seta from '../components/Seta.astro';
+import Data from '../blog/Data.astro';
 import ItemArtigo from '../blog/ItemArtigo.astro';
-import { listarArtigos } from '../lib/artigos.js';
+import { listarArtigos, enderecoArtigo } from '../lib/artigos.js';
 const { raiz = '/' } = Astro.props;
-const artigos = (await listarArtigos()).slice(0, 3);
+const [novo, ...outros] = (await listarArtigos()).slice(0, 3);
+const capa = novo.data.capa && `${raiz}${novo.data.capa.imagem}`;
 ---
 <section class="secao" id="blog"><div class="container grade">
   <div class="col-4 cabecalho"><h2>Artigos do blog</h2><p>As regras da SUSEP e das seguradoras explicadas, com a fonte citada. <a class="link-texto" href={`${raiz}blog/`}>Todos os artigos</a></p></div>
-  <ul class="col-8">{artigos.map((a) => <ItemArtigo raiz={raiz} a={a} />)}</ul>
+  <div class="col-8 blog-home">
+    <article class="blog-destaque">
+      {capa && <img srcset={`${capa}-800.webp 800w, ${capa}-1200.webp 1200w`} src={`${capa}-800.webp`} sizes="(min-width: 1024px) 400px, calc(100vw - 48px)" width="1600" height="900" alt={novo.data.capa.alt} loading="lazy">}
+      <div class="blog-destaque-texto">
+        <h3 class="h4"><a href={`${raiz}${enderecoArtigo(novo)}`}>{novo.data.titulo}</a></h3>
+        <p class="small">{novo.data.resumo}</p>
+        <p class="small"><Data iso={novo.data.publicado} /></p>
+        <span class="link" aria-hidden="true">Ler o artigo<Seta /></span>
+      </div>
+    </article>
+    {outros.length > 0 && <ul>{outros.map((a) => <ItemArtigo raiz={raiz} a={a} />)}</ul>}
+  </div>
 </div></section>

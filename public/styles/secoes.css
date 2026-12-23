@@ -213,3 +213,20 @@ html:not(.js) .situacoes-escolha fieldset { display: none; }
 .artigo-capa { margin-top: calc(var(--space-section-sm) / -2); }
 .artigo-capa img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--neutro-200); }
 @media (min-width: 1024px) { .artigo-capa { grid-column: 3 / span 8; } }
+
+/* ===== Blog na página inicial ===== */
+.blog-home { display: grid; gap: var(--space-group); }
+.blog-destaque { position: relative; display: grid; gap: var(--space-stack) var(--grid-gap); }
+.blog-destaque img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--neutro-200); }
+.blog-destaque-texto { display: grid; gap: var(--space-inline); align-content: center; justify-items: start; }
+.blog-destaque-texto .small { color: var(--texto-secundario); }
+.blog-destaque h3 a { transition: color var(--duration-quick) ease-out; }
+/* o destaque inteiro é clicável */
+.blog-destaque h3 a::after { content: ""; position: absolute; inset: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .blog-destaque:hover h3 a { color: var(--laranja-texto); }
+  .blog-destaque:hover .seta { transform: translateX(2px); }
+  .blog-destaque:hover .seta path:first-child { transform: rotate(8deg); }
+  .blog-destaque:hover .seta path:last-child { transform: rotate(-8deg); }
+}
+@media (min-width: 768px) { .blog-destaque { grid-template-columns: repeat(8, minmax(0, 1fr)); } .blog-destaque img { grid-column: span 4; } .blog-destaque-texto { grid-column: span 4; } }
