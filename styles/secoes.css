@@ -203,3 +203,13 @@ html:not(.js) .situacoes-escolha fieldset { display: none; }
   .folha--cena { width: 29%; }
   .movimento .passos-cena .passos { align-content: space-between; height: 100%; }
 }
+
+/* ===== BLOG ===== */
+.artigo { row-gap: var(--space-group); }
+.artigo-seguro { display: grid; gap: var(--space-stack); }
+.artigo-seguro .acoes { margin-top: var(--space-inline); }
+/* a capa sobe metade do respiro do topo e encosta na faixa cinza */
+.secao--capa { padding-top: 0; }
+.artigo-capa { margin-top: calc(var(--space-section-sm) / -2); }
+.artigo-capa img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--raio) var(--canto-foto) var(--raio) var(--raio); background: var(--neutro-200); }
+@media (min-width: 1024px) { .artigo-capa { grid-column: 3 / span 8; } }

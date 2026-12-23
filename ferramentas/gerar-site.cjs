@@ -6,6 +6,7 @@ const path = require('path');
 const crypto = require('crypto');
 const p = require('./partes.cjs');
 const ps = require('./partes-sinistro.cjs');
+const pb = require('./partes-blog.cjs');
 
 const SITE = 'https://mscorretoraseguros.com.br';
 const NOME = 'MS Corretora de Seguros';
@@ -42,7 +43,7 @@ const trilha = (url, itens) => ({
 });
 
 /* ===== MODELO DE PÁGINA ===== */
-function pagina({ endereco, titulo, descricao, og = 'og-corretora', ogAlt, corpo, tipo = 'WebPage', grafo = [], caminho, erro, menu = true, atual, cotar }) {
+function pagina({ endereco, titulo, descricao, og = 'og-corretora', ogAlt, corpo, tipo = 'WebPage', grafo = [], caminho, erro, menu = true, atual, cotar, artigo }) {
   const url = SITE + endereco;
   const completo = `${titulo} | ${NOME}`;
   const web = { '@type': tipo, '@id': `${url}#webpage`, url, name: completo, description: descricao, inLanguage: 'pt-BR', isPartOf: { '@id': `${SITE}/#site` }, about: { '@id': `${SITE}/#empresa` }, ...(caminho && { breadcrumb: { '@id': `${url}#breadcrumb` } }) };
@@ -50,7 +51,7 @@ function pagina({ endereco, titulo, descricao, og = 'og-corretora', ogAlt, corpo
   const metas = erro ? '<meta name="robots" content="noindex">' : `<meta name="description" content="${esc(descricao)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="${url}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${artigo ? 'article' : 'website'}">${artigo ? `\n<meta property="article:published_time" content="${artigo.publicado}">\n<meta property="article:modified_time" content="${artigo.atualizado}">` : ''}
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="${NOME}">
 <meta property="og:url" content="${url}">
@@ -209,6 +210,38 @@ const erro503 = () => pagina({
   corpo: p.topo(null, 'Site em manutenção', `O site está em atualização e volta em breve.${empresa.whatsapp ? ' O atendimento pelo WhatsApp continua normal.' : ''}`, empresa.whatsapp ? `<a class="btn" href="${p.linkWhatsApp('Olá, vim pelo site da MS')}" target="_blank" rel="noopener">Falar no WhatsApp</a>` : '')
 });
 
+const blog = () => {
+  const url = `${SITE}/blog/`;
+  return pagina({
+    endereco: '/blog/', tipo: 'CollectionPage',
+    titulo: 'Blog: dúvidas sobre seguros explicadas',
+    descricao: 'Artigos curtos da MS Corretora sobre as dúvidas mais comuns de quem contrata seguro: RC para médicos e dentistas, seguro auto, fiança, condomínio e plano de saúde empresarial.',
+    caminho: [['Início', `${SITE}/`], ['Blog']],
+    grafo: [{ '@type': 'Blog', '@id': `${url}#blog`, name: `Blog da ${NOME}`, url, inLanguage: 'pt-BR', publisher: { '@id': `${SITE}/#empresa` }, blogPost: pb.artigos.map((a) => ({ '@id': `${SITE}/${pb.enderecoArtigo(a)}#artigo` })) }],
+    corpo: [
+      p.topo([['Início', '/'], ['Blog']], 'Dúvidas sobre seguros, explicadas', 'Artigos curtos sobre o que mais perguntam à MS, com as regras da SUSEP e das seguradoras citadas na fonte.'),
+      pb.listaArtigos('/')
+    ].join('\n')
+  });
+};
+
+const artigoBlog = (a) => {
+  const endereco = `/${pb.enderecoArtigo(a)}`;
+  const url = SITE + endereco;
+  return pagina({
+    endereco, titulo: a.titulo, descricao: a.descricao, artigo: a, cotar: `/${p.enderecoDe(a.seguro)}#cotacao`,
+    caminho: [['Início', `${SITE}/`], ['Blog', `${SITE}/blog/`], [a.titulo]],
+    grafo: [{
+      '@type': 'BlogPosting', '@id': `${url}#artigo`, headline: a.h1, description: a.descricao, url, inLanguage: 'pt-BR',
+      datePublished: a.publicado, dateModified: a.atualizado, image: a.capa ? `${SITE}/${a.capa.imagem}-1600.webp` : `${SITE}/assets/og-corretora.jpg`,
+      isPartOf: { '@id': `${SITE}/blog/#blog` }, mainEntityOfPage: { '@id': `${url}#webpage` },
+      author: { '@id': `${SITE}/#empresa` }, publisher: { '@id': `${SITE}/#empresa` },
+      about: { '@id': `${SITE}/${p.enderecoDe(a.seguro)}#servico` }
+    }],
+    corpo: [pb.topoArtigo('/', a), pb.textoArtigo('/', a), pb.veja('/', a)].join('\n')
+  });
+};
+
 /* ===== GRAVAÇÃO ===== */
 const ARQUIVOS = [
   ['index.html', '/', inicio()],
@@ -216,6 +249,8 @@ const ARQUIVOS = [
   ['outros-seguros/index.html', '/outros-seguros/', outros()],
   ['sinistro/index.html', '/sinistro/', sinistro()],
   ...p.seguros.map((s) => [`${p.enderecoDe(s.slug)}index.html`, `/${p.enderecoDe(s.slug)}`, seguro(s)]),
+  ['blog/index.html', '/blog/', blog()],
+  ...pb.artigos.map((a) => [`${pb.enderecoArtigo(a)}index.html`, `/${pb.enderecoArtigo(a)}`, artigoBlog(a)]),
   ['privacidade.html', '/privacidade.html', privacidade()],
   ['404.html', null, erro404()],
   ['503.html', null, erro503()]

@@ -27,6 +27,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/blog/:slug/index.html"
+  to = "/blog/:slug/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/index.html"
+  to = "/blog/"
+  status = 301
+  force = true
+
 # ── Modo manutenção ──
 # Para ativar, tire o "#" das linhas abaixo e publique. Todo o site passa a mostrar
 # a página 503.html (os arquivos que ela usa continuam liberados). Para voltar, comente de novo.
