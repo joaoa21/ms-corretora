@@ -1,0 +1,22 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import Topo from '../../components/Topo.astro';
+import ChamadaFinal from '../../components/ChamadaFinal.astro';
+import OutrosSeguros from '../../secoes/OutrosSeguros.astro';
+import grupos from '../../dados/outros-seguros.json';
+import { SITE, linkWhatsApp } from '../../lib/site.js';
+const url = `${SITE}/outros-seguros/`;
+const lista = { '@type': 'ItemList', '@id': `${url}#lista`, itemListElement: grupos.flatMap((g) => g.itens).map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.nome, url: `${url}#${i.id}` })) };
+---
+<Pagina
+  endereco="/outros-seguros/" atual="Seguros"
+  titulo="Outros seguros: caminhão, eventos, cyber e rural"
+  descricao="Seguro de caminhão, táxi, Carta Verde, eventos, cyber, obras, máquinas, placas solares, vida em grupo e rural. Veja para que serve cada um."
+  og="og-seguros" ogAlt="Outros seguros da MS Corretora" tipo="CollectionPage"
+  caminho={[['Início', `${SITE}/`], ['Seguros', `${SITE}/produtos.html`], ['Outros seguros']]}
+  grafo={[lista]}
+>
+  <Topo itens={[['Início', '/'], ['Seguros', '/produtos.html'], ['Outros seguros']]} titulo="Outros seguros que a MS também faz" lead="Veja para que serve cada um. Ao tocar no seguro, o WhatsApp abre com o pedido pronto." />
+  <OutrosSeguros />
+  <ChamadaFinal titulo="Seu caso não está na lista?" texto="Conte o que você precisa proteger e um consultor verifica as opções nas seguradoras." link={linkWhatsApp('Olá, vim pelo site e procuro um seguro que não está na lista')} rotulo="Falar com um consultor" />
+</Pagina>

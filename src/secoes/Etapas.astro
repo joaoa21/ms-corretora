@@ -1,0 +1,4 @@
+---
+const { itens } = Astro.props;
+---
+<ol class="etapas">{itens.map((t) => <li>{t}</li>)}</ol>

@@ -1,0 +1,9 @@
+---
+import MarcaSeguradora from '../components/MarcaSeguradora.astro';
+import { SEGURADORAS } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<section class="seguradoras" aria-label="Seguradoras parceiras"><div class="container grade">
+  <p class="small col-2">Seguradoras parceiras</p>
+  <ul class="col-10">{SEGURADORAS.map((s) => <li><MarcaSeguradora raiz={raiz} s={s} /></li>)}</ul>
+</div></section>

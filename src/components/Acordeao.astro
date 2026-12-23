@@ -1,0 +1,10 @@
+---
+// itens: [título, texto]. marca: o título ganha o marca-texto quando abre
+import Icone from './Icone.astro';
+const { itens, classe, aberto = 0, nivel, marca = false } = Astro.props;
+const Nivel = nivel;
+---
+<div class={`acordeao ${classe}`}>{itens.map(([titulo, texto], i) => {
+  const botao = <button type="button" aria-expanded={String(i === aberto)}><span>{marca ? <span class="marca">{titulo}</span> : titulo}</span><Icone n="abrir" p /></button>;
+  return <div class="acordeao-item">{Nivel ? <Nivel class="acordeao-titulo">{botao}</Nivel> : botao}<div class="painel"><div><p>{texto}</p></div></div></div>;
+})}</div>

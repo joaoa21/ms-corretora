@@ -1,0 +1,6 @@
+---
+import Icone from './Icone.astro';
+import { doSeguro } from '../lib/site.js';
+const { o, marcado = false, grupo = 'proteger', extra } = Astro.props;
+---
+<label class={extra ? `opcao ${extra}` : 'opcao'}><input type="radio" name={grupo} value={o.slug} data-nome={o.nome} data-opcao={doSeguro(o.slug).opcaoFormulario} checked={marcado}><Icone n={o.icone} />{o.rotulo}</label>

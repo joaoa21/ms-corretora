@@ -1,0 +1,7 @@
+---
+import GrupoDeLinhas from '../components/GrupoDeLinhas.astro';
+import grupos from '../dados/outros-seguros.json';
+import { linkWhatsApp } from '../lib/site.js';
+const link = (i) => ({ href: linkWhatsApp(`Olá, vim pelo site e gostaria de uma cotação: ${i.nome}`), target: '_blank', rel: 'noopener' });
+---
+<section class="secao"><div class="container">{grupos.map((g) => <GrupoDeLinhas grupo={g.grupo} itens={g.itens} link={link} nivel="h2" />)}</div></section>

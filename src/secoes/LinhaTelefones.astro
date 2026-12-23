@@ -1,0 +1,10 @@
+---
+// cada número é um link para ligar ou abrir o WhatsApp
+import MarcaSeguradora from '../components/MarcaSeguradora.astro';
+const { raiz = '/', s } = Astro.props;
+const link = (t) => {
+  const digitos = t.numero.replace(/\D/g, '');
+  return t.whatsapp ? { href: `https://wa.me/55${digitos}`, target: '_blank', rel: 'noopener' } : { href: `tel:${t.numero.startsWith('+') ? '+' : ''}${digitos}` };
+};
+---
+<li class="grade"><h3 class="col-3"><MarcaSeguradora raiz={raiz} s={s} /></h3><ul class="col-9">{s.telefones.map((t) => <li><span class="small" set:html={t.uso} /><a class="h4" {...link(t)} set:html={t.numero} /><span class="small" set:html={t.onde} /></li>)}</ul></li>

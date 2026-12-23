@@ -1,0 +1,12 @@
+---
+import Formulario from './Formulario.astro';
+const { raiz = '/', p = 'f', demonstracao = false, escolhido } = Astro.props;
+---
+<section class="secao fundo-marinho" id="cotacao"><div class="container grade cotacao">
+  <div class="col-5 cabecalho">
+    <h2>Peça sua cotação pelo WhatsApp</h2>
+    <p class="lead">Preencha os campos e a conversa abre com a mensagem pronta, é só enviar.</p>
+  </div>
+  <div class="col-7"><Formulario raiz={raiz} p={p} demonstracao={demonstracao} escolhido={escolhido} /></div>
+  <div class="previa col-5" data-ah-ignore><p class="small">Sua mensagem até aqui</p><p class="previa-texto" data-previa>Olá, gostaria de uma cotação.</p></div>
+</div></section>

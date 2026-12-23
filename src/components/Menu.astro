@@ -1,0 +1,14 @@
+---
+// menu do celular
+import Logo from './Logo.astro';
+import Icone from './Icone.astro';
+import GruposMenu from './GruposMenu.astro';
+import { PAINEIS, LINKS } from './paineis.js';
+const { raiz = '/' } = Astro.props;
+const cotar = Astro.props.cotar || `${raiz}#cotacao`;
+---
+<dialog class="menu" aria-label="Menu">
+  <div class="menu-topo"><a class="logo" href={raiz}><Logo /></a><button class="btn-icone" type="button" data-menu-fechar autofocus aria-label="Fechar menu"><Icone n="fechar" /></button></div>
+  <ul class="menu-lista">{PAINEIS.map((m) => <li><details><summary class="h3">{m.rotulo}<Icone n="abrir" p /></summary><div><GruposMenu raiz={raiz} tipo={m.tipo} /></div></details></li>)}{LINKS.map(([t, h]) => <li><a class="h3" href={`${raiz}${h}`}>{t}</a></li>)}</ul>
+  <a class="btn" href={cotar}>Pedir cotação</a>
+</dialog>

@@ -1,6 +1,14 @@
 # Configuração do Netlify (o .htaccess não vale aqui).
 # HTTPS, compressão, página 404 e redirecionamento do www já são automáticos.
 
+# ── Montagem: a cada push no main o Netlify roda o Astro e publica a pasta dist ──
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
 # ── Endereço único: /index.html vira / ──
 [[redirects]]
   from = "/index.html"

@@ -1,0 +1,30 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import Hero from '../secoes/Hero.astro';
+import Seguradoras from '../secoes/Seguradoras.astro';
+import Indice from '../secoes/Indice.astro';
+import Sobre from '../secoes/Sobre.astro';
+import ComoFunciona from '../secoes/ComoFunciona.astro';
+import ChamadaSinistro from '../secoes/ChamadaSinistro.astro';
+import Cotacao from '../secoes/Cotacao.astro';
+import Duvidas from '../secoes/Duvidas.astro';
+import { SITE, NOME } from '../lib/site.js';
+import { empresaCompleta } from '../lib/dados-estruturados.js';
+const site = { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: NOME, alternateName: 'MS Corretora', inLanguage: 'pt-BR', publisher: { '@id': `${SITE}/#empresa` } };
+---
+<Pagina
+  endereco="/"
+  titulo="Corretora de seguros em Recife"
+  descricao="Corretora de seguros em Recife que atende todo o Brasil. Compare propostas de auto, vida, residencial, empresarial, D&O e RC para médicos. SUSEP 202093510."
+  ogAlt="MS Corretora de Seguros: saiba o que o seguro cobre antes de assinar"
+  grafo={[empresaCompleta(), site]}
+>
+  <Hero />
+  <Seguradoras />
+  <Indice />
+  <Sobre />
+  <ComoFunciona />
+  <ChamadaSinistro />
+  <Cotacao />
+  <Duvidas />
+</Pagina>

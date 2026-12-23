@@ -1,0 +1,9 @@
+---
+import { sinistro } from '../lib/site.js';
+const { raiz = '/', s } = Astro.props;
+const situacao = sinistro.situacoes.find((i) => i.seguros?.includes(s.slug));
+---
+<section class="secao"><div class="container grade">
+  <div class="col-4 cabecalho fixo"><h2 set:html={s.textos?.antes || 'Antes de contratar'} />{situacao && <p>Já aconteceu? <a class="link-texto" href={`${raiz}sinistro/#${situacao.id}`}>Veja o que fazer agora</a></p>}</div>
+  <ul class="col-8 avisos">{s.bomSaber.map((t) => <li>{t}</li>)}</ul>
+</div></section>

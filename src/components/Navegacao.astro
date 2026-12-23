@@ -1,0 +1,20 @@
+---
+// atual: item do menu marcado. prefixo: muda os ids quando há duas navegações na página (guia de estilo)
+import Logo from './Logo.astro';
+import Icone from './Icone.astro';
+import Foto from './Foto.astro';
+import GruposMenu from './GruposMenu.astro';
+import { PAINEIS, LINKS } from './paineis.js';
+const { raiz = '/', atual, prefixo = 'mega' } = Astro.props;
+const cotar = Astro.props.cotar || `${raiz}#cotacao`;
+---
+<nav class="nav" aria-label="Principal">
+  <a class="logo" href={raiz}><Logo /></a>
+  <div class="nav-links">{PAINEIS.map((m) => <button type="button" popovertarget={`${prefixo}-${m.tipo}`} data-mega={m.tipo} aria-current={atual === m.rotulo ? 'true' : undefined}>{m.rotulo}<Icone n="abrir" p /></button>)}{LINKS.map(([t, h]) => <a href={`${raiz}${h}`} aria-current={t === atual ? 'page' : undefined}>{t}</a>)}</div>
+  <a class="btn btn--p" href={cotar}>Pedir cotação</a>
+  <button class="btn-icone nav-abrir" type="button" data-menu-abrir aria-label="Abrir menu" aria-haspopup="dialog"><Icone n="menu" /></button>
+</nav>
+{PAINEIS.map((m) => <div class={`mega mega--${m.tipo}`} id={`${prefixo}-${m.tipo}`} popover aria-label={m.rotulo}><div class="container grade">
+  <div class="mega-quadro col-4"><div class="mega-fotos">{m.fotos.map(([f, foco]) => <Foto raiz={raiz} nome={f} lazy estilo={`--foco:${foco}`} />)}</div><p class="small">{m.legenda}</p></div>
+  <div class="mega-listas col-8"><GruposMenu raiz={raiz} tipo={m.tipo} /></div>
+</div></div>)}

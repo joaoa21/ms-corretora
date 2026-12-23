@@ -1,0 +1,4 @@
+---
+const { id, titulo, intro } = Astro.props;
+---
+<section class="sg-secao container" id={id}><div class="sg-intro"><h2>{titulo}</h2><p class="lead">{intro}</p></div><slot /></section>

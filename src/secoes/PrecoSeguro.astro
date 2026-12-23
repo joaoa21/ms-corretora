@@ -1,0 +1,8 @@
+---
+import Definicoes from '../components/Definicoes.astro';
+const { s } = Astro.props;
+---
+<section class="secao fundo-papel"><div class="container grade">
+  <div class="cabecalho col-8"><h2>O que forma o preço do {s.chamadaFrase || s.chamada}</h2></div>
+  <Definicoes itens={s.preco} classe="definicoes--duas" />
+</div></section>

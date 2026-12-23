@@ -1,0 +1,21 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import Topo from '../components/Topo.astro';
+import ChamadaFinal from '../components/ChamadaFinal.astro';
+import Vitrine from '../secoes/Vitrine.astro';
+import { SITE, seguros, enderecoDe } from '../lib/site.js';
+const url = `${SITE}/produtos.html`;
+const lista = { '@type': 'ItemList', '@id': `${url}#lista`, itemListElement: seguros.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.nome, url: `${SITE}/${enderecoDe(s.slug)}` })) };
+---
+<Pagina
+  endereco="/produtos.html"
+  titulo="Tipos de seguro para pessoas, empresas e profissionais"
+  descricao="Auto, vida, residencial, fiança, condomínio, frota, empresarial, garantia e RC para médicos, além de consórcio Porto e plano de saúde empresarial."
+  og="og-seguros" ogAlt="Tipos de seguro da MS Corretora" tipo="CollectionPage" atual="Seguros"
+  caminho={[['Início', `${SITE}/`], ['Seguros']]}
+  grafo={[lista]}
+>
+  <Topo itens={[['Início', '/'], ['Seguros']]} titulo="Tipos de seguro e o que cada um cobre" lead="São 16 seguros, mais o consórcio da Porto e o plano de saúde empresarial. Abra cada um para ver o que inclui, o que fica de fora e o que forma o preço." />
+  <Vitrine />
+  <ChamadaFinal titulo="Não achou o seguro que procura?" texto="A MS também faz seguro de caminhão, eventos, obras, equipamentos, cyber e rural, entre outros." link="/outros-seguros/" rotulo="Ver outros seguros" />
+</Pagina>

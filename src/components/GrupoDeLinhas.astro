@@ -1,0 +1,7 @@
+---
+// link(item) devolve os atributos do link de cada item
+import Seta from './Seta.astro';
+const { grupo, itens, link, nivel = 'h3' } = Astro.props;
+const Nivel = nivel;
+---
+<div class="grupo grade"><Nivel class="h4 col-4">{grupo}</Nivel><ul class="col-8">{itens.map((i) => <li id={i.id}><a class="linha" {...link(i)}><strong>{i.nome}</strong><span class="small">{i.texto}</span><Seta /></a></li>)}</ul></div>

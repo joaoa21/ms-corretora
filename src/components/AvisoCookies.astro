@@ -1,0 +1,9 @@
+---
+// parado: exemplo fixo no guia, sem a função de guardar a escolha
+const { raiz = '/', parado = false } = Astro.props;
+const estado = parado ? {} : { 'data-cookies': '', hidden: true };
+---
+<section class="aviso-cookies folha" aria-label="Preferências de cookies" {...estado}>
+  <p class="small">Contamos as visitas sem identificar ninguém. Se você aceitar, guardamos um código anônimo neste navegador para reconhecer quando você volta. <a class="link-texto" href={`${raiz}privacidade.html`}>Política de privacidade</a></p>
+  <div class="aviso-cookies-acoes"><button class="btn btn--secundario btn--p" type="button" data-cookies-escolha="recusado">Recusar</button><button class="btn btn--secundario btn--p" type="button" data-cookies-escolha="aceito">Aceitar</button></div>
+</section>

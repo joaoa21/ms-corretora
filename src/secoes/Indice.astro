@@ -1,0 +1,12 @@
+---
+import Linha from '../components/Linha.astro';
+import { INDICE } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<section class="secao" id="seguros"><div class="container grade">
+  <div class="cabecalho col-8">
+    <h2>Corretora de seguros em Recife, para todo o Brasil</h2>
+    <p class="fatos small"><span class="nb"><b>+15 anos</b> de mercado</span><span class="nb"><b>+2 mil</b> clientes</span><span class="nb">SUSEP <b>202093510</b></span></p>
+  </div>
+  <div>{INDICE.map(([grupo, itens]) => <div class="grupo grade"><h3 class="h4 col-4">{grupo}</h3><ul class="col-8">{Object.entries(itens).map(([s, d]) => <Linha raiz={raiz} slug={s} dados={d} />)}</ul></div>)}</div>
+</div></section>

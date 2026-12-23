@@ -1,0 +1,5 @@
+---
+// itens: [texto, endereço]. O último é a página atual, sem endereço
+const { itens } = Astro.props;
+---
+<nav class="caminho" aria-label="Caminho"><ol>{itens.map(([t, h], i) => <li>{h ? <a class="link-texto" href={h}>{t}</a> : <span aria-current="page">{t}</span>}{i < itens.length - 1 && <span aria-hidden="true">/</span>}</li>)}</ol></nav>

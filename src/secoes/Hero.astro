@@ -1,0 +1,35 @@
+---
+// primeira tela: o cartão escolhido troca a foto, a folha de coberturas e o botão
+import Icone from '../components/Icone.astro';
+import Seta from '../components/Seta.astro';
+import Foto from '../components/Foto.astro';
+import Opcao from '../components/Opcao.astro';
+import Coberturas from '../components/Coberturas.astro';
+import { ESCOLHAS } from '../lib/site.js';
+const { raiz = '/', nivel = 'h1' } = Astro.props;
+const Nivel = nivel;
+---
+<div class="fundo-papel" data-escolha={raiz}>
+<div class="hero container grade">
+  <div class="hero-texto col-6">
+    <Nivel class="h1">Saiba o que o seguro cobre antes de assinar</Nivel>
+    <fieldset class="escolha">
+      <legend><span class="pergunta">O que você quer proteger?<button class="pausa btn-icone" type="button" aria-label="Passar os seguros automaticamente"><Icone n="pausar" p classe="i-pausa" /><Icone n="passar" p classe="i-play" /></button></span></legend>
+      {ESCOLHAS.map((o, i) => <Opcao o={o} marcado={!i} />)}
+    </fieldset>
+    <div class="acoes">
+      <a class="btn" data-cotar href={`${raiz}#cotacao`}><span>Cotar <span class="t-text-swap" data-nome>Seguro Auto</span></span></a>
+      <a class="link" href="#seguros">Ver todos os seguros<Seta /></a>
+    </div>
+  </div>
+  <div class="cena col-6">
+    <div class="fotos">{ESCOLHAS.map((o, i) => <Foto raiz={raiz} nome={o.foto} adiada={i > 0} principal={!i} classe={[!i && 'ativa', o.espelhar && 'espelhar'].filter(Boolean).join(' ')} slug={o.slug} estilo={`--foco:${o.foco[0]};--foco-largo:${o.foco[1]}`} />)}</div>
+    <section class="folha" aria-label="Coberturas do seguro escolhido">
+      <p class="small">O que a apólice pode cobrir</p>
+      <p class="folha-titulo h3" aria-live="polite"><span class="t-text-swap" data-nome>Seguro Auto</span></p>
+      <div class="coberturas">{ESCOLHAS.map((o, i) => <div data-slug={o.slug} class={i ? undefined : 'ativa'}><Coberturas slug={o.slug} /></div>)}</div>
+      <p class="small">Vale o que estiver na apólice contratada</p>
+    </section>
+  </div>
+</div>
+</div>

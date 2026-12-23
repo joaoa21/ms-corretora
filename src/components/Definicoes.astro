@@ -1,0 +1,4 @@
+---
+const { itens, classe = '' } = Astro.props;
+---
+<dl class={`definicoes${classe && ' ' + classe}`}>{itens.map((i) => <div><dt class="h4"><span class="marca-rolagem">{i.titulo}</span></dt><dd>{i.texto}</dd></div>)}</dl>

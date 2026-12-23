@@ -1,0 +1,7 @@
+---
+const { titulo, texto, link, rotulo } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="col-5 cabecalho"><h2>{titulo}</h2></div>
+  <div class="col-7 chamada"><p class="lead">{texto}</p><div class="acoes"><a class="btn" href={link}>{rotulo}</a></div></div>
+</div></section>

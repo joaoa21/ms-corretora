@@ -1,0 +1,7 @@
+---
+import { sinistro } from '../lib/site.js';
+---
+<section class="secao"><div class="container grade">
+  <div class="cabecalho col-8"><h2>Se a seguradora negar o pedido</h2></div>
+  <ol class="passos passos--quatro">{sinistro.negado.map((n) => <li><h3>{n.titulo}</h3><p>{n.texto}</p></li>)}</ol>
+</div></section>

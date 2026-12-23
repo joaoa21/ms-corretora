@@ -1,0 +1,9 @@
+---
+import GrupoDeLinhas from '../components/GrupoDeLinhas.astro';
+const { s } = Astro.props;
+const link = (i) => ({ href: '#cotacao', 'data-objetivo': i.objetivo });
+---
+<section class="secao" id="usos"><div class="container grade">
+  <div class="cabecalho col-8"><h2>O que dá para comprar com o consórcio</h2><p>Escolha o que você quer e peça uma simulação. As idades e os limites são os do regulamento atual da Porto.</p></div>
+  <div>{s.usos.map((u) => <GrupoDeLinhas grupo={u.grupo} itens={u.itens} link={link} />)}</div>
+</div></section>

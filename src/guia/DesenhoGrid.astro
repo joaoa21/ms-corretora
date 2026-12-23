@@ -1,0 +1,8 @@
+---
+// colunas desenhadas na proporção da tela, com as margens laterais
+import { grid } from '../lib/tokens.js';
+const { nome, tela, classe = '' } = Astro.props;
+const g = grid(tela);
+const pc = (v, base = tela) => `${(v / base * 100).toFixed(3)}%`;
+---
+<div class={`sg-tela-grid ${classe}`}><div style={`--n:${g.n};--vao:${pc(g.vao, g.conteudo)};--margem:${pc(g.margem)}`}>{Array.from({ length: g.n }, () => <i></i>)}</div><p><strong>{nome}</strong><br><span class="sg-codigo">columns {g.n} / width {Math.round(g.coluna)} px / gutter {Math.round(g.vao)} px</span></p></div>

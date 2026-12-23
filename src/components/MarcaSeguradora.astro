@@ -1,0 +1,5 @@
+---
+const { raiz = '/', s } = Astro.props;
+const [arquivo, w, h] = s.logo;
+---
+<img src={`${raiz}img/${arquivo}`} alt={s.nome} width={w} height={h} loading="lazy">

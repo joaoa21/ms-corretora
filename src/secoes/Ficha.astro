@@ -1,0 +1,10 @@
+---
+import Seta from '../components/Seta.astro';
+import ListaCerta from '../components/ListaCerta.astro';
+import { doSeguro, enderecoDe } from '../lib/site.js';
+const { raiz = '/', slug, dados: [nome, resumo] } = Astro.props;
+---
+<li class="ficha" id={slug}>
+  <div class="ficha-texto"><h3><a href={`${raiz}${enderecoDe(slug)}`}>{nome}</a></h3><p>{resumo}</p><span class="link" aria-hidden="true">Ver detalhes<Seta /></span></div>
+  <ListaCerta itens={doSeguro(slug).coberturas.slice(0, 4).map((c) => c.titulo)} />
+</li>

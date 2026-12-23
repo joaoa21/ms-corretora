@@ -1,0 +1,15 @@
+---
+// título e linha de apoio podem trazer marcação; as ações vêm no slot "acoes"
+import Caminho from './Caminho.astro';
+const { itens, titulo, lead, nivel = 'h1' } = Astro.props;
+const Nivel = nivel;
+const temAcoes = Astro.slots.has('acoes');
+---
+<section class="fundo-papel"><div class={`container topo${itens ? '' : ' topo--solto'}`}>
+  {itens && <Caminho itens={itens} />}
+  <div class="topo-texto grade">
+    <Nivel class="col-8" set:html={titulo} />
+    <p class="lead col-7" set:html={lead} />
+    {temAcoes && <div class="acoes"><slot name="acoes" /></div>}
+  </div>
+</div></section>

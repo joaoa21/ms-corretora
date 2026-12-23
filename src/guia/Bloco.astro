@@ -1,0 +1,4 @@
+---
+const { titulo, nota } = Astro.props;
+---
+<div class="sg-bloco"><div><h3>{titulo}</h3>{nota && <p class="small">{nota}</p>}</div><slot /></div>

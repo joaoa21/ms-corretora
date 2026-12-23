@@ -1,6 +1,6 @@
 ---
 name: MS Corretora de Seguros
-description: Gerado por ferramentas/gerar-style-guide.cjs a partir de styles/tokens.css. Não editar à mão.
+description: Gerado na montagem do site (src/lib/tokens.js) a partir de public/styles/tokens.css. Não editar à mão.
 colors:
   marinho: "#0c1f4a"
   laranja: "#f28019"
@@ -118,9 +118,9 @@ sombra-folha na folha da apólice e na lista do menu suspenso. sombra-botao só 
 Raio de 6px em controles. O canto grande no alto à direita, da folha e das fotos, repete o "m" do logo.
 
 ## Components
-Estilos em styles/componentes.css e styles/secoes.css, HTML em ferramentas/partes.cjs, comportamento em componentes.js. Todos os estados estão em style-guide.html.
+Estilos em styles/componentes.css e styles/secoes.css, HTML nos componentes de src/components e src/secoes, comportamento em componentes.js. Todos os estados estão em src/pages/style-guide.astro (style-guide.html no site).
 
 ## Do's and Don'ts
-- Usar só os tokens de styles/tokens.css.
+- Usar só os tokens de public/styles/tokens.css.
 - Um ponto focal por seção e um botão principal por tela.
 - Não usar travessão, exclamação, gradiente, cartão dentro de cartão nem promessa sem confirmação.

@@ -1,0 +1,13 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import Topo from '../components/Topo.astro';
+import Seta from '../components/Seta.astro';
+import Linha from '../components/Linha.astro';
+const MAIS_PROCURADOS = ['seguro-auto', 'seguro-de-vida', 'seguro-residencial', 'seguro-responsabilidade-civil-medicos-dentistas'];
+---
+<Pagina endereco="/404.html" titulo="Página não encontrada" erro>
+  <Topo titulo="Página não encontrada" lead="O endereço não existe ou mudou de lugar. Veja se o que você procura está aqui embaixo.">
+    <Fragment slot="acoes"><a class="btn" href="/">Voltar ao início</a><a class="link" href="/produtos.html">Ver todos os seguros<Seta /></a></Fragment>
+  </Topo>
+  <section class="secao"><div class="container grade"><div class="col-4 cabecalho"><h2>Mais procurados</h2></div><ul class="col-8">{MAIS_PROCURADOS.map((s) => <Linha slug={s} />)}</ul></div></section>
+</Pagina>

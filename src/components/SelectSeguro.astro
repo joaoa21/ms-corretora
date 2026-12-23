@@ -1,0 +1,6 @@
+---
+import { INDICE, doSeguro } from '../lib/site.js';
+const { id, escolhido = '', ...attrs } = Astro.props;
+const slugs = INDICE.flatMap(([, itens]) => Object.keys(itens));
+---
+<select class="entrada" id={id} name="seguro" aria-describedby={`${id}-msg`} {...attrs}><option value="" disabled selected={!escolhido}>Selecione</option>{slugs.map((s) => <option selected={s === escolhido}>{doSeguro(s).opcaoFormulario}</option>)}<option>Outro</option></select>

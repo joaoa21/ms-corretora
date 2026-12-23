@@ -1,0 +1,6 @@
+---
+// fora: lista do que o seguro não cobre, com o ícone de fechar
+import Icone from './Icone.astro';
+const { itens, fora = false } = Astro.props;
+---
+<ul class={fora ? 'lista-certa lista-certa--fora' : 'lista-certa'}>{itens.map((i) => <li><Icone n={fora ? 'fechar' : 'certo'} p /><span>{i}</span></li>)}</ul>

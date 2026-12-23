@@ -1,0 +1,4 @@
+---
+const { tabela: { colunas, linhas } } = Astro.props;
+---
+<table class="comparacao"><thead><tr>{colunas.map((c) => (c ? <th scope="col" class="h3">{c}</th> : <td></td>))}</tr></thead><tbody>{linhas.map(([t, ...c]) => <tr><th scope="row">{t}</th>{c.map((v, i) => <td data-coluna={colunas[i + 1]}>{v}</td>)}</tr>)}</tbody></table>

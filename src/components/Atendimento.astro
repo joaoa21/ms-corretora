@@ -1,0 +1,14 @@
+---
+// cartão do canto: aparece depois da escolha dos cookies e some ao fechar, até o fim da visita
+import Icone from './Icone.astro';
+import { linkWhatsApp } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<aside class="atendimento folha" data-atendimento hidden aria-label="Atendimento pelo WhatsApp">
+  <button class="btn-icone atendimento-fechar" type="button" data-atendimento-fechar aria-label="Fechar"><Icone n="fechar" p /></button>
+  <a class="atendimento-link" href={linkWhatsApp('Olá, vim pelo site da MS')} target="_blank" rel="noopener" data-ah-label="WhatsApp do cartão de atendimento">
+    <img src={`${raiz}img/atendimento.webp`} alt="" width="208" height="208" loading="lazy">
+    <span class="atendimento-titulo">Atendimento pelo WhatsApp</span>
+    <span class="atendimento-acao"><Icone n="whatsapp" p />Fazer uma cotação</span>
+  </a>
+</aside>

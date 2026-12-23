@@ -1,0 +1,5 @@
+---
+import Icone from '../components/Icone.astro';
+const { s, marcada = false, grupo = 'situacao' } = Astro.props;
+---
+<label class="opcao"><input type="radio" name={grupo} value={s.id} checked={marcada}><Icone n={s.icone} /><Fragment set:html={s.rotulo} /></label>

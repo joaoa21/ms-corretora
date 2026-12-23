@@ -1,0 +1,20 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import Topo from '../../components/Topo.astro';
+import ListaArtigos from '../../blog/ListaArtigos.astro';
+import { SITE, NOME } from '../../lib/site.js';
+import { listarArtigos, enderecoArtigo } from '../../lib/artigos.js';
+const artigos = await listarArtigos();
+const url = `${SITE}/blog/`;
+const blog = { '@type': 'Blog', '@id': `${url}#blog`, name: `Blog da ${NOME}`, url, inLanguage: 'pt-BR', publisher: { '@id': `${SITE}/#empresa` }, blogPost: artigos.map((a) => ({ '@id': `${SITE}/${enderecoArtigo(a)}#artigo` })) };
+---
+<Pagina
+  endereco="/blog/" tipo="CollectionPage"
+  titulo="Blog: dúvidas sobre seguros explicadas"
+  descricao="Artigos curtos da MS Corretora sobre as dúvidas mais comuns de quem contrata seguro: RC para médicos e dentistas, seguro auto, fiança, condomínio e plano de saúde empresarial."
+  caminho={[['Início', `${SITE}/`], ['Blog']]}
+  grafo={[blog]}
+>
+  <Topo itens={[['Início', '/'], ['Blog']]} titulo="Dúvidas sobre seguros, explicadas" lead="Artigos curtos sobre o que mais perguntam à MS, com as regras da SUSEP e das seguradoras citadas na fonte." />
+  <ListaArtigos artigos={artigos} />
+</Pagina>

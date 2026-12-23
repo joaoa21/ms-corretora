@@ -1,0 +1,10 @@
+---
+import Seta from '../components/Seta.astro';
+import Icone from '../components/Icone.astro';
+import { sinistro } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<section class="secao fundo-papel" id="sinistro"><div class="container grade">
+  <div class="col-5 cabecalho"><h2>Aconteceu alguma coisa?</h2><p class="lead">A MS atende sinistro a qualquer hora e acompanha o caso até o fim.</p><p><a class="link" href={`${raiz}sinistro/#telefones`}>Telefones das seguradoras<Seta /></a></p></div>
+  <ul class="col-7 atalhos">{sinistro.situacoes.map((s) => <li><a href={`${raiz}sinistro/#${s.id}`}><Icone n={s.icone} /><Fragment set:html={s.rotulo} /></a></li>)}</ul>
+</div></section>

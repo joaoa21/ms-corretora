@@ -1,0 +1,9 @@
+---
+import Definicoes from '../components/Definicoes.astro';
+import Comparacao from '../components/Comparacao.astro';
+const { s } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="cabecalho col-8"><h2>{s.extra.titulo}</h2>{s.extra.texto && <p>{s.extra.texto}</p>}</div>
+  {s.extra.tabela ? <Comparacao tabela={s.extra.tabela} /> : <Definicoes itens={s.extra.itens} classe="definicoes--tres" />}
+</div></section>

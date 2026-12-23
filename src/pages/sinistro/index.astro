@@ -1,0 +1,33 @@
+---
+import Pagina from '../../layouts/Pagina.astro';
+import Topo from '../../components/Topo.astro';
+import Seta from '../../components/Seta.astro';
+import AvisarMS from '../../secoes/AvisarMS.astro';
+import Situacoes from '../../secoes/Situacoes.astro';
+import Telefones from '../../secoes/Telefones.astro';
+import QuemFaz from '../../secoes/QuemFaz.astro';
+import Prazos from '../../secoes/Prazos.astro';
+import Negado from '../../secoes/Negado.astro';
+import Duvidas from '../../secoes/Duvidas.astro';
+import { SITE, sinistro } from '../../lib/site.js';
+import { servico } from '../../lib/dados-estruturados.js';
+const url = `${SITE}/sinistro/`;
+---
+<Pagina
+  endereco="/sinistro/" atual="Sinistro"
+  titulo="Sinistro: o que fazer e telefones das seguradoras"
+  descricao="Bateu o carro, foi roubado ou recebeu uma reclamação? Veja os primeiros passos, os documentos, os prazos da lei e os telefones das seguradoras."
+  ogAlt="Como acionar o seguro com a MS Corretora"
+  caminho={[['Início', `${SITE}/`], ['Sinistro']]}
+  grafo={[servico(url, 'Acompanhamento de sinistro', { serviceType: 'Acompanhamento de sinistro', url })]}
+>
+  <Topo itens={[['Início', '/'], ['Sinistro']]} titulo="Sinistro: o que fazer agora" lead="A MS atende a qualquer hora e acompanha o seu caso até o fim. Escolha o que aconteceu e siga os passos.">
+    <Fragment slot="acoes"><AvisarMS texto="Olá, preciso de ajuda com um sinistro" rotulo="Falar com a MS agora" /><a class="link" href="#telefones">Telefones das seguradoras<Seta /></a></Fragment>
+  </Topo>
+  <Situacoes />
+  <Telefones />
+  <QuemFaz />
+  <Prazos />
+  <Negado />
+  <Duvidas itens={sinistro.duvidas.map((f) => [f.p, f.r])} titulo="Dúvidas sobre sinistro" />
+</Pagina>

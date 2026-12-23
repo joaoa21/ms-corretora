@@ -1,0 +1,8 @@
+---
+import ItemArtigo from './ItemArtigo.astro';
+const { raiz = '/', artigos } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="col-4 cabecalho"><h2>Artigos</h2></div>
+  <ul class="col-8">{artigos.map((a) => <ItemArtigo raiz={raiz} a={a} />)}</ul>
+</div></section>

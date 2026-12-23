@@ -1,0 +1,33 @@
+---
+// página de cada seguro, do consórcio e do plano de saúde
+import Pagina from '../layouts/Pagina.astro';
+import TopoSeguro from './TopoSeguro.astro';
+import UsosConsorcio from './UsosConsorcio.astro';
+import CoberturasSeguro from './CoberturasSeguro.astro';
+import PrecoSeguro from './PrecoSeguro.astro';
+import ExtraSeguro from './ExtraSeguro.astro';
+import AntesSeguro from './AntesSeguro.astro';
+import Cotacao from './Cotacao.astro';
+import Duvidas from './Duvidas.astro';
+import Relacionados from './Relacionados.astro';
+import { SITE, enderecoDe } from '../lib/site.js';
+import { servico } from '../lib/dados-estruturados.js';
+const { s } = Astro.props;
+const endereco = `/${enderecoDe(s.slug)}`;
+const url = SITE + endereco;
+---
+<Pagina
+  endereco={endereco} titulo={s.titulo} descricao={s.descricao} og="og-seguros" ogAlt={`${s.nome} na MS Corretora`} atual={s.menu || 'Seguros'} cotar="#cotacao"
+  caminho={[['Início', `${SITE}/`], ['Seguros', `${SITE}/produtos.html`], [s.chamada]]}
+  grafo={[servico(url, s.nome, { serviceType: s.tipo || 'Seguro', url, description: s.descricao })]}
+>
+  <TopoSeguro s={s} />
+  {s.usos && <UsosConsorcio s={s} />}
+  <CoberturasSeguro s={s} />
+  <PrecoSeguro s={s} />
+  {s.extra && <ExtraSeguro s={s} />}
+  <AntesSeguro s={s} />
+  <Cotacao escolhido={s.slug} />
+  <Duvidas itens={s.faq.map((f) => [f.p, f.r])} titulo={`Dúvidas sobre o ${s.chamadaFrase || s.chamada}`} cotar="#cotacao" colunas={[5, 7]} />
+  <Relacionados s={s} />
+</Pagina>

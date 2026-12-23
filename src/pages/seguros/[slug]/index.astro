@@ -1,0 +1,6 @@
+---
+import PaginaSeguro from '../../../secoes/PaginaSeguro.astro';
+import { seguros } from '../../../lib/site.js';
+export const getStaticPaths = () => seguros.filter((s) => !s.endereco).map((s) => ({ params: { slug: s.slug }, props: { s } }));
+---
+<PaginaSeguro s={Astro.props.s} />

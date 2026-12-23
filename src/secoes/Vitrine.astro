@@ -1,0 +1,10 @@
+---
+import Foto from '../components/Foto.astro';
+import Ficha from './Ficha.astro';
+import { INDICE, GRUPOS_FOTO } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="col-5 vitrine" aria-hidden="true">{GRUPOS_FOTO.map(([f, foco]) => <Foto raiz={raiz} nome={f} lazy estilo={`--foco:${foco}`} />)}</div>
+  <div class="col-7 vitrine-grupos">{INDICE.map(([grupo, itens], i) => <section class="vitrine-grupo"><div class="vitrine-foto"><Foto raiz={raiz} nome={GRUPOS_FOTO[i][0]} lazy estilo={`--foco:${GRUPOS_FOTO[i][1]}`} /></div><h2>{grupo}</h2><ul>{Object.entries(itens).map(([s, d]) => <Ficha raiz={raiz} slug={s} dados={d} />)}</ul></section>)}</div>
+</div></section>

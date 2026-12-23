@@ -1,0 +1,8 @@
+---
+import Linha from '../components/Linha.astro';
+const { raiz = '/', s } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="col-4 cabecalho"><h2>Veja também</h2><p><a class="link-texto" href={`${raiz}produtos.html`}>Todos os seguros</a></p></div>
+  <ul class="col-8">{s.relacionados.map((r) => <Linha raiz={raiz} slug={r} />)}</ul>
+</div></section>

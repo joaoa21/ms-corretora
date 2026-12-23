@@ -1,0 +1,22 @@
+---
+// pedido de cotação: monta a mensagem e abre o WhatsApp. Só as perguntas do seguro escolhido ficam ligadas
+import Campo from '../components/Campo.astro';
+import Entrada from '../components/Entrada.astro';
+import SelectSeguro from '../components/SelectSeguro.astro';
+import { seguros } from '../lib/site.js';
+const { raiz = '/', p = 'f', demonstracao = false, escolhido } = Astro.props;
+---
+<form class="folha formulario" novalidate data-formulario data-demonstracao={demonstracao ? '' : undefined}>
+  <Campo id={`${p}-nome`} rotulo="Nome"><Entrada id={`${p}-nome`} name="nome" autocomplete="name" required data-erro="Informe seu nome" /></Campo>
+  <Campo id={`${p}-tel`} rotulo="WhatsApp com DDD"><Entrada id={`${p}-tel`} type="tel" name="telefone" autocomplete="tel" inputmode="numeric" minlength="14" maxlength="15" required data-erro="Informe o número com DDD" /></Campo>
+  <div class="largo"><Campo id={`${p}-seguro`} rotulo="O que você quer cotar?"><SelectSeguro id={`${p}-seguro`} required data-erro="Escolha uma opção" escolhido={escolhido} /></Campo></div>
+  {seguros.map((s) => <fieldset class="perguntas largo" data-perguntas={s.opcaoFormulario} hidden={s.slug !== escolhido} disabled={s.slug !== escolhido}>
+    <legend class="small">Responda o que souber, ajuda a acertar a cotação</legend>
+    {s.perguntasCotacao.map((q) => <fieldset class="campo"><legend>{q.pergunta}</legend><div class="respostas">{q.opcoes.map((o) => <label class="resposta"><input type="radio" name={`resposta:${q.rotulo}`} value={o}>{o}</label>)}</div></fieldset>)}
+    <p class="small">Se tiver em mãos, separe {s.tenhaEmMaos}. O consultor pede na conversa.</p>
+  </fieldset>)}
+  <div class="largo"><Campo id={`${p}-msg`} rotulo="Mensagem" opcional><Entrada id={`${p}-msg`} texto name="mensagem" rows="3" /></Campo></div>
+  <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+  <p class="largo mensagem mensagem--sucesso" role="status"></p>
+  <p class="largo small">Seus dados são usados só para preparar a cotação. Veja a <a class="link-texto" href={`${raiz}privacidade.html`}>política de privacidade</a>.</p>
+</form>

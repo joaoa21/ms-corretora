@@ -1,0 +1,7 @@
+---
+import Seta from '../components/Seta.astro';
+import Data from './Data.astro';
+import { enderecoArtigo } from '../lib/artigos.js';
+const { raiz = '/', a } = Astro.props;
+---
+<li><a class="linha" href={`${raiz}${enderecoArtigo(a)}`}><strong>{a.data.titulo}</strong><span class="small">{a.data.resumo} <Data iso={a.data.publicado} /></span><Seta /></a></li>

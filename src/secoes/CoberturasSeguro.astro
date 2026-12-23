@@ -1,0 +1,16 @@
+---
+import Definicoes from '../components/Definicoes.astro';
+import MarcaSeguradora from '../components/MarcaSeguradora.astro';
+import ForaSeguro from './ForaSeguro.astro';
+import { OPERADORAS_SAUDE } from '../lib/site.js';
+const { s } = Astro.props;
+---
+<section class="secao" id="coberturas"><div class="container grade">
+  <div class="col-5 cabecalho cabecalho--longo fixo">
+    <h2>{s.textos?.coberturas || `O que o ${s.chamadaFrase || s.chamada} pode cobrir`}</h2>
+    {s.intro.map((p) => <p>{p}</p>)}{s.operadoras && <ul class="operadoras" aria-label="Operadoras">{OPERADORAS_SAUDE.filter((o) => s.operadoras.includes(o.nome)).map((o) => <li><MarcaSeguradora s={o} /></li>)}</ul>}
+    <p class="small" set:html={s.textos?.nota || 'As coberturas e os limites mudam conforme a seguradora e o plano. Vale o que estiver na apólice contratada.'} />
+  </div>
+  <div class="col-7"><Definicoes itens={s.coberturas} /></div>
+</div>
+<div class="container"><ForaSeguro s={s} /></div></section>

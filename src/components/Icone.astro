@@ -1,0 +1,7 @@
+---
+// p: versão pequena, de 16px
+import { ICONES } from '../lib/site.js';
+const { n, p = false, classe = '' } = Astro.props;
+const classes = ['icone', p && 'icone--p', classe].filter(Boolean).join(' ');
+---
+<svg class={classes} viewBox="0 0 24 24" aria-hidden="true" set:html={ICONES[n]}></svg>

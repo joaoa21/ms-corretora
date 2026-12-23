@@ -1,0 +1,4 @@
+---
+const { nome, cab, linhas } = Astro.props;
+---
+<div class="sg-tabela" tabindex="0" role="region" aria-label={nome}><table><thead><tr>{cab.map((c) => <th scope="col">{c}</th>)}</tr></thead><tbody>{linhas.map((l) => <tr>{l.map((c) => <td>{c}</td>)}</tr>)}</tbody></table></div>

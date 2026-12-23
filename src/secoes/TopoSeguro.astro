@@ -1,0 +1,24 @@
+---
+// os seis da primeira tela já têm enquadramento lá; os outros trazem o próprio
+import Caminho from '../components/Caminho.astro';
+import Seta from '../components/Seta.astro';
+import Foto from '../components/Foto.astro';
+import ListaCerta from '../components/ListaCerta.astro';
+import { ESCOLHAS, esc } from '../lib/site.js';
+const { raiz = '/', s, nivel = 'h1', cotar = '#cotacao', ancora = '#coberturas' } = Astro.props;
+const { foco, espelhar } = ESCOLHAS.find((o) => o.slug === s.slug) || s;
+const Nivel = nivel;
+const titulo = esc(s.h1).replace(/RC\w*-\w+/g, '<span class="nb">$&</span>');
+---
+<section class="fundo-papel"><div class="container"><Caminho itens={[['Início', raiz], ['Seguros', `${raiz}produtos.html`], [s.chamada]]} /></div>
+<div class="hero hero--seguro container grade">
+  <div class="hero-texto col-6">
+    <Nivel set:html={titulo} />
+    <p class="lead">{s.lead}</p>
+    <div class="acoes"><a class="btn" href={cotar}>Cotar {s.chamada}</a><a class="link" href={ancora}><Fragment set:html={s.textos?.ancora || 'Ver coberturas'} /><Seta /></a></div>
+  </div>
+  <div class="cena col-6">
+    <div class="fotos"><Foto raiz={raiz} nome={s.foto} principal classe={`ativa${espelhar ? ' espelhar' : ''}`} estilo={`--foco:${foco[0]};--foco-largo:${foco[1]}`} /></div>
+    <section class="folha"><h2 class="folha-titulo h3">Para quem é indicado</h2><ListaCerta itens={s.idealPara} /></section>
+  </div>
+</div></section>

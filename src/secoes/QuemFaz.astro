@@ -1,0 +1,8 @@
+---
+import Comparacao from '../components/Comparacao.astro';
+import { sinistro } from '../lib/site.js';
+---
+<section class="secao"><div class="container grade">
+  <div class="cabecalho col-8"><h2>O que a MS faz e o que é da seguradora</h2><p>Quem decide e paga é a seguradora. A MS acompanha você até o caso terminar.</p></div>
+  <Comparacao tabela={sinistro.quemFaz} />
+</div></section>

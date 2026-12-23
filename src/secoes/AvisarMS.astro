@@ -1,0 +1,5 @@
+---
+import { empresa, linkWhatsApp } from '../lib/site.js';
+const { texto, rotulo = 'Avisar a MS no WhatsApp' } = Astro.props;
+---
+{empresa.whatsapp && <a class="btn" href={linkWhatsApp(texto)} target="_blank" rel="noopener">{rotulo}</a>}

@@ -1,0 +1,5 @@
+---
+const { id, texto = false, extra, ...attrs } = Astro.props;
+const classe = extra ? `entrada ${extra}` : 'entrada';
+---
+{texto ? <textarea class={classe} id={id} aria-describedby={`${id}-msg`} {...attrs}></textarea> : <input class={classe} id={id} aria-describedby={`${id}-msg`} {...attrs}>}

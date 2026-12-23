@@ -1,0 +1,7 @@
+---
+import Seta from './Seta.astro';
+import { enderecoDe, resumoDe } from '../lib/site.js';
+const { raiz = '/', slug } = Astro.props;
+const [nome, resumo] = Astro.props.dados || resumoDe(slug);
+---
+<li><a class="linha" href={`${raiz}${enderecoDe(slug)}`}><strong>{nome}</strong><span class="small">{resumo}</span><Seta /></a></li>

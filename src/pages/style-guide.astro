@@ -1,0 +1,171 @@
+---
+// Guia de estilo: as medidas, cores e peças do site, montadas com os mesmos componentes. Fica fora do sitemap e da busca
+import Secao from '../guia/Secao.astro';
+import Bloco from '../guia/Bloco.astro';
+import Padrao from '../guia/Padrao.astro';
+import Estado from '../guia/Estado.astro';
+import Tabela from '../guia/Tabela.astro';
+import DesenhoGrid from '../guia/DesenhoGrid.astro';
+import Icone from '../components/Icone.astro';
+import Seta from '../components/Seta.astro';
+import Campo from '../components/Campo.astro';
+import Entrada from '../components/Entrada.astro';
+import SelectSeguro from '../components/SelectSeguro.astro';
+import Opcao from '../components/Opcao.astro';
+import Coberturas from '../components/Coberturas.astro';
+import Linha from '../components/Linha.astro';
+import ListaCerta from '../components/ListaCerta.astro';
+import Definicoes from '../components/Definicoes.astro';
+import Comparacao from '../components/Comparacao.astro';
+import Navegacao from '../components/Navegacao.astro';
+import Caminho from '../components/Caminho.astro';
+import AvisoCookies from '../components/AvisoCookies.astro';
+import Topo from '../components/Topo.astro';
+import Rodape from '../components/Rodape.astro';
+import Menu from '../components/Menu.astro';
+import OpcaoSituacao from '../secoes/OpcaoSituacao.astro';
+import Etapas from '../secoes/Etapas.astro';
+import Cuidado from '../secoes/Cuidado.astro';
+import ForaSeguro from '../secoes/ForaSeguro.astro';
+import LinhaTelefones from '../secoes/LinhaTelefones.astro';
+import Ficha from '../secoes/Ficha.astro';
+import Hero from '../secoes/Hero.astro';
+import Seguradoras from '../secoes/Seguradoras.astro';
+import Indice from '../secoes/Indice.astro';
+import Sobre from '../secoes/Sobre.astro';
+import ComoFunciona from '../secoes/ComoFunciona.astro';
+import ChamadaSinistro from '../secoes/ChamadaSinistro.astro';
+import Cotacao from '../secoes/Cotacao.astro';
+import Duvidas from '../secoes/Duvidas.astro';
+import TopoSeguro from '../secoes/TopoSeguro.astro';
+import { seguros, sinistro, SEGURADORAS, ESCOLHAS, INDICE, doSeguro } from '../lib/site.js';
+import { hex, CORES, px, ESPACOS, faixa, grid } from '../lib/tokens.js';
+import { TIPOS, estilo, medidas, DIVISOES, LARGURAS, FORMAS, NOMES, NOMES_P } from '../lib/guia.js';
+
+const SECOES = [['cores', 'Cores'], ['tipografia', 'Tipografia'], ['espacamento', 'Espaçamento'], ['grids', 'Grids'], ['formas', 'Formas e ícones'], ['componentes', 'Componentes'], ['movimento', 'Movimento'], ['textos', 'Textos'], ['padroes', 'Seções']];
+const auto = doSeguro('seguro-auto');
+const MARGENS = [390, 768, 1024, 1440, 1920].map((t) => { const g = grid(t); return [`${t}px`, g.n, `${Math.round(g.conteudo)}px`, `${Math.round(g.coluna)}px`, `${Math.round(g.vao)}px`, `${Math.round(g.margem)}px`]; });
+const colunaFora = (i) => (i >= 8 ? 'sg-fora' : i >= 4 ? 'sg-fora sg-fora-4' : undefined);
+const vaos = ['space-section', 'space-stack', 'space-block'];
+const CARTOES_EXTRA = ['', '', '', 'sg-hover', 'sg-foco', ''];
+const CENAS = [
+  ['Primeira tela', 'A folha e a foto se afastam ao sair', 'Parada'],
+  ['Do pedido à apólice', 'Toca sozinha uma vez ao aparecer: o pedido vira três propostas e a escolhida vira a apólice assinada. Clicar numa etapa toca só ela', 'Igual, com as folhas em leque'],
+  ['Cotação', 'A folha azul chega com margens e abre até as bordas em 700ms, com o conteúdo acompanhando a borda', 'Igual, com margem menor'],
+  ['Vitrine de seguros', 'A foto do próximo grupo sobe por cima da anterior', 'Uma foto por grupo, parada'],
+  ['Marca-texto', 'Passa no termo quando a leitura chega nele', 'Igual'],
+  ['Títulos', 'As linhas sobem de trás de uma máscara', 'Parados'],
+  ['Listas e números', 'Entram em sequência e os números contam', 'Igual, com metade da distância']
+];
+const TEMPOS = [['150ms', 'Cor, clique e troca de texto'], ['250ms', 'Menu e acordeão'], ['350ms', 'Hover dos botões'], ['400ms', 'Marca-texto da cobertura aberta'], ['500ms', 'Troca de foto pela escolha da pessoa'], ['700ms', 'Marca-texto na rolagem'], ['800ms', 'Entrada de títulos e listas na rolagem'], ['900ms', 'Troca de foto na passagem automática'], ['4 segundos', 'Tempo de cada seguro na passagem automática']];
+const TEXTOS = [['Título', 'Saiba o que o seguro cobre antes de assinar', 'Proteja o que mais importa para você'], ['Botão', 'Cotar Seguro Auto', 'Clique aqui'], ['Erro', 'Informe o número com DDD', 'Campo inválido'], ['Cobertura', 'Vale o que estiver na apólice contratada', 'Cobertura total garantida']];
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content={hex('papel')}>
+<title>Guia de estilo | MS Corretora de Seguros</title>
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+{['tokens', 'base', 'componentes', 'secoes', 'style-guide'].map((f) => <link rel="stylesheet" href={`styles/${f}.css`}>)}
+</head>
+<body>
+<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+<header class="sg-capa fundo-papel"><div class="container sg-intro">
+  <h1>Guia de estilo da MS Corretora</h1>
+  <p class="lead">As medidas, cores e peças que montam todas as páginas do site</p>
+</div></header>
+<nav class="sg-indice" aria-label="Partes do guia"><div class="container"><ul>{SECOES.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ul><button type="button" class="btn btn--secundario btn--p" data-ver-grade aria-pressed="false">Ver grade</button></div></nav>
+<main id="conteudo">
+<Secao id="cores" titulo="Cores" intro="O marinho conduz. O laranja da marca aparece só quando há uma ação ou um destaque.">
+  {CORES.map(([grupo, itens]) => <div class="sg-bloco"><h3>{grupo}</h3><div class="sg-cores">{itens.map(([t, uso, c]) => <div class="sg-cor"><i style={`--cor:var(--${t})`}></i><strong>{t}</strong><span class="sg-codigo">{hex(t)}</span><span class="small">{uso}</span>{c && <span class="caption">Contraste {c}</span>}</div>)}</div></div>)}
+</Secao>
+<Secao id="tipografia" titulo="Tipografia" intro="STIX Two Text nos títulos, com jeito de documento. Public Sans em todo o resto.">
+  <div>{TIPOS.map(([t, uso, texto]) => { const [a, b] = px(`fs-${t}`); return <div class="sg-tipo grade"><div class="col-4"><p class="sg-codigo">fs-{t}</p>{[['Desktop', b], ['Celular', a]].map(([tela, n]) => <p class="small">{tela}: <strong>{estilo(t, n)}</strong> <span class="sg-codigo nb">{medidas(t, n)}</span></p>)}<p class="small">{uso}</p></div><p class={`${t} col-8`}>{texto}</p></div>; })}</div>
+</Secao>
+<Secao id="espacamento" titulo="Espaçamento" intro="Quanto mais próximo o assunto, menor a distância. Cada nível é sempre maior que o anterior.">
+  <Bloco titulo="Distâncias" nota="As faixas crescem sozinhas, do celular ao desktop"><div>{ESPACOS.map(([t, uso]) => <div class="sg-medida" style={`--m:var(--${t})`}><span><strong>{t}</strong> <span class="sg-codigo nb">{faixa(t)}</span></span><i></i><span class="small">{uso}</span></div>)}</div></Bloco>
+  <Bloco titulo="Anatomia de uma seção" nota="As distâncias em tamanho real, marcadas em laranja claro"><div class="sg-anatomia">{vaos.map((t, i) => <Fragment><div class="sg-vao" style={`--m:var(--${t})`}>{t.replace('space-', '')} {faixa(t)}</div>{[<p class="h2">Título da seção</p>, <p class="lead">Linha de apoio do título</p>, <div class="sg-itens"><p>Cada item tem pad-card por dentro</p><p>Entre um item e outro, group</p><p>Itens iguais têm o mesmo tamanho</p></div>][i]}</Fragment>)}<div class="sg-vao" style="--m:var(--space-section)">section {faixa('space-section')}</div></div></Bloco>
+</Secao>
+<Secao id="grids" titulo="Grids" intro={'Cabeçalho, seções e rodapé usam o mesmo container, e todo bloco ocupa um número inteiro de colunas. O botão "Ver grade" mostra as colunas sobre a página.'}>
+  <Bloco titulo="Colunas" nota="Desenhadas na proporção de cada tela, com as margens laterais. Abaixo de 1440px a coluna acompanha a largura do aparelho"><div class="grade"><DesenhoGrid nome="Desktop, 1440px" tela={1440} /><DesenhoGrid nome="Tablet, 768px" tela={768} classe="tab-5 col-8" /><DesenhoGrid nome="Celular, 386px" tela={386} classe="tab-3 col-4" /></div></Bloco>
+  <Bloco titulo="Margem por tela"><Tabela nome="Margem por tela" cab={['Tela', 'Colunas', 'Conteúdo', 'Coluna', 'Espaço', 'Margem de cada lado']} linhas={MARGENS} /></Bloco>
+  <Bloco titulo="Divisões" nota="A partir de 1024px. No celular e no tablet, uma parte fica embaixo da outra">{DIVISOES.map(([uso, ...cols]) => <div class="sg-divisao"><p><strong>{cols.join(' + ')}</strong> <span class="small">{uso}</span></p><div class="grade">{cols.map((c) => <span class={`col-${c}`}>{c}</span>)}</div></div>)}</Bloco>
+  <Bloco titulo="Larguras do conteúdo"><div class="sg-conteineres"><span class="small">Fundo, de ponta a ponta</span><div><span class="small">container, 1216px em qualquer tela grande</span></div><div style="max-width:var(--container-text)"><span class="small">container-text, 680px, para textos longos</span></div></div></Bloco>
+  <Bloco titulo="Linhas"><Tabela nome="Linhas" cab={['Onde', 'Como']} linhas={[['Entre duas seções com o mesmo fundo', 'line, na largura do container, no meio do espaço'], ['Entre itens de lista', 'line, no lugar de cartões'], ['Acima dos créditos do rodapé', 'line, na largura do container']]} /></Bloco>
+  <Bloco titulo="Telas"><Tabela nome="Telas" cab={['Largura', 'Tela', 'Colunas', 'O que muda']} linhas={LARGURAS} /></Bloco>
+  <Bloco titulo="Alinhamento no celular"><Tabela nome="Alinhamento no celular" cab={['Alinhamento', 'Blocos']} linhas={[['Centralizado', 'Primeira tela, cabeçalho de seção, seguradoras e rodapé'], ['À esquerda', 'Textos com mais de três linhas, números, listas, formulário, dúvidas e folha da apólice']]} /></Bloco>
+</Secao>
+<Secao id="formas" titulo="Formas e ícones" intro={'O canto grande, sempre no alto à direita, repete a curva do "m" do logo.'}>
+  <Bloco titulo="Cantos e sombra"><div class="sg-formas">{FORMAS.map(([t, uso, f]) => <div><i class={t === 'sombra-folha' ? 'sg-sombra' : undefined} style={`--forma:${f}`}></i><strong>{t}</strong><p class="small">{uso}</p></div>)}</div></Bloco>
+  <Bloco titulo="Ícones" nota="Da biblioteca Lucide, em 24px e 16px, com traço de 1,5px na cor do texto"><ul class="sg-icones">{Object.entries(NOMES).map(([k, n]) => <li><Icone n={k} /><span class="small">{n}</span></li>)}{Object.entries(NOMES_P).map(([k, n]) => <li><Icone n={k} p /><span class="small">{n}</span></li>)}</ul></Bloco>
+</Secao>
+<Secao id="componentes" titulo="Componentes" intro="Todos funcionam. Passe o mouse, clique e use o teclado.">
+  <Bloco titulo="Botões e links"><div class="sg-linha">
+    <Estado nome="Normal"><button type="button" class="btn">Pedir cotação</button></Estado>
+    <Estado nome="Hover"><button type="button" class="btn sg-hover">Pedir cotação</button></Estado>
+    <Estado nome="Foco"><button type="button" class="btn sg-foco">Pedir cotação</button></Estado>
+    <Estado nome="Enviando"><button type="button" class="btn" aria-busy="true">Enviando</button></Estado>
+    <Estado nome="Desligado"><button type="button" class="btn" disabled>Pedir cotação</button></Estado>
+  </div><div class="sg-linha">
+    <Estado nome="Secundário"><button type="button" class="btn btn--secundario">Ver coberturas</button></Estado>
+    <Estado nome="Hover"><button type="button" class="btn btn--secundario sg-hover">Ver coberturas</button></Estado>
+    <Estado nome="Pequeno, no menu"><button type="button" class="btn btn--p">Pedir cotação</button></Estado>
+    <Estado nome="Link com seta"><a class="link" href="#padroes">Ver todos os seguros<Seta /></a></Estado>
+    <Estado nome="Link no texto"><a class="link-texto" href="#padroes">política de privacidade</a></Estado>
+  </div></Bloco>
+  <Bloco titulo="Cartões de escolha" nota="O quarto está em hover e o quinto em foco"><fieldset class="escolha" aria-label="Exemplo de cartões de escolha">{ESCOLHAS.slice(0, 6).map((o, i) => <Opcao o={o} marcado={!i} grupo="demo" extra={CARTOES_EXTRA[i] || undefined} />)}</fieldset></Bloco>
+  <Bloco titulo="Respostas curtas" nota="Perguntas da cotação. Nenhuma é obrigatória"><div class="respostas">{['Particular', 'Trabalho', 'Aplicativo'].map((r, i) => <label class="resposta"><input type="radio" name="demo-resposta" value={r} checked={!i}>{r}</label>)}</div></Bloco>
+  <Bloco titulo="Campos"><div class="sg-duas">
+    <Campo id="d1" rotulo="Normal"><Entrada id="d1" /></Campo>
+    <Campo id="d2" rotulo="Preenchido"><Entrada id="d2" value="Mariana Albuquerque" /></Campo>
+    <Campo id="d3" rotulo="Hover"><Entrada id="d3" extra="sg-hover" /></Campo>
+    <Campo id="d4" rotulo="Foco"><Entrada id="d4" extra="sg-foco" /></Campo>
+    <Campo id="d5" rotulo="Com erro" erro="Informe o número com DDD"><Entrada id="d5" value="(81) 9" aria-invalid="true" /></Campo>
+    <Campo id="d6" rotulo="Desligado"><Entrada id="d6" disabled value="Indisponível" /></Campo>
+    <Campo id="d7" rotulo="Menu suspenso"><SelectSeguro id="d7" /></Campo>
+    <Campo id="d8" rotulo="Texto longo" opcional><Entrada id="d8" texto rows="3" /></Campo>
+  </div></Bloco>
+  <div class="sg-duas"><Bloco titulo="Folha da apólice"><div class="folha"><p class="small">O que a apólice pode cobrir</p><p class="folha-titulo h3">Seguro Residencial</p><Coberturas slug="seguro-residencial" /></div></Bloco><Bloco titulo="Linha de seguro"><ul>{Object.entries(INDICE[1][1]).map(([s, d]) => <Linha raiz="" slug={s} dados={d} />)}</ul></Bloco></div>
+  <Bloco titulo="Lista e definições" nota="Páginas de seguro. O marca-texto passa no termo durante a leitura"><div class="sg-duas"><div><ListaCerta itens={auto.idealPara} /></div><Definicoes itens={auto.coberturas.slice(0, 3)} /></div></Bloco>
+  <Bloco titulo="Cartões de sinistro e cuidado" nota="Página de sinistro. O cartão escolhido mostra a folha dele"><div class="sg-duas"><fieldset class="escolha escolha--duas" aria-label="Exemplo de cartões de sinistro">{sinistro.situacoes.slice(1, 7).map((s, i) => <OpcaoSituacao s={s} marcada={!i} grupo="demo-situacao" />)}</fieldset><div class="folha situacao"><Etapas itens={sinistro.situacoes[1].passos.slice(0, 3)} /><Cuidado texto={sinistro.situacoes[1].cuidado} /></div></div></Bloco>
+  <Bloco titulo="O que fica de fora" nota="Fecha a seção de coberturas, dentro de uma folha"><ForaSeguro s={auto} id="" nivel="h4" /></Bloco>
+  <Bloco titulo="Telefones" nota="Cada número é um link para ligar ou abrir o WhatsApp"><ul class="telefones">{SEGURADORAS.slice(0, 2).map((s) => <LinhaTelefones raiz="" s={s} />)}</ul></Bloco>
+  <Bloco titulo="Comparação" nota="No celular, cada linha vira um bloco"><Comparacao tabela={doSeguro('seguro-d-o').extra.tabela} /></Bloco>
+  <Bloco titulo="Ficha de seguro" nota="Página de seguros. A ficha inteira é clicável"><ul><Ficha raiz="/" slug="seguro-auto" dados={INDICE[0][1]['seguro-auto']} /></ul></Bloco>
+  <Bloco titulo="Navegação e caminho" nota="Seguros e Consórcio abrem um painel com a foto do grupo e todas as páginas. Abaixo de 1024px os links vão para o menu"><div class="sg-tela fundo-papel"><div class="container"><Navegacao raiz="./" atual="Seguros" cotar="./#cotacao" prefixo="guia" /></div></div><Caminho itens={[['Início', './'], ['Seguros', 'produtos.html'], ['Seguro Auto']]} /></Bloco>
+  <Bloco titulo="Aviso de cookies" nota="Aparece até a pessoa escolher. Os dois botões têm o mesmo peso"><div class="sg-parado"><AvisoCookies raiz="./" parado /></div></Bloco>
+  <Bloco titulo="Menu do celular"><iframe class="sg-celular" title="Menu do celular aberto" inert src="style-guide.html?menu" loading="lazy"></iframe></Bloco>
+</Secao>
+<Secao id="movimento" titulo="Movimento" intro="Uma curva só e tempos curtos. Com a opção de reduzir movimento ligada no aparelho, tudo para.">
+  <div class="sg-duas"><div class="sg-demo"><h3>Troca de texto</h3><p class="lead"><span class="t-text-swap" data-demo-texto>Seguro Auto</span></p><button type="button" class="btn btn--secundario" data-demo="texto">Trocar</button><p class="sg-codigo">150ms para sair e 150ms para entrar</p></div></div>
+  <Bloco titulo="Cenas de rolagem" nota="Rodam nas páginas do site. Nenhuma prende a rolagem"><Tabela nome="Cenas de rolagem" cab={['Cena', 'O que acontece', 'Celular']} linhas={CENAS} /></Bloco>
+  <Bloco titulo="Tempos"><Tabela nome="Tempos" cab={['Tempo', 'Onde']} linhas={TEMPOS} /></Bloco>
+</Secao>
+<Secao id="textos" titulo="Textos" intro="Frases curtas, de quem explica no balcão. Dizem o que o seguro faz, sem promessa de preço ou de resultado.">
+  <Tabela nome="Exemplos de texto" cab={['Peça', 'Assim', 'Evitar']} linhas={TEXTOS} />
+</Secao>
+<Secao id="padroes" titulo="Seções" intro="Os padrões que formam a página inicial, com o conteúdo do site. As outras páginas usam as mesmas peças." />
+<div class="sg-padroes">
+<Padrao nome="Primeira tela" nota="Divisão 6 e 6"><div class="fundo-papel"><div class="container"><Navegacao raiz="./" /></div></div><Hero raiz="./" nivel="h3" /></Padrao>
+<Padrao nome="Seguradoras" nota="Divisão 2 e 10"><Seguradoras raiz="" /></Padrao>
+<Padrao nome="Índice de seguros" nota="Divisão 4 e 8, lista com fios"><Indice raiz="" /></Padrao>
+<Padrao nome="Sobre" nota="Divisão 5 e 7, o número em destaque"><Sobre /></Padrao>
+<Padrao nome="Como funciona" nota="No site, uma animação com folhas acompanha as etapas. Sem movimento, divisão 4, 4 e 4"><ComoFunciona /></Padrao>
+<Padrao nome="Chamada de sinistro" nota="Divisão 5 e 7, atalhos com ícone"><ChamadaSinistro raiz="./" /></Padrao>
+<Padrao nome="Cotação" nota="Divisão 5 e 7, o único fundo escuro da página. A mensagem aparece pronta enquanto a pessoa preenche"><Cotacao raiz="" p="g" demonstracao /></Padrao>
+<Padrao nome="Dúvidas" nota="Divisão 4 e 8, o título acompanha a rolagem"><Duvidas raiz="" /></Padrao>
+<Padrao nome="Topo de página interna" nota="Caminho, título e linha de apoio"><Topo itens={[['Início', './'], ['Seguros']]} titulo="Tipos de seguro e o que cada um cobre" lead="São 16 seguros para pessoas, empresas e profissionais." nivel="h2" /></Padrao>
+<Padrao nome="Topo de seguro" nota="A foto ocupa a coluna e a folha encaixa na borda"><TopoSeguro raiz="./" s={doSeguro('seguro-viagem')} nivel="h3" cotar="./#cotacao" ancora="./seguros/seguro-viagem/#coberturas" /></Padrao>
+<Padrao nome="Rodapé" nota="Os contatos entram quando chegarem os dados reais" />
+</div>
+</main>
+<Rodape raiz="./" />
+<Menu raiz="./" />
+<div class="sg-sobreposta" aria-hidden="true"><div class="container"><div class="grade">{Array.from({ length: 12 }, (_, i) => <span class={colunaFora(i)}></span>)}</div></div></div>
+<script is:inline src="componentes.js"></script>
+<script is:inline src="style-guide.js"></script>
+</body>
+</html>

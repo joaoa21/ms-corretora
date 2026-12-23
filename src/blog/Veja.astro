@@ -1,0 +1,10 @@
+---
+// o seguro do artigo primeiro, depois os outros artigos
+import Linha from '../components/Linha.astro';
+import ItemArtigo from './ItemArtigo.astro';
+const { raiz = '/', a, artigos } = Astro.props;
+---
+<section class="secao"><div class="container grade">
+  <div class="col-4 cabecalho"><h2>Veja também</h2><p><a class="link-texto" href={`${raiz}blog/`}>Todos os artigos</a></p></div>
+  <ul class="col-8"><Linha raiz={raiz} slug={a.data.seguro} />{artigos.filter((o) => o.id !== a.id).slice(0, 3).map((o) => <ItemArtigo raiz={raiz} a={o} />)}</ul>
+</div></section>

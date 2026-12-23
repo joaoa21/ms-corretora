@@ -1,0 +1,10 @@
+---
+// fecha a seção de coberturas, dentro de uma folha
+import ListaCerta from '../components/ListaCerta.astro';
+const { s, id = 'nao-cobre', nivel = 'h2' } = Astro.props;
+const Nivel = nivel;
+---
+<div class="folha fora" id={id || undefined}>
+    <div class="cabecalho cabecalho--longo"><Nivel class="h3">{s.textos?.naoCobre || `O que o ${s.chamadaFrase || s.chamada} não costuma cobrir`}</Nivel><p class="small">A lista completa está no contrato. Pergunte antes de assinar.</p></div>
+    <ListaCerta itens={s.naoCobre} fora />
+  </div>

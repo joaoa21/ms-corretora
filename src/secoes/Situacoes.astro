@@ -1,0 +1,22 @@
+---
+import Seta from '../components/Seta.astro';
+import ListaCerta from '../components/ListaCerta.astro';
+import AvisarMS from './AvisarMS.astro';
+import Etapas from './Etapas.astro';
+import Cuidado from './Cuidado.astro';
+import OpcaoSituacao from './OpcaoSituacao.astro';
+import { sinistro } from '../lib/site.js';
+---
+<section class="secao" id="situacoes"><div class="container grade" data-situacoes>
+  <div class="col-5 situacoes-escolha">
+    <div class="cabecalho"><h2>O que aconteceu?</h2></div>
+    <fieldset class="escolha escolha--duas" aria-label="O que aconteceu?">{sinistro.situacoes.map((s, i) => <OpcaoSituacao s={s} marcada={!i} />)}</fieldset>
+  </div>
+  <div class="col-7 situacoes-folhas">{sinistro.situacoes.map((s) => <article class="folha situacao" id={s.id}>
+    <h3 class="folha-titulo" set:html={s.titulo} />
+    <Etapas itens={s.passos} />
+    <Cuidado texto={s.cuidado} />
+    <div class="situacao-documentos"><h4>Documentos que costumam pedir</h4><ListaCerta itens={s.documentos} /></div>
+    <div class="acoes"><AvisarMS texto={`Olá, preciso de ajuda com um sinistro: ${s.rotulo.toLowerCase()}`} /><a class="link" href="#telefones">Ver telefones das seguradoras<Seta /></a></div>
+  </article>)}</div>
+</div></section>

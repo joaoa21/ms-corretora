@@ -1,0 +1,13 @@
+---
+import Acordeao from '../components/Acordeao.astro';
+import { PERGUNTAS } from '../lib/site.js';
+const { raiz = '/', itens = PERGUNTAS, titulo = 'Dúvidas frequentes', colunas: [a, b] = [4, 8] } = Astro.props;
+const cotar = Astro.props.cotar || `${raiz}#cotacao`;
+---
+<section class="secao" id="duvidas"><div class="container grade">
+  <div class={`col-${a} cabecalho fixo`}>
+    <h2>{titulo}</h2>
+    <p>Não achou a sua? <a class="link-texto" href={cotar}>Pergunte a um consultor</a></p>
+  </div>
+  <div class={`col-${b}`}><Acordeao itens={itens} classe="acordeao--perguntas" nivel="h3" /></div>
+</div></section>

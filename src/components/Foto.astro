@@ -1,0 +1,19 @@
+---
+// a foto quadrada é cortada dos lados, por isso precisa de um arquivo mais largo que a caixa
+// adiada: o script troca data-src por src quando a foto vai aparecer
+import { FOTOS, temRecorte } from '../lib/site.js';
+const { raiz = '/', nome, adiada = false, principal = false, classe, lazy = false, slug, estilo } = Astro.props;
+const w = FOTOS[nome];
+const caminho = `${raiz}img/fotos/${nome}`;
+const conjunto = `${caminho}-480.webp 480w, ${caminho}-800.webp 800w, ${caminho}.webp ${w}w`;
+const fonte = adiada ? { 'data-srcset': conjunto, 'data-src': `${caminho}-800.webp` } : { srcset: conjunto, src: `${caminho}-800.webp` };
+const sizes = `(min-width: 768px) ${w === 1400 ? 640 : 480}px, 100vw`;
+// na primeira tela do celular a caixa é quase quadrada: o recorte evita baixar a foto em pé inteira
+const recorte = principal && temRecorte(nome);
+const extras = { ...(principal && { fetchpriority: 'high' }), ...(lazy && { loading: 'lazy' }), ...(slug && { 'data-slug': slug }), ...(estilo && { style: estilo }) };
+---
+{recorte ? (
+  <picture><source media="(max-width: 767px)" srcset={`${caminho}-celular.webp`} width="800" height="768"><img class={classe || undefined} {...fonte} sizes={sizes} width={w} height="1400" alt="" {...extras}></picture>
+) : (
+  <img class={classe || undefined} {...fonte} sizes={sizes} width={w} height="1400" alt="" {...extras}>
+)}

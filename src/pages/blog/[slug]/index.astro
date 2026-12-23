@@ -1,0 +1,38 @@
+---
+import { render } from 'astro:content';
+import Pagina from '../../../layouts/Pagina.astro';
+import Topo from '../../../components/Topo.astro';
+import Data from '../../../blog/Data.astro';
+import TextoArtigo from '../../../blog/TextoArtigo.astro';
+import Veja from '../../../blog/Veja.astro';
+import { SITE, enderecoDe, esc, colarCurtas } from '../../../lib/site.js';
+import { listarArtigos, enderecoArtigo } from '../../../lib/artigos.js';
+
+export async function getStaticPaths() {
+  const artigos = await listarArtigos();
+  return artigos.map((a) => ({ params: { slug: a.id }, props: { a, artigos } }));
+}
+const { a, artigos } = Astro.props;
+const d = a.data;
+const { Content } = await render(a);
+const endereco = `/${enderecoArtigo(a)}`;
+const url = SITE + endereco;
+const post = {
+  '@type': 'BlogPosting', '@id': `${url}#artigo`, headline: d.h1, description: d.descricao, url, inLanguage: 'pt-BR',
+  datePublished: d.publicado, dateModified: d.atualizado, image: d.capa ? `${SITE}/${d.capa.imagem}-1600.webp` : `${SITE}/assets/og-corretora.jpg`,
+  isPartOf: { '@id': `${SITE}/blog/#blog` }, mainEntityOfPage: { '@id': `${url}#webpage` },
+  author: { '@id': `${SITE}/#empresa` }, publisher: { '@id': `${SITE}/#empresa` },
+  about: { '@id': `${SITE}/${enderecoDe(d.seguro)}#servico` }
+};
+---
+<Pagina
+  endereco={endereco} titulo={d.titulo} descricao={d.descricao} artigo={d} cotar={`/${enderecoDe(d.seguro)}#cotacao`}
+  caminho={[['Início', `${SITE}/`], ['Blog', `${SITE}/blog/`], [d.titulo]]}
+  grafo={[post]}
+>
+  <Topo itens={[['Início', '/'], ['Blog', '/blog/'], [d.titulo]]} titulo={colarCurtas(esc(d.h1))} lead={esc(d.lead)}>
+    <p slot="acoes" class="small">Equipe MS Corretora · {d.atualizado !== d.publicado ? 'atualizado em ' : 'publicado em '}<Data iso={d.atualizado !== d.publicado ? d.atualizado : d.publicado} /></p>
+  </Topo>
+  <TextoArtigo a={a}><Content /></TextoArtigo>
+  <Veja a={a} artigos={artigos} />
+</Pagina>

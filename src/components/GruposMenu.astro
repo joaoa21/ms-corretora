@@ -1,0 +1,11 @@
+---
+// tipo "seguros" ou "consorcio". Quem tem item próprio no menu não se repete no painel
+import Seta from './Seta.astro';
+import { INDICE, CONSORCIO, doSeguro, enderecoDe } from '../lib/site.js';
+const { raiz = '/', tipo } = Astro.props;
+---
+{tipo === 'seguros' ? (
+  <Fragment>{INDICE.map(([grupo, itens]) => <div class="mega-grupo"><p class="h4">{grupo}</p><ul>{Object.entries(itens).filter(([s]) => !doSeguro(s).menu).map(([s, [nome]]) => <li><a class="mega-item" href={`${raiz}${enderecoDe(s)}`}>{nome}<Seta /></a></li>)}</ul></div>)}<a class="link" href={`${raiz}produtos.html`}>Ver todos os seguros<Seta /></a><a class="link" href={`${raiz}outros-seguros/`}>Outros seguros<Seta /></a></Fragment>
+) : (
+  <Fragment>{CONSORCIO.usos.map(({ grupo, itens }) => <div class="mega-grupo"><p class="h4">{grupo}</p><ul>{itens.map((i) => <li><a class="mega-item" href={`${raiz}consorcio/#${i.id}`}>{i.nome}<Seta /></a></li>)}</ul></div>)}<a class="link" href={`${raiz}consorcio/`}>Como funciona o consórcio<Seta /></a></Fragment>
+)}

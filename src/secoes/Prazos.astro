@@ -1,0 +1,8 @@
+---
+import Definicoes from '../components/Definicoes.astro';
+import { sinistro } from '../lib/site.js';
+---
+<section class="secao fundo-papel"><div class="container grade">
+  <div class="col-5 cabecalho cabecalho--longo fixo"><h2>Os prazos que a lei garante</h2><p>Estão na Lei 15.040/2024, que trata dos contratos de seguro. Alguns seguros mais complexos podem ter prazo maior.</p></div>
+  <div class="col-7"><Definicoes itens={sinistro.prazos} /></div>
+</div></section>

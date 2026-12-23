@@ -1,0 +1,10 @@
+---
+// o controle (entrada, menu ou texto) vem dentro do campo
+import Icone from './Icone.astro';
+const { id, rotulo, opcional = false, erro, ajuda } = Astro.props;
+---
+<div class="campo">
+  <label for={id}>{rotulo}{opcional && <Fragment set:html=" <span>(opcional)</span>" />}</label>
+  <slot />
+  {ajuda && <p class="small" set:html={ajuda} />}<p class="mensagem" id={`${id}-msg`} aria-live="polite">{erro && <Fragment><Icone n="erro" p />{erro}</Fragment>}</p>
+</div>

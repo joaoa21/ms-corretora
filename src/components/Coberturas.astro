@@ -1,0 +1,6 @@
+---
+import Acordeao from './Acordeao.astro';
+import { doSeguro } from '../lib/site.js';
+const { slug } = Astro.props;
+---
+<Acordeao itens={doSeguro(slug).coberturas.slice(0, 4).map((c) => [c.titulo, c.texto])} classe="acordeao--compacto" marca />

@@ -1,0 +1,21 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import Topo from '../components/Topo.astro';
+import texto from '../dados/privacidade.html?raw';
+import { SITE, empresa, esc, linkWhatsApp } from '../lib/site.js';
+const identificacao = [empresa.razaoSocial, empresa.cnpj && `CNPJ ${empresa.cnpj}`].filter(Boolean).join(', ');
+const canais = [empresa.email && `pelo e-mail <a class="link-texto" href="mailto:${empresa.email}">${empresa.email}</a>`, empresa.whatsapp ? `pelo <a class="link-texto" href="${linkWhatsApp('Olá, tenho uma dúvida sobre privacidade')}" target="_blank" rel="noopener">WhatsApp da MS</a>` : 'pelo <a class="link-texto" href="/#cotacao">formulário de contato</a>'].filter(Boolean).join(' ou ');
+const html = texto
+  .replace('{{identificacao}}', identificacao ? ` (${esc(identificacao)})` : '')
+  .replace('{{endereco}}', empresa.endereco ? `${esc(empresa.endereco)}, ` : '')
+  .replace('{{canais}}', canais);
+---
+<Pagina
+  endereco="/privacidade.html"
+  titulo="Política de Privacidade"
+  descricao="Quais dados a MS Corretora de Seguros recebe pelo site, para que usa, com quem compartilha e como exercer os direitos previstos na LGPD."
+  caminho={[['Início', `${SITE}/`], ['Política de Privacidade']]}
+>
+  <Topo itens={[['Início', '/'], ['Política de Privacidade']]} titulo="Política de Privacidade" lead="Quais dados a MS recebe pelo site, por que pede e como você exerce os seus direitos" />
+  <section class="secao"><div class="container"><div class="texto-longo" set:html={html} /></div></section>
+</Pagina>

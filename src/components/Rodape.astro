@@ -1,0 +1,26 @@
+---
+import Logo from './Logo.astro';
+import Icone from './Icone.astro';
+import { INDICE, LOGO_ZIGA, empresa, enderecoDe, linkWhatsApp, telefone } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+// só aparece o que estiver preenchido em src/dados/empresa.json
+// cada trecho fica inteiro na linha, com o ponto junto do anterior
+const identificacao = [empresa.razaoSocial || 'MS Corretora de Seguros', empresa.cnpj && `CNPJ ${empresa.cnpj}`, 'SUSEP 202093510', `© ${new Date().getFullYear()}`].filter(Boolean);
+const horario = empresa.horario && empresa.horario.replace(/(\d+h) às (\d+h)/, '$1\u00a0às\u00a0$2');
+const temContatos = empresa.whatsapp || empresa.email || empresa.instagram || empresa.endereco || empresa.horario;
+const seguros = INDICE.flatMap(([, i]) => Object.entries(i));
+---
+<footer class="rodape fundo-papel"><div class="container">
+  <div class="grade">
+    <div class="rodape-marca col-4"><a class="logo" href={raiz}><Logo /></a><p class="small">Corretora de seguros em Recife,<br>com atendimento em todo o Brasil</p>{temContatos && <ul class="rodape-lista rodape-contatos small">
+      {empresa.whatsapp && <li><a href={linkWhatsApp('Olá, vim pelo site da MS')} target="_blank" rel="noopener"><Icone n="whatsapp" p />WhatsApp {telefone()}</a></li>}
+      {empresa.email && <li><a href={`mailto:${empresa.email}`}>{empresa.email}</a></li>}
+      {empresa.instagram && <li><a href={`https://instagram.com/${empresa.instagram}`} target="_blank" rel="noopener"><Icone n="instagram" p />Instagram @{empresa.instagram}</a></li>}
+      {empresa.endereco && <li>{empresa.endereco}</li>}
+      {horario && <li><span><Icone n="relogio" p />{horario}</span></li>}
+    </ul>}</div>
+    <nav class="rodape-lista rodape-seguros tab-5 col-5" aria-label="Seguros"><h2 class="h4">Seguros</h2><ul class="small">{seguros.map(([s, [n]]) => <li><a href={`${raiz}${enderecoDe(s)}`}>{n}</a></li>)}</ul></nav>
+    <nav class="rodape-lista tab-3 col-3" aria-label="Institucional"><h2 class="h4">A MS</h2><ul class="small"><li><a href={`${raiz}produtos.html`}>Todos os seguros</a></li><li><a href={`${raiz}outros-seguros/`}>Outros seguros</a></li><li><a href={`${raiz}sinistro/`}>Sinistro</a></li><li><a href={`${raiz}blog/`}>Blog</a></li><li><a href={`${raiz}#sobre`}>Sobre</a></li><li><a href={`${raiz}#duvidas`}>Dúvidas</a></li><li><a href={`${raiz}#cotacao`}>Pedir cotação</a></li><li><a href={`${raiz}privacidade.html`}>Política de privacidade</a></li><li><button type="button" data-cookies-abrir>Preferências de cookies</button></li></ul></nav>
+  </div>
+  <div class="rodape-pe small"><p>{identificacao.map((t, i) => <Fragment>{i > 0 && ' '}<span class="nb">{t}{i < identificacao.length - 1 && ' ·'}</span></Fragment>)}</p><a href="https://zigaweb.com/" target="_blank" rel="noopener">Feito pela <Fragment set:html={LOGO_ZIGA} /></a></div>
+</div></footer>

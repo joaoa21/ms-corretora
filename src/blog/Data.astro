@@ -1,0 +1,5 @@
+---
+import { dataBR } from '../lib/site.js';
+const { iso } = Astro.props;
+---
+<time class="nb" datetime={iso}>{dataBR(iso)}</time>

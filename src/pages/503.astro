@@ -1,0 +1,10 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import Topo from '../components/Topo.astro';
+import { empresa, linkWhatsApp } from '../lib/site.js';
+---
+<Pagina endereco="/503.html" titulo="Site em manutenção" erro menu={false}>
+  <Topo titulo="Site em manutenção" lead={`O site está em atualização e volta em breve.${empresa.whatsapp ? ' O atendimento pelo WhatsApp continua normal.' : ''}`}>
+    {empresa.whatsapp && <a slot="acoes" class="btn" href={linkWhatsApp('Olá, vim pelo site da MS')} target="_blank" rel="noopener">Falar no WhatsApp</a>}
+  </Topo>
+</Pagina>

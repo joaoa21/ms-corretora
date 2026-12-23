@@ -1,0 +1,9 @@
+---
+import LinhaTelefones from './LinhaTelefones.astro';
+import { SEGURADORAS, TELEFONES_EM } from '../lib/site.js';
+const { raiz = '/' } = Astro.props;
+---
+<section class="secao fundo-papel" id="telefones"><div class="container grade">
+  <div class="cabecalho col-8"><h2>Telefones das seguradoras</h2><p>Toque no número para ligar. Conferidos nos sites oficiais em <span class="nb">{TELEFONES_EM}</span>. Se a sua apólice trouxer outro número, use o dela.</p></div>
+  <ul class="telefones">{SEGURADORAS.map((s) => <LinhaTelefones raiz={raiz} s={s} />)}</ul>
+</div></section>
